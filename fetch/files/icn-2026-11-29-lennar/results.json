@@ -1,0 +1,50 @@
+[
+ {
+  "file": "File:Public_green_(frt)_5917.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Public_green_%28frt%29_5917.jpg",
+  "path": "fetch/files/icn-2026-11-29-lennar/Public_green__frt__5917.jpg",
+  "status": "ok",
+  "bytes": 4097321,
+  "meta": {
+   "title": "File:Public green (frt) 5917.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "usage_terms": "Creative Commons Attribution-Share Alike 4.0",
+   "artist": "Chris Light",
+   "credit": "Own work",
+   "description": "Lennar at Tehaleh",
+   "date": "2022-11-18 13:23:10",
+   "restrictions": "",
+   "width": 4608,
+   "height": 3072,
+   "size": 4097321,
+   "mime": "image/jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Public_green_(frt)_5917.jpg",
+   "problem_categories": []
+  }
+ },
+ {
+  "file": "File:Back_(garage)_5916.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Back_%28garage%29_5916.jpg",
+  "path": "fetch/files/icn-2026-11-29-lennar/Back__garage__5916.jpg",
+  "status": "ok",
+  "bytes": 3488027,
+  "meta": {
+   "title": "File:Back (garage) 5916.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "usage_terms": "Creative Commons Attribution-Share Alike 4.0",
+   "artist": "Chris Light",
+   "credit": "Own work",
+   "description": "Lennar at Tehaleh",
+   "date": "2022-11-18 13:22:59",
+   "restrictions": "",
+   "width": 4608,
+   "height": 3072,
+   "size": 3488027,
+   "mime": "image/jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Back_(garage)_5916.jpg",
+   "problem_categories": []
+  }
+ }
+]
