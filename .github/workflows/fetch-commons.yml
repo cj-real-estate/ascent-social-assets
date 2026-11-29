@@ -4,7 +4,12 @@
 #
 # Request: fetch/requests/<batch>.txt, one Commons file name per line ("File:Name.jpg"), optional
 #          " | 1920" after a name to get a standard-width thumbnail instead of the original.
-# Result:  fetch/files/<batch>/<safe name> plus fetch/files/<batch>/results.json.
+#          Lines starting "search: <words>" list matching Commons files (no download) with their
+#          license data; "meta: File:Name.jpg" returns license data only, without downloading.
+# Result:  fetch/files/<batch>/<safe name> plus fetch/files/<batch>/results.json. Every entry carries
+#          "meta" from the Commons API (license short name and URL, author, credit, description,
+#          date, size, and any deletion or non-free template), so a run can check a file's license
+#          without opening its Commons page.
 name: Fetch Commons photos
 
 on:
@@ -53,10 +58,62 @@ jobs:
           import hashlib, json, os, re, sys, time, urllib.parse, urllib.request
           req, out = sys.argv[1], sys.argv[2]
           ua = os.environ["UA"]
+          API = "https://commons.wikimedia.org/w/api.php"
+          def api(params):
+              params = dict(params, format="json", formatversion="2")
+              u = API + "?" + urllib.parse.urlencode(params)
+              for attempt in range(4):
+                  try:
+                      r = urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": ua}), timeout=60)
+                      return json.load(r)
+                  except urllib.error.HTTPError as e:
+                      if e.code == 429:
+                          time.sleep(min(int(e.headers.get("Retry-After") or 30), 120)); continue
+                      return {"error": f"http {e.code}"}
+                  except Exception as e:
+                      time.sleep(5); last = str(e)
+              return {"error": "api unreachable"}
+          def strip_html(v):
+              return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", v or "")).strip()
+          def page_meta(page):
+              ii = (page.get("imageinfo") or [{}])[0]
+              em = ii.get("extmetadata") or {}
+              g = lambda k: strip_html((em.get(k) or {}).get("value", ""))
+              cats = [c.get("title", "") for c in page.get("categories", [])]
+              flags = [c for c in cats if re.search(r"deletion|copyright violation|non-free|fair use", c, re.I)]
+              return {"title": page.get("title"), "license": g("LicenseShortName"), "license_url": g("LicenseUrl"),
+                      "usage_terms": g("UsageTerms"), "artist": g("Artist"), "credit": g("Credit"),
+                      "description": g("ImageDescription")[:500], "date": g("DateTimeOriginal") or g("DateTime"),
+                      "restrictions": g("Restrictions"), "width": ii.get("width"), "height": ii.get("height"),
+                      "size": ii.get("size"), "mime": ii.get("mime"), "page": ii.get("descriptionurl"),
+                      "problem_categories": flags}
+          def file_meta(title):
+              d = api({"action": "query", "titles": title, "prop": "imageinfo|categories", "cllimit": "max",
+                       "iiprop": "url|size|mime|extmetadata", "iiextmetadatalanguage": "en"})
+              pages = (d.get("query") or {}).get("pages") or []
+              if not pages or pages[0].get("missing"):
+                  return {"error": d.get("error") or "file not found"}
+              return page_meta(pages[0])
           results = []
           for raw in open(req, encoding="utf8"):
               line = raw.strip()
               if not line or line.startswith("#"):
+                  continue
+              if line.lower().startswith("search:"):
+                  q = line.split(":", 1)[1].strip()
+                  d = api({"action": "query", "generator": "search", "gsrsearch": q, "gsrnamespace": "6",
+                           "gsrlimit": "20", "prop": "imageinfo|categories", "cllimit": "max",
+                           "iiprop": "url|size|mime|extmetadata", "iiextmetadatalanguage": "en"})
+                  pages = sorted((d.get("query") or {}).get("pages") or [], key=lambda p: p.get("index", 0))
+                  results.append({"search": q, "status": "ok" if "error" not in d else d["error"],
+                                  "candidates": [page_meta(p) for p in pages]})
+                  time.sleep(2)
+                  continue
+              if line.lower().startswith("meta:"):
+                  t = line.split(":", 1)[1].strip()
+                  t = t if t.startswith("File:") else "File:" + t
+                  results.append({"file": t, "status": "meta only", "meta": file_meta(t)})
+                  time.sleep(2)
                   continue
               name, _, width = (part.strip() for part in line.partition("|"))
               name = name.removeprefix("File:").replace(" ", "_")
@@ -83,7 +140,8 @@ jobs:
                       status = f"error {e}"
                       time.sleep(10)
               results.append({"file": "File:" + name, "url": url, "path": dest, "status": status,
-                              "bytes": os.path.getsize(dest) if status == "ok" else 0})
+                              "bytes": os.path.getsize(dest) if status == "ok" else 0,
+                              "meta": file_meta("File:" + name)})
               time.sleep(3)
           json.dump(results, open(os.path.join(out, "results.json"), "w"), indent=1)
           print(json.dumps(results, indent=1))
