@@ -1,0 +1,15 @@
+search: filetype:video New York City timelapse
+search: filetype:video Times Square night
+search: filetype:video Nasdaq
+search: filetype:video skyscrapers drone
+search: filetype:video Lower Manhattan
+search: filetype:video credit card payment terminal
+search: filetype:video laptop keyboard typing
+search: filetype:video auction
+search: filetype:video city traffic night timelapse
+search: filetype:video Hudson River New York
+search: Nasdaq MarketSite Times Square
+search: Nasdaq MarketSite
+search: Michael Burry investor
+search: filetype:audio Kevin MacLeod
+search: filetype:audio corporate instrumental
