@@ -1,0 +1,98 @@
+[
+ {
+  "file": "File:Dwight_Howard_pre-game.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Dwight_Howard_pre-game.jpg",
+  "path": "fetch/files/2026-11-30-d1b/Dwight_Howard_pre-game.jpg",
+  "status": "ok",
+  "bytes": 26079237,
+  "meta": {
+   "title": "File:Dwight Howard pre-game.jpg",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "usage_terms": "Creative Commons Attribution 2.0",
+   "artist": "Erik Drost",
+   "credit": "https://www.flickr.com/photos/edrost88/51959600741/",
+   "description": "Los Angeles Lakers @ Cleveland Cavaliers, March 21, 2022",
+   "date": "2022-03-21 17:11:07",
+   "restrictions": "",
+   "width": 8256,
+   "height": 5504,
+   "size": 26079237,
+   "mime": "image/jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dwight_Howard_pre-game.jpg",
+   "problem_categories": []
+  }
+ },
+ {
+  "file": "File:Jeff_Bezos_Unveils_Blue_Origin_Lunar_Lander.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Jeff_Bezos_Unveils_Blue_Origin_Lunar_Lander.jpg",
+  "path": "fetch/files/2026-11-30-d1b/Jeff_Bezos_Unveils_Blue_Origin_Lunar_Lander.jpg",
+  "status": "ok",
+  "bytes": 1650843,
+  "meta": {
+   "title": "File:Jeff Bezos Unveils Blue Origin Lunar Lander.jpg",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "usage_terms": "Creative Commons Attribution 4.0",
+   "artist": "Daniel Oberhaus",
+   "credit": "Own work",
+   "description": "This photo was taken during a Blue Origin event in Washington DC in May, 2019. During the event, Jeff Bezos unveiled the company's prototype lunar lander.",
+   "date": "2019-05-09 16:15:42",
+   "restrictions": "",
+   "width": 6016,
+   "height": 4016,
+   "size": 1650843,
+   "mime": "image/jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jeff_Bezos_Unveils_Blue_Origin_Lunar_Lander.jpg",
+   "problem_categories": []
+  }
+ },
+ {
+  "file": "File:StripMall-301KingStE-Kitchener.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/StripMall-301KingStE-Kitchener.jpg",
+  "path": "fetch/files/2026-11-30-d1b/StripMall-301KingStE-Kitchener.jpg",
+  "status": "ok",
+  "bytes": 2369367,
+  "meta": {
+   "title": "File:StripMall-301KingStE-Kitchener.jpg",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "usage_terms": "Creative Commons Attribution-Share Alike 3.0",
+   "artist": "Illustratedjc",
+   "credit": "Own work",
+   "description": "A strip mall with Pho Dau Bo Vietnamese Restaurant and an East African grocery store among other shops at 301 King St. East, Kitchener, Ontario, Canada",
+   "date": "2013-06-19 15:11:40",
+   "restrictions": "",
+   "width": 6016,
+   "height": 3292,
+   "size": 2369367,
+   "mime": "image/jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:StripMall-301KingStE-Kitchener.jpg",
+   "problem_categories": []
+  }
+ },
+ {
+  "file": "File:225_West_Wacker_Drive.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/225_West_Wacker_Drive.jpg",
+  "path": "fetch/files/2026-11-30-d1b/225_West_Wacker_Drive.jpg",
+  "status": "ok",
+  "bytes": 12897025,
+  "meta": {
+   "title": "File:225 West Wacker Drive.jpg",
+   "license": "Public domain",
+   "license_url": "",
+   "usage_terms": "Public domain",
+   "artist": "Julian Lupyan",
+   "credit": "Own work",
+   "description": "225 West Wacker Drive, Chicago, Illinois",
+   "date": "2026-08-03 19:24:37",
+   "restrictions": "",
+   "width": 4795,
+   "height": 6197,
+   "size": 12897025,
+   "mime": "image/jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:225_West_Wacker_Drive.jpg",
+   "problem_categories": []
+  }
+ }
+]
