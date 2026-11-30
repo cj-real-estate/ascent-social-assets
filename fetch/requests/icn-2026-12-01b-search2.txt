@@ -1,0 +1,9 @@
+search: filetype:video gold bars
+search: filetype:video gold mine
+search: filetype:video gold ingot
+search: filetype:video gold pouring foundry
+search: Newmont mine
+search: gold bars
+search: filetype:video ocean waves
+search: filetype:video sailboat harbor
+search: Duquesne Family Office
