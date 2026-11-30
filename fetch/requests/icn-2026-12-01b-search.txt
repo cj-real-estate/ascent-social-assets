@@ -1,0 +1,18 @@
+search: Michael Dell
+search: Michael Dell 2023
+search: Bill Ackman
+search: Stanley Druckenmiller
+search: Jensen Huang
+search: Jensen Huang 2025
+search: Nvidia headquarters Santa Clara
+search: Brant Point Light Nantucket
+search: Nantucket harbor
+search: filetype:video Nantucket
+search: filetype:video Nantucket harbor
+search: filetype:video Cape Cod
+search: filetype:video ocean waves beach aerial
+search: filetype:video Nvidia
+search: filetype:video Santa Clara
+search: filetype:video Silicon Valley
+search: filetype:audio Kevin MacLeod
+search: Baldwin Group Tampa
