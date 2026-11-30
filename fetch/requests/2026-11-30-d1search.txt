@@ -1,0 +1,11 @@
+search: Jeff Bezos
+search: Dwight Howard
+search: Kyle Rudolph
+search: Golden Beach Florida
+search: Plaza Retail REIT OR strip mall New Brunswick
+search: strip mall Canada
+search: Lake Minnetonka
+search: filetype:video Seattle aerial
+search: filetype:video Miami Beach
+search: filetype:video Lake Minnetonka OR Minnesota lake aerial
+search: filetype:audio upbeat instrumental cc-by
