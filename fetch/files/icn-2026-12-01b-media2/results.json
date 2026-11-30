@@ -1,0 +1,50 @@
+[
+ {
+  "file": "File:Netflix_headquarters.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Netflix_headquarters.jpg",
+  "path": "fetch/files/icn-2026-12-01b-media2/Netflix_headquarters.jpg",
+  "status": "ok",
+  "bytes": 986474,
+  "meta": {
+   "title": "File:Netflix headquarters.jpg",
+   "license": "CC BY-SA 3.0",
+   "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "usage_terms": "Creative Commons Attribution-Share Alike 3.0",
+   "artist": "Coolcaesar at English Wikipedia",
+   "credit": "Transferred from en.wikipedia to Commons by Kelly using CommonsHelper.",
+   "description": "The headquarters of Netflix in Los Gatos.",
+   "date": "Taken on 6 July 2008",
+   "restrictions": "",
+   "width": 2079,
+   "height": 1561,
+   "size": 986474,
+   "mime": "image/jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Netflix_headquarters.jpg",
+   "problem_categories": []
+  }
+ },
+ {
+  "file": "File:Netflix_Logomark.png",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Netflix_Logomark.png",
+  "path": "fetch/files/icn-2026-12-01b-media2/Netflix_Logomark.png",
+  "status": "ok",
+  "bytes": 16470,
+  "meta": {
+   "title": "File:Netflix Logomark.png",
+   "license": "Public domain",
+   "license_url": "",
+   "usage_terms": "Public domain",
+   "artist": "Netflix Inc.",
+   "credit": "The official Netflix website. https://brand.netflix.com/en/assets/logos/",
+   "description": "Sourced from the official Netflix website itself",
+   "date": "2018",
+   "restrictions": "trademarked",
+   "width": 1800,
+   "height": 756,
+   "size": 16470,
+   "mime": "image/png",
+   "page": "https://commons.wikimedia.org/wiki/File:Netflix_Logomark.png",
+   "problem_categories": []
+  }
+ }
+]
