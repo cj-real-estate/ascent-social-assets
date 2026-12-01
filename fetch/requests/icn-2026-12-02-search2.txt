@@ -1,0 +1,13 @@
+search: filetype:video Miami skyline
+search: filetype:video Brickell Miami
+search: filetype:video Miami aerial
+search: filetype:video stock market screen
+search: filetype:video Chicago skyline
+search: filetype:audio Kevin MacLeod
+search: filetype:audio Audionautix
+search: filetype:audio Bensound
+search: The O2 Arena London interior
+search: Accor Arena Paris
+search: Mercedes-Benz Arena Berlin
+search: Brickell Miami skyline 2024
+search: Oracle Austin campus
