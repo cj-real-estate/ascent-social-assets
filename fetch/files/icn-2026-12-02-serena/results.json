@@ -1,0 +1,74 @@
+[
+ {
+  "file": "File:Serena_Williams_2017.png",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Serena_Williams_2017.png",
+  "path": "fetch/files/icn-2026-12-02-serena/Serena_Williams_2017.png",
+  "status": "ok",
+  "bytes": 808692,
+  "meta": {
+   "title": "File:Serena Williams 2017.png",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "usage_terms": "Creative Commons Attribution 3.0",
+   "artist": "sperry",
+   "credit": "Vimeo: The FADER - Serena Williams // The America Issue (view archived source)",
+   "description": "Serena Williams at The American Issue for The FADER",
+   "date": "2017-01-26",
+   "restrictions": "",
+   "width": 860,
+   "height": 844,
+   "size": 808692,
+   "mime": "image/png",
+   "page": "https://commons.wikimedia.org/wiki/File:Serena_Williams_2017.png",
+   "problem_categories": []
+  }
+ },
+ {
+  "file": "File:Serena_Williams_at_KCAs_2024.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Serena_Williams_at_KCAs_2024.jpg",
+  "path": "fetch/files/icn-2026-12-02-serena/Serena_Williams_at_KCAs_2024.jpg",
+  "status": "ok",
+  "bytes": 60468,
+  "meta": {
+   "title": "File:Serena Williams at KCAs 2024.jpg",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "usage_terms": "Creative Commons Attribution 3.0",
+   "artist": "NickRewind",
+   "credit": "YouTube: Acceptance Speeches from the Kids' Choice Awards 2024 WINNERS! \ud83d\ude80\ud83e\udde1 | NickRewind \u2013 View/save archived versions on archive.org",
+   "description": "Serena Williams making acceptance speeches at the KCAs 2024 (3:49)",
+   "date": "2024-07-14",
+   "restrictions": "",
+   "width": 509,
+   "height": 649,
+   "size": 60468,
+   "mime": "image/jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Serena_Williams_at_KCAs_2024.jpg",
+   "problem_categories": []
+  }
+ },
+ {
+  "file": "File:Serena_Williams_US_Open_2013.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Serena_Williams_US_Open_2013.jpg",
+  "path": "fetch/files/icn-2026-12-02-serena/Serena_Williams_US_Open_2013.jpg",
+  "status": "ok",
+  "bytes": 9153703,
+  "meta": {
+   "title": "File:Serena Williams US Open 2013.jpg",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "usage_terms": "Creative Commons Attribution 2.0",
+   "artist": "Edwin Martinez from The Bronx",
+   "credit": "US Open 2013 Part 2 603 Uploaded by Flickrworker",
+   "description": "1st round doubles action from the Women's draw at the 2013 US Open. Serena and Venus Williams defeated Silvia Soler-Espinosa and Carla Suarez Navarro; 6-7(5), 6-0, 6-3",
+   "date": "2013-08-29 18:16",
+   "restrictions": "",
+   "width": 3200,
+   "height": 4720,
+   "size": 9153703,
+   "mime": "image/jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Serena_Williams_US_Open_2013.jpg",
+   "problem_categories": []
+  }
+ }
+]
