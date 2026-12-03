@@ -1,0 +1,50 @@
+[
+ {
+  "file": "File:Serena_Williams_2017_3.png",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Serena_Williams_2017_3.png",
+  "path": "fetch/files/icn-2026-12-04-serena2/Serena_Williams_2017_3.png",
+  "status": "ok",
+  "bytes": 739954,
+  "meta": {
+   "title": "File:Serena Williams 2017 3.png",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "usage_terms": "Creative Commons Attribution 3.0",
+   "artist": "sperry",
+   "credit": "Vimeo: The FADER - Serena Williams // The America Issue (view archived source)",
+   "description": "Serena Williams at The American Issue for The FADER",
+   "date": "2017-01-26",
+   "restrictions": "",
+   "width": 955,
+   "height": 838,
+   "size": 739954,
+   "mime": "image/png",
+   "page": "https://commons.wikimedia.org/wiki/File:Serena_Williams_2017_3.png",
+   "problem_categories": []
+  }
+ },
+ {
+  "file": "File:Serena_Williams_2017_2.png",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Serena_Williams_2017_2.png",
+  "path": "fetch/files/icn-2026-12-04-serena2/Serena_Williams_2017_2.png",
+  "status": "ok",
+  "bytes": 514863,
+  "meta": {
+   "title": "File:Serena Williams 2017 2.png",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "usage_terms": "Creative Commons Attribution 3.0",
+   "artist": "sperry",
+   "credit": "Vimeo: The FADER - Serena Williams // The America Issue (view archived source)",
+   "description": "Serena Williams at The American Issue for The FADER",
+   "date": "2017-01-26",
+   "restrictions": "",
+   "width": 667,
+   "height": 730,
+   "size": 514863,
+   "mime": "image/png",
+   "page": "https://commons.wikimedia.org/wiki/File:Serena_Williams_2017_2.png",
+   "problem_categories": []
+  }
+ }
+]
