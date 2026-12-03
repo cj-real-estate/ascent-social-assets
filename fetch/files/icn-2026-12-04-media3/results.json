@@ -1,0 +1,47 @@
+[
+ {
+  "file": "File:Hong_Kong_Skyline_at_Night.webm",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Hong_Kong_Skyline_at_Night.webm",
+  "path": "fetch/files/icn-2026-12-04-media3/Hong_Kong_Skyline_at_Night.webm",
+  "status": "ok",
+  "bytes": 58198297,
+  "meta": {
+   "title": "File:Hong Kong Skyline at Night.webm",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "usage_terms": "Creative Commons Attribution-Share Alike 2.0",
+   "artist": "[1]",
+   "credit": "Hong Kong Skyline at Night - Flickr",
+   "description": "Follow our trip at &lt;a href=\"www.trekkingasia.co.uk\" rel=\"noreferrer nofollow\"&gt;Trekking Asia&lt;/a&gt;",
+   "date": "2014-06-06",
+   "restrictions": "",
+   "width": 1280,
+   "height": 720,
+   "size": 58198297,
+   "mime": "video/webm",
+   "page": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Skyline_at_Night.webm",
+   "problem_categories": []
+  }
+ },
+ {
+  "file": "File:Hong Kong Skyline at Night.webm",
+  "status": "meta only",
+  "meta": {
+   "title": "File:Hong Kong Skyline at Night.webm",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "usage_terms": "Creative Commons Attribution-Share Alike 2.0",
+   "artist": "[1]",
+   "credit": "Hong Kong Skyline at Night - Flickr",
+   "description": "Follow our trip at &lt;a href=\"www.trekkingasia.co.uk\" rel=\"noreferrer nofollow\"&gt;Trekking Asia&lt;/a&gt;",
+   "date": "2014-06-06",
+   "restrictions": "",
+   "width": 1280,
+   "height": 720,
+   "size": 58198297,
+   "mime": "video/webm",
+   "page": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Skyline_at_Night.webm",
+   "problem_categories": []
+  }
+ }
+]
