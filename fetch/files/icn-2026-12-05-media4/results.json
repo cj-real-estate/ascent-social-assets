@@ -1,0 +1,74 @@
+[
+ {
+  "file": "File:Millennium_Hilton,_New_York.webm",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Millennium_Hilton%2C_New_York.webm",
+  "path": "fetch/files/icn-2026-12-05-media4/Millennium_Hilton__New_York.webm",
+  "status": "ok",
+  "bytes": 1018232,
+  "meta": {
+   "title": "File:Millennium Hilton, New York.webm",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "usage_terms": "Creative Commons Attribution-Share Alike 4.0",
+   "artist": "Photograph by Mike Peel (www.mikepeel.net).",
+   "credit": "Own work",
+   "description": "Millennium Hilton, New York.",
+   "date": "2012-07-07",
+   "restrictions": "",
+   "width": 1920,
+   "height": 1080,
+   "size": 1018232,
+   "mime": "video/webm",
+   "page": "https://commons.wikimedia.org/wiki/File:Millennium_Hilton,_New_York.webm",
+   "problem_categories": []
+  }
+ },
+ {
+  "file": "File:Google_Timelapse-_New_York,_New_York.webm",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Google_Timelapse-_New_York%2C_New_York.webm",
+  "path": "fetch/files/icn-2026-12-05-media4/Google_Timelapse-_New_York__New_York.webm",
+  "status": "ok",
+  "bytes": 27198362,
+  "meta": {
+   "title": "File:Google Timelapse- New York, New York.webm",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "usage_terms": "Creative Commons Attribution 3.0",
+   "artist": "Google Earth",
+   "credit": "YouTube: Google Timelapse: New York, New York \u2013 View/save archived versions on archive.org",
+   "description": "Timelapse is a global, zoomable video that lets you see how the Earth has changed over the past 32 years. Explore the world through time at https://earthengine.google.com/timelapse. Image credit: Landsat / Copernicus",
+   "date": "2016-11-29",
+   "restrictions": "",
+   "width": 3840,
+   "height": 2160,
+   "size": 27198362,
+   "mime": "video/webm",
+   "page": "https://commons.wikimedia.org/wiki/File:Google_Timelapse-_New_York,_New_York.webm",
+   "problem_categories": []
+  }
+ },
+ {
+  "file": "File:Wall_Street_Sign_Close-up_with_American_Flags_(50849584006).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Wall_Street_Sign_Close-up_with_American_Flags_%2850849584006%29.jpg",
+  "path": "fetch/files/icn-2026-12-05-media4/Wall_Street_Sign_Close-up_with_American_Flags__50849584006_.jpg",
+  "status": "ok",
+  "bytes": 19055736,
+  "meta": {
+   "title": "File:Wall Street Sign Close-up with American Flags (50849584006).jpg",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "usage_terms": "Creative Commons Zero, Public Domain Dedication",
+   "artist": "Billie Grace Ward from New York, USA",
+   "credit": "Wall Street Sign Close-up with American Flags",
+   "description": "I've seen this photographic arrangement a few times and decided to make my own photo at this spot. Made from Federal Hall, standing on that little bit next to the steps. Curiously, the box on the bottom right is apparently an experimental cellular radio of some kind. Looks old though based on the rust, unfortunately.",
+   "date": "2021-01-08 12:47",
+   "restrictions": "",
+   "width": 7439,
+   "height": 4962,
+   "size": 19055736,
+   "mime": "image/jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wall_Street_Sign_Close-up_with_American_Flags_(50849584006).jpg",
+   "problem_categories": []
+  }
+ }
+]
