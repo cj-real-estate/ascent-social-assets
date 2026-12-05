@@ -1,0 +1,50 @@
+[
+ {
+  "file": "File:Wepa_(ISRC_USUAN1700020).mp3",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Wepa_%28ISRC_USUAN1700020%29.mp3",
+  "path": "fetch/files/2026-12-05-m2/Wepa__ISRC_USUAN1700020_.mp3",
+  "status": "ok",
+  "bytes": 6249879,
+  "meta": {
+   "title": "File:Wepa (ISRC USUAN1700020).mp3",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "usage_terms": "Creative Commons Attribution 3.0",
+   "artist": "Kevin MacLeod",
+   "credit": "mp3: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Wepa.mp3 Info: https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1700020",
+   "description": "Wepa Need an upbeat vaguely urban-sounding piece to run under your video outro? That's why I made this! You're welcome.",
+   "date": "2017-02-13",
+   "restrictions": "",
+   "width": 0,
+   "height": 0,
+   "size": 6249879,
+   "mime": "audio/mpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wepa_(ISRC_USUAN1700020).mp3",
+   "problem_categories": []
+  }
+ },
+ {
+  "file": "File:Audionautix-com-ccby-sidewayssamba.mp3",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Audionautix-com-ccby-sidewayssamba.mp3",
+  "path": "fetch/files/2026-12-05-m2/Audionautix-com-ccby-sidewayssamba.mp3",
+  "status": "ok",
+  "bytes": 7642428,
+  "meta": {
+   "title": "File:Audionautix-com-ccby-sidewayssamba.mp3",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "usage_terms": "Creative Commons Attribution 3.0",
+   "artist": "Created by Jason Shaw. Released under Creative Commons Attribution License 3.0. Required credit: \"music by audionautix.com\". A signed release form is available at http://audionautix.com",
+   "credit": "http://audionautix.com",
+   "description": "Sideways Samba Genre: Jazz Tempo: Medium Mood: Relaxing, Calming, Bright",
+   "date": "2018-03-12",
+   "restrictions": "",
+   "width": 0,
+   "height": 0,
+   "size": 7642428,
+   "mime": "audio/mpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Audionautix-com-ccby-sidewayssamba.mp3",
+   "problem_categories": []
+  }
+ }
+]
