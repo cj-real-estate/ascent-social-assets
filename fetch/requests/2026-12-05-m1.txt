@@ -1,0 +1,3 @@
+search: Kevin MacLeod upbeat filetype:audio
+search: Audionautix ccby filetype:audio
+search: Jason Shaw filetype:audio upbeat
