@@ -1,0 +1,50 @@
+[
+ {
+  "file": "File:Lagos_Island_City_Scape.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Lagos_Island_City_Scape.jpg",
+  "path": "fetch/files/icn-2026-12-06-media6/Lagos_Island_City_Scape.jpg",
+  "status": "ok",
+  "bytes": 5523868,
+  "meta": {
+   "title": "File:Lagos Island City Scape.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "usage_terms": "Creative Commons Attribution-Share Alike 4.0",
+   "artist": "Jamie Tubers",
+   "credit": "Own work",
+   "description": "The view of Lagos City scape, from the City Hall building in Lagos Island",
+   "date": "2016-05-27 01:33:44",
+   "restrictions": "",
+   "width": 4608,
+   "height": 2390,
+   "size": 5523868,
+   "mime": "image/jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lagos_Island_City_Scape.jpg",
+   "problem_categories": []
+  }
+ },
+ {
+  "file": "File:Ikoyi,_Lagos,_Nigeria.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Ikoyi%2C_Lagos%2C_Nigeria.jpg",
+  "path": "fetch/files/icn-2026-12-06-media6/Ikoyi__Lagos__Nigeria.jpg",
+  "status": "ok",
+  "bytes": 6814123,
+  "meta": {
+   "title": "File:Ikoyi, Lagos, Nigeria.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "usage_terms": "Creative Commons Attribution-Share Alike 4.0",
+   "artist": "Reginald Bassey",
+   "credit": "Own work",
+   "description": "This is an aerial shot using the DJI Mavic Pro 2 drone. The area is a part of Ikoyi, an upper-class suburb of the sprawling megacity called Lagos, in Nigeria. Beyond the Lagoon is Victoria Island, and beyond that is the new city being built and called Eko Atlantic City, right by the Atlantic Ocean. Il s'agit d'une vue a\u00e9rienne prise avec un drone DJI Mavic Pro 2. La zone repr\u00e9sent\u00e9e fait partie d'Ikoyi, un quartier r\u00e9sidentiel hupp\u00e9 de la tentaculaire m\u00e9gapole de Lagos, au Nigeria. Au-del\u00e0 de la",
+   "date": "2019-06-05",
+   "restrictions": "",
+   "width": 5464,
+   "height": 3640,
+   "size": 6814123,
+   "mime": "image/jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ikoyi,_Lagos,_Nigeria.jpg",
+   "problem_categories": []
+  }
+ }
+]
