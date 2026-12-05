@@ -1,0 +1,74 @@
+[
+ {
+  "file": "File:San_Francisco_vue_aerienne.ogv",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/San_Francisco_vue_aerienne.ogv",
+  "path": "fetch/files/2026-12-05-d2/San_Francisco_vue_aerienne.ogv",
+  "status": "ok",
+  "bytes": 40621525,
+  "meta": {
+   "title": "File:San Francisco vue aerienne.ogv",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "usage_terms": "Creative Commons Attribution-Share Alike 4.0",
+   "artist": "PIERRE ANDRE LECLERCQ",
+   "credit": "Own work",
+   "description": "San Francisco aerial view, from west to east with the city center up. The Presido (left), inner Richmond District (center left), Golden Gate Park (center) and Interior Sunset (right) are visible. To top appear Downtown (top center) and surrounding neighborhoods. Treasure Island and part of the Bay Bridge are visible outside of downtown.",
+   "date": "2016-10-18 00:57:56",
+   "restrictions": "",
+   "width": 1920,
+   "height": 1080,
+   "size": 40621525,
+   "mime": "application/ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:San_Francisco_vue_aerienne.ogv",
+   "problem_categories": []
+  }
+ },
+ {
+  "file": "File:Sunset_under_the_Golden_Gate_Bridge,_February_10_2025.webm",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Sunset_under_the_Golden_Gate_Bridge%2C_February_10_2025.webm",
+  "path": "fetch/files/2026-12-05-d2/Sunset_under_the_Golden_Gate_Bridge__February_10_2025.webm",
+  "status": "ok",
+  "bytes": 6737237,
+  "meta": {
+   "title": "File:Sunset under the Golden Gate Bridge, February 10 2025.webm",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "usage_terms": "Creative Commons Attribution-Share Alike 4.0",
+   "artist": "SnowShoes8",
+   "credit": "Own work",
+   "description": "Sunset under the Golden Gate Bridge, February 10 2025, filmed in Berkeley, CA",
+   "date": "Taken on 10 February 2025",
+   "restrictions": "",
+   "width": 1920,
+   "height": 1080,
+   "size": 6737237,
+   "mime": "video/webm",
+   "page": "https://commons.wikimedia.org/wiki/File:Sunset_under_the_Golden_Gate_Bridge,_February_10_2025.webm",
+   "problem_categories": []
+  }
+ },
+ {
+  "file": "File:California_State_Route_1_in_Santa_Monica_1_2013-07-21.ogv",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/California_State_Route_1_in_Santa_Monica_1_2013-07-21.ogv",
+  "path": "fetch/files/2026-12-05-d2/California_State_Route_1_in_Santa_Monica_1_2013-07-21.ogv",
+  "status": "ok",
+  "bytes": 69941902,
+  "meta": {
+   "title": "File:California State Route 1 in Santa Monica 1 2013-07-21.ogv",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "usage_terms": "Creative Commons Attribution-Share Alike 3.0",
+   "artist": "FASTILY",
+   "credit": "Own work",
+   "description": "California State Route 1",
+   "date": "2013-07-21 00:26:08",
+   "restrictions": "",
+   "width": 1920,
+   "height": 1080,
+   "size": 69941902,
+   "mime": "application/ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:California_State_Route_1_in_Santa_Monica_1_2013-07-21.ogv",
+   "problem_categories": []
+  }
+ }
+]
