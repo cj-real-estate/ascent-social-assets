@@ -1,0 +1,50 @@
+[
+ {
+  "file": "File:Cadillac_F1_Cars_(55383878033).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Cadillac_F1_Cars_%2855383878033%29.jpg",
+  "path": "fetch/files/icn-2026-12-06-media3/Cadillac_F1_Cars__55383878033_.jpg",
+  "status": "ok",
+  "bytes": 5099135,
+  "meta": {
+   "title": "File:Cadillac F1 Cars (55383878033).jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "usage_terms": "Creative Commons Attribution-Share Alike 4.0",
+   "artist": "Jason Puddephatt",
+   "credit": "DescriptionCadillac F1 Cars (55383878033).jpg This file has no description, and may be lacking other information. Please provide a meaningful description of this file. Date 4 July 2026 Source [{{{flickr_url}}} Flickr] Author {{{photographer}}} Error in template * unknown parameter name (Template:Flickr): \"1\"",
+   "description": "British Grand Prix 2026 Silverstone",
+   "date": "2026-07-04 15:09:22",
+   "restrictions": "",
+   "width": 6000,
+   "height": 4000,
+   "size": 5099135,
+   "mime": "image/jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cadillac_F1_Cars_(55383878033).jpg",
+   "problem_categories": []
+  }
+ },
+ {
+  "file": "File:Cadillac_F1_Car_(55382810597).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Cadillac_F1_Car_%2855382810597%29.jpg",
+  "path": "fetch/files/icn-2026-12-06-media3/Cadillac_F1_Car__55382810597_.jpg",
+  "status": "ok",
+  "bytes": 3722816,
+  "meta": {
+   "title": "File:Cadillac F1 Car (55382810597).jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "usage_terms": "Creative Commons Attribution-Share Alike 4.0",
+   "artist": "Jason Puddephatt",
+   "credit": "DescriptionCadillac F1 Car (55382810597).jpg This file has no description, and may be lacking other information. Please provide a meaningful description of this file. Date 4 July 2026 Source [{{{flickr_url}}} Flickr] Author {{{photographer}}} Error in template * unknown parameter name (Template:Flickr): \"1\"",
+   "description": "British Grand Prix 2026 Silverstone",
+   "date": "2026-07-04 15:07:42",
+   "restrictions": "",
+   "width": 6000,
+   "height": 4000,
+   "size": 3722816,
+   "mime": "image/jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cadillac_F1_Car_(55382810597).jpg",
+   "problem_categories": []
+  }
+ }
+]
