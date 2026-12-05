@@ -1,0 +1,50 @@
+[
+ {
+  "file": "File:Juwan_Howard_Michigan.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Juwan_Howard_Michigan.jpg",
+  "path": "fetch/files/2026-12-05-p1/Juwan_Howard_Michigan.jpg",
+  "status": "ok",
+  "bytes": 12710011,
+  "meta": {
+   "title": "File:Juwan Howard Michigan.jpg",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "usage_terms": "Creative Commons Attribution-Share Alike 2.0",
+   "artist": "Marc-Gr\u00e9gor Campredon",
+   "credit": "8V6A1595",
+   "description": "8V6A1595",
+   "date": "2020-01-31 13:35",
+   "restrictions": "",
+   "width": 4995,
+   "height": 3330,
+   "size": 12710011,
+   "mime": "image/jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Juwan_Howard_Michigan.jpg",
+   "problem_categories": []
+  }
+ },
+ {
+  "file": "File:UM_Western_09.04.21_0733_(51427279726).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/UM_Western_09.04.21_0733_%2851427279726%29.jpg",
+  "path": "fetch/files/2026-12-05-p1/UM_Western_09.04.21_0733__51427279726_.jpg",
+  "status": "ok",
+  "bytes": 1631137,
+  "meta": {
+   "title": "File:UM Western 09.04.21 0733 (51427279726).jpg",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "usage_terms": "Creative Commons Attribution 2.0",
+   "artist": "Maize &amp; Blue Nation",
+   "credit": "UM_Western_09.04.21_0733",
+   "description": "UM_Western_09.04.21_0733",
+   "date": "2021-09-03 23:42",
+   "restrictions": "",
+   "width": 5506,
+   "height": 3671,
+   "size": 1631137,
+   "mime": "image/jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:UM_Western_09.04.21_0733_(51427279726).jpg",
+   "problem_categories": []
+  }
+ }
+]
