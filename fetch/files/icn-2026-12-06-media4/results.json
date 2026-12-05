@@ -1,0 +1,74 @@
+[
+ {
+  "file": "File:Baltimore,_Maryland_skyline.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Baltimore%2C_Maryland_skyline.jpg",
+  "path": "fetch/files/icn-2026-12-06-media4/Baltimore__Maryland_skyline.jpg",
+  "status": "ok",
+  "bytes": 5881308,
+  "meta": {
+   "title": "File:Baltimore, Maryland skyline.jpg",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "usage_terms": "Creative Commons Attribution 4.0",
+   "artist": "Quintin Soloviev",
+   "credit": "Own work",
+   "description": "The skyline of Baltimore, Maryland",
+   "date": "2025-08-07 10:36:17",
+   "restrictions": "",
+   "width": 7988,
+   "height": 4793,
+   "size": 5881308,
+   "mime": "image/jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Baltimore,_Maryland_skyline.jpg",
+   "problem_categories": []
+  }
+ },
+ {
+  "file": "File:Palm_trees_beside_Dangote_Refinery_at_leki_village_Lagos_Nigeria.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Palm_trees_beside_Dangote_Refinery_at_leki_village_Lagos_Nigeria.jpg",
+  "path": "fetch/files/icn-2026-12-06-media4/Palm_trees_beside_Dangote_Refinery_at_leki_village_Lagos_Nigeria.jpg",
+  "status": "ok",
+  "bytes": 13852749,
+  "meta": {
+   "title": "File:Palm trees beside Dangote Refinery at leki village Lagos Nigeria.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "usage_terms": "Creative Commons Attribution-Share Alike 4.0",
+   "artist": "GodwinPaya",
+   "credit": "Own work",
+   "description": "Palm trees beside Dangote Refinery at leki village Lagos Nigeria",
+   "date": "2018-05-03 02:26:23",
+   "restrictions": "",
+   "width": 5472,
+   "height": 3648,
+   "size": 13852749,
+   "mime": "image/jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Palm_trees_beside_Dangote_Refinery_at_leki_village_Lagos_Nigeria.jpg",
+   "problem_categories": []
+  }
+ },
+ {
+  "file": "File:Microsoft_Redmond_Campus_redevelopment_aerial_view,_Sept._2021.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Microsoft_Redmond_Campus_redevelopment_aerial_view%2C_Sept._2021.jpg",
+  "path": "fetch/files/icn-2026-12-06-media4/Microsoft_Redmond_Campus_redevelopment_aerial_view__Sept._2021.jpg",
+  "status": "ok",
+  "bytes": 6906050,
+  "meta": {
+   "title": "File:Microsoft Redmond Campus redevelopment aerial view, Sept. 2021.jpg",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "usage_terms": "Creative Commons Attribution-Share Alike 2.0",
+   "artist": "Atomic Taco",
+   "credit": "Flickr",
+   "description": "The redevelopment of the Microsoft campus, the company's headquarters in Redmond, Washington, as seen from a plane flying to the east.",
+   "date": "2021-09-26",
+   "restrictions": "",
+   "width": 5184,
+   "height": 3456,
+   "size": 6906050,
+   "mime": "image/jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Microsoft_Redmond_Campus_redevelopment_aerial_view,_Sept._2021.jpg",
+   "problem_categories": []
+  }
+ }
+]
