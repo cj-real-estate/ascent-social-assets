@@ -1,0 +1,10 @@
+File:WeWorkTheVaultDenverCO.jpg
+File:Naples_-_Sunset_at_pier.jpg
+search: filemime:video/webm Denver
+search: filemime:video/webm Colorado city
+search: filemime:video/webm Florida beach
+search: filemime:video/webm Gulf of Mexico
+search: filemime:video/webm Manhattan skyline
+search: filemime:video/webm office building
+search: Ritz-Carlton New York Central Park
+search: Hotel St. Moritz New York 50 Central Park South
