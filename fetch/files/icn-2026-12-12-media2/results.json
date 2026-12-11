@@ -1,0 +1,74 @@
+[
+ {
+  "file": "File:Drone_video_of_wind_turbine_near_Kunda_in_Estonia.webm",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Drone_video_of_wind_turbine_near_Kunda_in_Estonia.webm",
+  "path": "fetch/files/icn-2026-12-12-media2/Drone_video_of_wind_turbine_near_Kunda_in_Estonia.webm",
+  "status": "ok",
+  "bytes": 25093420,
+  "meta": {
+   "title": "File:Drone video of wind turbine near Kunda in Estonia.webm",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "usage_terms": "Creative Commons Attribution-Share Alike 4.0",
+   "artist": "Sillerkiil",
+   "credit": "Own work",
+   "description": "Drone video of wind turbine near Kunda in Estonia",
+   "date": "2021-11-14",
+   "restrictions": "",
+   "width": 1920,
+   "height": 1080,
+   "size": 25093420,
+   "mime": "video/webm",
+   "page": "https://commons.wikimedia.org/wiki/File:Drone_video_of_wind_turbine_near_Kunda_in_Estonia.webm",
+   "problem_categories": []
+  }
+ },
+ {
+  "file": "File:Wind_turbines_railway.webm",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Wind_turbines_railway.webm",
+  "path": "fetch/files/icn-2026-12-12-media2/Wind_turbines_railway.webm",
+  "status": "ok",
+  "bytes": 3473895,
+  "meta": {
+   "title": "File:Wind turbines railway.webm",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "usage_terms": "Creative Commons Attribution-Share Alike 4.0",
+   "artist": "C Ford",
+   "credit": "Own work",
+   "description": "Wind turbines powering rail lubricating equipment. London, 2019 (I think)",
+   "date": "2019",
+   "restrictions": "",
+   "width": 1920,
+   "height": 1080,
+   "size": 3473895,
+   "mime": "video/webm",
+   "page": "https://commons.wikimedia.org/wiki/File:Wind_turbines_railway.webm",
+   "problem_categories": []
+  }
+ },
+ {
+  "file": "File:Four_Seasons_Toronto_2025-05-07.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Four_Seasons_Toronto_2025-05-07.jpg",
+  "path": "fetch/files/icn-2026-12-12-media2/Four_Seasons_Toronto_2025-05-07.jpg",
+  "status": "ok",
+  "bytes": 4464420,
+  "meta": {
+   "title": "File:Four Seasons Toronto 2025-05-07.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "usage_terms": "Creative Commons Attribution-Share Alike 4.0",
+   "artist": "JK Liu",
+   "credit": "Own work",
+   "description": "Four Seasons Hotel and Residences in Toronto",
+   "date": "2025-05-07",
+   "restrictions": "",
+   "width": 4980,
+   "height": 7470,
+   "size": 4464420,
+   "mime": "image/jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Four_Seasons_Toronto_2025-05-07.jpg",
+   "problem_categories": []
+  }
+ }
+]
