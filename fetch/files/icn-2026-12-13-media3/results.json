@@ -1,0 +1,50 @@
+[
+ {
+  "file": "File:Thier-Galerie_Dortmund_-_Rolltreppen_2017.webm",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Thier-Galerie_Dortmund_-_Rolltreppen_2017.webm",
+  "path": "fetch/files/icn-2026-12-13-media3/Thier-Galerie_Dortmund_-_Rolltreppen_2017.webm",
+  "status": "ok",
+  "bytes": 53075715,
+  "meta": {
+   "title": "File:Thier-Galerie Dortmund - Rolltreppen 2017.webm",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "usage_terms": "Creative Commons Attribution-Share Alike 4.0",
+   "artist": "HendrixHammer",
+   "credit": "Own work",
+   "description": "Nicht \u201eTier-Gallerie\u201c, sondern \u201eThier-Gallerie\u201c!",
+   "date": "2017-04-15 16:25:10",
+   "restrictions": "",
+   "width": 3840,
+   "height": 2160,
+   "size": 53075715,
+   "mime": "video/webm",
+   "page": "https://commons.wikimedia.org/wiki/File:Thier-Galerie_Dortmund_-_Rolltreppen_2017.webm",
+   "problem_categories": []
+  }
+ },
+ {
+  "file": "File:Black_Friday_brasileira.webm",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Black_Friday_brasileira.webm",
+  "path": "fetch/files/icn-2026-12-13-media3/Black_Friday_brasileira.webm",
+  "status": "ok",
+  "bytes": 69422413,
+  "meta": {
+   "title": "File:Black Friday brasileira.webm",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "usage_terms": "Creative Commons Attribution 3.0",
+   "artist": "TV BrasilGov",
+   "credit": "YouTube: Black Friday brasileira \u2013 View/save archived versions on archive.org",
+   "description": "03.09.2019 - Pensada para aquecer a economia do pa\u00eds, a Semana do Brasil pode ser vantajosa para quem gosta de pechinchar.",
+   "date": "2019-09-03",
+   "restrictions": "",
+   "width": 1920,
+   "height": 1080,
+   "size": 69422413,
+   "mime": "video/webm",
+   "page": "https://commons.wikimedia.org/wiki/File:Black_Friday_brasileira.webm",
+   "problem_categories": []
+  }
+ }
+]
