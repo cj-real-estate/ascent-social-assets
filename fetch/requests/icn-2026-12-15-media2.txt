@@ -1,0 +1,12 @@
+File:Cleveland - Vault Opening Procedure video.webm
+File:The crystallization phenomenon when liquid gold solidifies is full of dendrites..webm
+File:Craftsmen making gold leaf, Mandalay, Myanmar - 20141208.webm
+File:Austin, Texas filmed with a drone.webm
+File:Kingdom Tower - panoramio.jpg
+File:Kingdom tower (AA jhr) - Flickr.jpg
+File:Riyadh Skyline showing the King Abdullah Financial District (KAFD) and the famous Kingdom Tower.jpg | 2560
+search: forklift filetype:video filesize:<90000
+search: container terminal filetype:video filesize:<90000
+search: factory assembly line filetype:video filesize:<90000
+search: semi truck filetype:video filesize:<90000
+search: Alwaleed bin Talal
