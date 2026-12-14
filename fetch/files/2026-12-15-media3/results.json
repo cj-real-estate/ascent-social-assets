@@ -1,0 +1,107 @@
+[
+ {
+  "file": "File:Aerial_View_of_The_Vessel_at_Hudson_Yards,_New_York_City.webm",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Aerial_View_of_The_Vessel_at_Hudson_Yards%2C_New_York_City.webm",
+  "path": "fetch/files/2026-12-15-media3/Aerial_View_of_The_Vessel_at_Hudson_Yards__New_York_City.webm",
+  "status": "ok",
+  "bytes": 46296578,
+  "meta": {
+   "title": "File:Aerial View of The Vessel at Hudson Yards, New York City.webm",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "usage_terms": "Creative Commons Attribution 3.0",
+   "artist": "Gothamist",
+   "credit": "YouTube: Aerial View of The Vessel at Hudson Yards, New York City \u2013 View/save archived versions on archive.org",
+   "description": "An aerial look at The Vessel, the new, $150 million public art installation at Hudson Yards. The piece was designed by Thomas Heatherwick. Filmed by Jake Dobkin / Gothamist Music: \"Delight\" by Nctrnm, FreeMusicArchive.org MORE GOTHAMIST FILMS Youtube: https://www.youtube.com/Gothamist Dailymotion: http://www.dailymotion.com/Gothamist GOTHAMIST ACROSS THE WEB Gothamist.com: http://gothamist.com Facebook: https://www.facebook.com/Gothamist/ Twitter: https://twitter.com/gothamist Instagram: https:/",
+   "date": "2019-03-09",
+   "restrictions": "",
+   "width": 1920,
+   "height": 1080,
+   "size": 46296578,
+   "mime": "video/webm",
+   "page": "https://commons.wikimedia.org/wiki/File:Aerial_View_of_The_Vessel_at_Hudson_Yards,_New_York_City.webm",
+   "problem_categories": []
+  }
+ },
+ {
+  "file": "File:Emergency_response_near_former_Pfizer_Building.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Emergency_response_near_former_Pfizer_Building.jpg",
+  "path": "fetch/files/2026-12-15-media3/Emergency_response_near_former_Pfizer_Building.jpg",
+  "status": "ok",
+  "bytes": 4256180,
+  "meta": {
+   "title": "File:Emergency response near former Pfizer Building.jpg",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "usage_terms": "Creative Commons Attribution 4.0",
+   "artist": "Tessa Bury",
+   "credit": "Own work",
+   "description": "NYPD officers, emergency vehicles, and construction workers near the former Pfizer Building at 235 East 42nd Street in Midtown Manhattan on Tuesday, July 7, 2026.",
+   "date": "2026-07-07 14:57:26",
+   "restrictions": "",
+   "width": 3544,
+   "height": 2363,
+   "size": 4256180,
+   "mime": "image/jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Emergency_response_near_former_Pfizer_Building.jpg",
+   "problem_categories": []
+  }
+ },
+ {
+  "file": "File:Upbeat_Forever_(ISRC_USUAN1500063).mp3",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Upbeat_Forever_%28ISRC_USUAN1500063%29.mp3",
+  "path": "fetch/files/2026-12-15-media3/Upbeat_Forever__ISRC_USUAN1500063_.mp3",
+  "status": "ok",
+  "bytes": 6232368,
+  "meta": {
+   "title": "File:Upbeat Forever (ISRC USUAN1500063).mp3",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "usage_terms": "Creative Commons Attribution 3.0",
+   "artist": "Kevin MacLeod",
+   "credit": "mp3: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Upbeat%20Forever.mp3 Info: https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1500063",
+   "description": "Upbeat Forever Ska! Ska! Ska! At least, I hope it gives that impression. Works pretty well for a lively background to most anything! This was written for an improv comedy group... so they would have something reasonable to sing to - if an audience member suggests it.",
+   "date": "2015-09-23",
+   "restrictions": "",
+   "width": 0,
+   "height": 0,
+   "size": 6232368,
+   "mime": "audio/mpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Upbeat_Forever_(ISRC_USUAN1500063).mp3",
+   "problem_categories": []
+  }
+ },
+ {
+  "file": "File:Jason_Shaw_-_SNAPPY.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Jason_Shaw_-_SNAPPY.ogg",
+  "path": "fetch/files/2026-12-15-media3/Jason_Shaw_-_SNAPPY.ogg",
+  "status": "ok",
+  "bytes": 1238410,
+  "meta": {
+   "title": "File:Jason Shaw - SNAPPY.ogg",
+   "license": "CC BY 3.0 us",
+   "license_url": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+   "usage_terms": "Creative Commons Attribution 3.0 us",
+   "artist": "Jason Shaw",
+   "credit": "SNAPPY by Jason Shaw",
+   "description": "SNAPPY by Jason Shaw",
+   "date": "2011-08-17",
+   "restrictions": "",
+   "width": 0,
+   "height": 0,
+   "size": 1238410,
+   "mime": "application/ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jason_Shaw_-_SNAPPY.ogg",
+   "problem_categories": []
+  }
+ },
+ {
+  "search": "\"11 Madison Avenue\"",
+  "status": {
+   "code": "cirrussearch-too-busy-error",
+   "info": "Search is currently too busy. Please try again later.",
+   "docref": "See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes."
+  },
+  "candidates": []
+ }
+]
