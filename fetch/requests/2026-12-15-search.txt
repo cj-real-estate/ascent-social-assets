@@ -1,0 +1,20 @@
+search: "Ryan Serhant"
+search: incategory:"Ryan Serhant"
+search: Ashmont station Dorchester
+search: Dorchester Avenue Boston
+search: incategory:"Ashmont (MBTA station)"
+search: Greenpoint "West Street" tower
+search: Greenpoint Brooklyn waterfront
+search: Greenpoint Landing
+search: "235 East 42nd Street"
+search: Pfizer building 42nd Street
+search: "Tudor City" 42nd Street
+search: Austin Texas drone filetype:video
+search: Austin skyline filetype:video
+search: Manhattan Midtown drone filetype:video
+search: New York skyline aerial filetype:video
+search: Brooklyn waterfront filetype:video
+search: Boston aerial filetype:video
+search: apartment construction filetype:video
+search: Groma Seth Priebatsch
+search: Austin apartment complex
