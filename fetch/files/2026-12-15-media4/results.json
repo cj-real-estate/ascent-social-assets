@@ -1,0 +1,54 @@
+[
+ {
+  "file": "File:Metropolitan_Life_North_Building.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Metropolitan_Life_North_Building.jpg",
+  "path": "fetch/files/2026-12-15-media4/Metropolitan_Life_North_Building.jpg",
+  "status": "ok",
+  "bytes": 587013,
+  "meta": {
+   "title": "File:Metropolitan Life North Building.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "usage_terms": "Creative Commons Attribution-Share Alike 4.0",
+   "artist": "Kidfly182",
+   "credit": "Own work",
+   "description": "Metropolitan Life North Building",
+   "date": "2023-03-08 14:11:41",
+   "restrictions": "",
+   "width": 1536,
+   "height": 2048,
+   "size": 587013,
+   "mime": "image/jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Metropolitan_Life_North_Building.jpg",
+   "problem_categories": []
+  }
+ },
+ {
+  "file": "File:11_Madison_Avenue.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/11_Madison_Avenue.jpg",
+  "path": "fetch/files/2026-12-15-media4/11_Madison_Avenue.jpg",
+  "status": "http 404",
+  "bytes": 0,
+  "meta": {
+   "error": "file not found"
+  }
+ },
+ {
+  "search": "\"Metropolitan Life North Building\"",
+  "status": {
+   "code": "cirrussearch-too-busy-error",
+   "info": "Search is currently too busy. Please try again later.",
+   "docref": "See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes."
+  },
+  "candidates": []
+ },
+ {
+  "search": "\"Eleven Madison\" building",
+  "status": {
+   "code": "cirrussearch-too-busy-error",
+   "info": "Search is currently too busy. Please try again later.",
+   "docref": "See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes."
+  },
+  "candidates": []
+ }
+]
