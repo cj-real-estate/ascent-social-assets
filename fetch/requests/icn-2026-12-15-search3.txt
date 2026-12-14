@@ -1,0 +1,11 @@
+search: gold filetype:video filesize:<80000
+search: bank vault filetype:video filesize:<80000
+search: Texas filetype:video filesize:<80000
+search: Austin Texas drone filetype:video filesize:<80000
+search: warehouse forklift filetype:video filesize:<80000
+search: factory robot filetype:video filesize:<80000
+search: truck highway drone filetype:video filesize:<80000
+search: container ship port filetype:video filesize:<80000
+search: Legoland filetype:video
+search: Alwaleed
+search: Kingdom Tower Riyadh
