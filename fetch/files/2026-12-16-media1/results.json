@@ -1,0 +1,98 @@
+[
+ {
+  "file": "File:Vladislav-doronin-una-residences.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Vladislav-doronin-una-residences.jpg",
+  "path": "fetch/files/2026-12-16-media1/Vladislav-doronin-una-residences.jpg",
+  "status": "ok",
+  "bytes": 2078948,
+  "meta": {
+   "title": "File:Vladislav-doronin-una-residences.jpg",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "usage_terms": "Creative Commons Attribution-Share Alike 3.0",
+   "artist": "Gesi Schilling",
+   "credit": "Gesi Schilling",
+   "description": "Vladislav Doronin at the Una Residences",
+   "date": "2018-04-09",
+   "restrictions": "",
+   "width": 5319,
+   "height": 3546,
+   "size": 2078948,
+   "mime": "image/jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Vladislav-doronin-una-residences.jpg",
+   "problem_categories": []
+  }
+ },
+ {
+  "file": "File:Kenneth_C._Griffin.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Kenneth_C._Griffin.jpg",
+  "path": "fetch/files/2026-12-16-media1/Kenneth_C._Griffin.jpg",
+  "status": "ok",
+  "bytes": 39626,
+  "meta": {
+   "title": "File:Kenneth C. Griffin.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "usage_terms": "Creative Commons Attribution-Share Alike 4.0",
+   "artist": "Paul Elledge",
+   "credit": "https://www.citadel.com/who-we-are/leadership/",
+   "description": "This is a picture of Kenneth C. Griffin",
+   "date": "2026-02-26",
+   "restrictions": "",
+   "width": 500,
+   "height": 500,
+   "size": 39626,
+   "mime": "image/jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kenneth_C._Griffin.jpg",
+   "problem_categories": []
+  }
+ },
+ {
+  "file": "File:South-Los-Angeles-garden-apartments-near-Crenshaw-Boulevard-view-from-north-August-2014.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/South-Los-Angeles-garden-apartments-near-Crenshaw-Boulevard-view-from-north-August-2014.jpg",
+  "path": "fetch/files/2026-12-16-media1/South-Los-Angeles-garden-apartments-near-Crenshaw-Boulevard-view-from-north-August-2014.jpg",
+  "status": "ok",
+  "bytes": 4267718,
+  "meta": {
+   "title": "File:South-Los-Angeles-garden-apartments-near-Crenshaw-Boulevard-view-from-north-August-2014.jpg",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "usage_terms": "Creative Commons Zero, Public Domain Dedication",
+   "artist": "Alfred Twu",
+   "credit": "Own work",
+   "description": "Large apartment complex near Crenshaw Blvd",
+   "date": "2014-08-20 11:08:49",
+   "restrictions": "",
+   "width": 2880,
+   "height": 1814,
+   "size": 4267718,
+   "mime": "image/jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:South-Los-Angeles-garden-apartments-near-Crenshaw-Boulevard-view-from-north-August-2014.jpg",
+   "problem_categories": []
+  }
+ },
+ {
+  "file": "File:South-Los-Angeles-apartment-buildings-Aerial-view-from-north-August-2014.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/South-Los-Angeles-apartment-buildings-Aerial-view-from-north-August-2014.jpg",
+  "path": "fetch/files/2026-12-16-media1/South-Los-Angeles-apartment-buildings-Aerial-view-from-north-August-2014.jpg",
+  "status": "ok",
+  "bytes": 4176884,
+  "meta": {
+   "title": "File:South-Los-Angeles-apartment-buildings-Aerial-view-from-north-August-2014.jpg",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "usage_terms": "Creative Commons Zero, Public Domain Dedication",
+   "artist": "Alfred Twu",
+   "credit": "Own work",
+   "description": "Mid-rise and low-rise apartment buildings in South Los Angeles",
+   "date": "2014-08-20 11:09:15",
+   "restrictions": "",
+   "width": 2817,
+   "height": 1793,
+   "size": 4176884,
+   "mime": "image/jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:South-Los-Angeles-apartment-buildings-Aerial-view-from-north-August-2014.jpg",
+   "problem_categories": []
+  }
+ }
+]
