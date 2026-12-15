@@ -1,0 +1,50 @@
+[
+ {
+  "file": "File:View_of_the_Hollywood_Hills_with_the_Griffith_Observatory.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/View_of_the_Hollywood_Hills_with_the_Griffith_Observatory.jpg",
+  "path": "fetch/files/2026-12-16-media3/View_of_the_Hollywood_Hills_with_the_Griffith_Observatory.jpg",
+  "status": "ok",
+  "bytes": 6708802,
+  "meta": {
+   "title": "File:View of the Hollywood Hills with the Griffith Observatory.jpg",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "usage_terms": "Creative Commons Attribution 4.0",
+   "artist": "Mundanemetal",
+   "credit": "Own work",
+   "description": "View of the Hollywood Hills from Barnsdall Park with the Griffith Observatory in view.",
+   "date": "2025-12-08 14:41:03",
+   "restrictions": "",
+   "width": 4032,
+   "height": 3024,
+   "size": 6708802,
+   "mime": "image/jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:View_of_the_Hollywood_Hills_with_the_Griffith_Observatory.jpg",
+   "problem_categories": []
+  }
+ },
+ {
+  "file": "File:Hollywood_Hills,_Los_Angeles,_United_States_(Unsplash_Ju8UiPC5WjE).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Hollywood_Hills%2C_Los_Angeles%2C_United_States_%28Unsplash_Ju8UiPC5WjE%29.jpg",
+  "path": "fetch/files/2026-12-16-media3/Hollywood_Hills__Los_Angeles__United_States__Unsplash_Ju8UiPC5WjE_.jpg",
+  "status": "ok",
+  "bytes": 11395188,
+  "meta": {
+   "title": "File:Hollywood Hills, Los Angeles, United States (Unsplash Ju8UiPC5WjE).jpg",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "usage_terms": "Creative Commons Zero, Public Domain Dedication",
+   "artist": "Blake Hunter blakeh",
+   "credit": "https://unsplash.com/photos/Ju8UiPC5WjE Image at the Wayback Machine Gallery at the Wayback Machine",
+   "description": "Hollywood Hills, Los Angeles, United States",
+   "date": "2017-03-15",
+   "restrictions": "",
+   "width": 5472,
+   "height": 3648,
+   "size": 11395188,
+   "mime": "image/jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hollywood_Hills,_Los_Angeles,_United_States_(Unsplash_Ju8UiPC5WjE).jpg",
+   "problem_categories": []
+  }
+ }
+]
