@@ -1,0 +1,50 @@
+[
+ {
+  "file": "File:Palm_Beach,_Florida.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Palm_Beach%2C_Florida.jpg",
+  "path": "fetch/files/2026-12-16-media2/Palm_Beach__Florida.jpg",
+  "status": "ok",
+  "bytes": 4696238,
+  "meta": {
+   "title": "File:Palm Beach, Florida.jpg",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "usage_terms": "Creative Commons Attribution 4.0",
+   "artist": "Quintin Soloviev",
+   "credit": "Own work",
+   "description": "Aerial view of Palm Beach, Florida, a town of 9,245 residents on a barrier island between the Intracoastal Waterway and the Atlantic Ocean, with the Palm Beach Marina in the foreground.",
+   "date": "2026-12-07 21:36:44",
+   "restrictions": "",
+   "width": 7187,
+   "height": 4313,
+   "size": 4696238,
+   "mime": "image/jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Palm_Beach,_Florida.jpg",
+   "problem_categories": []
+  }
+ },
+ {
+  "file": "File:SXSW-2024-studio-OB7A1814-Justin_Tranter.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/SXSW-2024-studio-OB7A1814-Justin_Tranter.jpg",
+  "path": "fetch/files/2026-12-16-media2/SXSW-2024-studio-OB7A1814-Justin_Tranter.jpg",
+  "status": "ok",
+  "bytes": 15822200,
+  "meta": {
+   "title": "File:SXSW-2024-studio-OB7A1814-Justin Tranter.jpg",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "usage_terms": "Creative Commons Attribution 4.0",
+   "artist": "Fuzheado",
+   "credit": "Own work",
+   "description": "South by Southwest 2024, Austin, Texas, WikiPortraits Studio \u2013 Justin Tranter",
+   "date": "2024-03-11",
+   "restrictions": "personality",
+   "width": 3840,
+   "height": 5760,
+   "size": 15822200,
+   "mime": "image/jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:SXSW-2024-studio-OB7A1814-Justin_Tranter.jpg",
+   "problem_categories": []
+  }
+ }
+]
