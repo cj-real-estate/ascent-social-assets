@@ -1,0 +1,74 @@
+[
+ {
+  "file": "File:2nd_March_2013_Sandpipers_on_the_beach_near_St_Augustine,_Florida.webm",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/2nd_March_2013_Sandpipers_on_the_beach_near_St_Augustine%2C_Florida.webm",
+  "path": "fetch/files/icn-2026-12-16-media5/2nd_March_2013_Sandpipers_on_the_beach_near_St_Augustine__Florida.webm",
+  "status": "ok",
+  "bytes": 13854242,
+  "meta": {
+   "title": "File:2nd March 2013 Sandpipers on the beach near St Augustine, Florida.webm",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "usage_terms": "Creative Commons Zero, Public Domain Dedication",
+   "artist": "Rupertmaesglas",
+   "credit": "Own work",
+   "description": "Sandpipers on the beach near St. Augustine, Florida, United States.",
+   "date": "2013-03-02",
+   "restrictions": "",
+   "width": 1920,
+   "height": 1080,
+   "size": 13854242,
+   "mime": "video/webm",
+   "page": "https://commons.wikimedia.org/wiki/File:2nd_March_2013_Sandpipers_on_the_beach_near_St_Augustine,_Florida.webm",
+   "problem_categories": []
+  }
+ },
+ {
+  "file": "File:Ocean_surface_waves_07.ogv",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Ocean_surface_waves_07.ogv",
+  "path": "fetch/files/icn-2026-12-16-media5/Ocean_surface_waves_07.ogv",
+  "status": "ok",
+  "bytes": 18664921,
+  "meta": {
+   "title": "File:Ocean surface waves 07.ogv",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "usage_terms": "Creative Commons Zero, Public Domain Dedication",
+   "artist": "Mostafameraji",
+   "credit": "Own work",
+   "description": "In fluid dynamics, wind waves, or wind-generated waves, are water surface waves that occur on the free surface of bodies of water.",
+   "date": "2020-07-05",
+   "restrictions": "",
+   "width": 1920,
+   "height": 1080,
+   "size": 18664921,
+   "mime": "application/ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_07.ogv",
+   "problem_categories": []
+  }
+ },
+ {
+  "file": "File:Ocean_surface_waves_09.ogv",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Ocean_surface_waves_09.ogv",
+  "path": "fetch/files/icn-2026-12-16-media5/Ocean_surface_waves_09.ogv",
+  "status": "ok",
+  "bytes": 15442896,
+  "meta": {
+   "title": "File:Ocean surface waves 09.ogv",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "usage_terms": "Creative Commons Zero, Public Domain Dedication",
+   "artist": "Mostafameraji",
+   "credit": "Own work",
+   "description": "In fluid dynamics, wind waves, or wind-generated waves, are water surface waves that occur on the free surface of bodies of water.",
+   "date": "2020-07-05",
+   "restrictions": "",
+   "width": 1920,
+   "height": 1080,
+   "size": 15442896,
+   "mime": "application/ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_09.ogv",
+   "problem_categories": []
+  }
+ }
+]
