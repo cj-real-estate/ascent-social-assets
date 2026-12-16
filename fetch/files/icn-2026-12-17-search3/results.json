@@ -1,0 +1,175 @@
+[
+ {
+  "search": "filetype:video basketball game",
+  "status": {
+   "code": "cirrussearch-too-busy-error",
+   "info": "Search is currently too busy. Please try again later.",
+   "docref": "See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes."
+  },
+  "candidates": []
+ },
+ {
+  "search": "filetype:video basketball arena crowd",
+  "status": "ok",
+  "candidates": []
+ },
+ {
+  "search": "filetype:video Sacramento",
+  "status": {
+   "code": "cirrussearch-too-busy-error",
+   "info": "Search is currently too busy. Please try again later.",
+   "docref": "See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes."
+  },
+  "candidates": []
+ },
+ {
+  "search": "filetype:video Marilyn Monroe",
+  "status": {
+   "code": "cirrussearch-too-busy-error",
+   "info": "Search is currently too busy. Please try again later.",
+   "docref": "See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes."
+  },
+  "candidates": []
+ },
+ {
+  "search": "filetype:video Elvis Presley trailer",
+  "status": {
+   "code": "cirrussearch-too-busy-error",
+   "info": "Search is currently too busy. Please try again later.",
+   "docref": "See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes."
+  },
+  "candidates": []
+ },
+ {
+  "search": "filetype:video sneakers",
+  "status": {
+   "code": "cirrussearch-too-busy-error",
+   "info": "Search is currently too busy. Please try again later.",
+   "docref": "See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes."
+  },
+  "candidates": []
+ },
+ {
+  "search": "filetype:video shopping mall",
+  "status": {
+   "code": "cirrussearch-too-busy-error",
+   "info": "Search is currently too busy. Please try again later.",
+   "docref": "See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes."
+  },
+  "candidates": []
+ },
+ {
+  "search": "filetype:video Sacramento Kings",
+  "status": {
+   "code": "cirrussearch-too-busy-error",
+   "info": "Search is currently too busy. Please try again later.",
+   "docref": "See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes."
+  },
+  "candidates": []
+ },
+ {
+  "file": "File:John Morris Bass Pro.jpg",
+  "status": "meta only",
+  "meta": {
+   "title": "File:John Morris Bass Pro.jpg",
+   "license": "Public domain",
+   "license_url": "",
+   "usage_terms": "Public domain",
+   "artist": "LaVonda Walton; USFWS",
+   "credit": "USFWS",
+   "description": "John Morris, founder of Bass Pro Shops. Photo is a derivative of [File:Sally Jewell and Johnny Morris with students.jpg https://commons.wikimedia.org/wiki/File:Sally_Jewell_and_Johnny_Morris_with_students.jpg].",
+   "date": "2013-06-03 14:28:13",
+   "restrictions": "",
+   "width": 381,
+   "height": 558,
+   "size": 168708,
+   "mime": "image/jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:John_Morris_Bass_Pro.jpg",
+   "problem_categories": []
+  }
+ },
+ {
+  "file": "File:Bass Pro Shops Outdoor World.jpg",
+  "status": "meta only",
+  "meta": {
+   "title": "File:Bass Pro Shops Outdoor World.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "usage_terms": "Creative Commons Attribution-Share Alike 4.0",
+   "artist": "Leijurv",
+   "credit": "Own work",
+   "description": "An exterior view of Bass Pro Shops Outdoor World at Promenade Shops at Orchard Valley, California",
+   "date": "2017-12-02 17:11:46",
+   "restrictions": "",
+   "width": 4048,
+   "height": 3036,
+   "size": 4510835,
+   "mime": "image/jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bass_Pro_Shops_Outdoor_World.jpg",
+   "problem_categories": []
+  }
+ },
+ {
+  "file": "File:Johnny Morris Outdoor World - Cincinnati Mills Mall (9762475926).jpg",
+  "status": "meta only",
+  "meta": {
+   "title": "File:Johnny Morris Outdoor World - Cincinnati Mills Mall (9762475926).jpg",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "usage_terms": "Creative Commons Attribution-Share Alike 2.0",
+   "artist": "Mike Kalasnik from Fort Mill, USA",
+   "credit": "Johnny Morris Outdoor World - Cincinnati Mills Mall Uploaded by AlbertHerring",
+   "description": "Johnny Morris Outdoor World - Cincinnati Mills Mall",
+   "date": "2013-07-23 18:16",
+   "restrictions": "",
+   "width": 3010,
+   "height": 2052,
+   "size": 2906530,
+   "mime": "image/jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Johnny_Morris_Outdoor_World_-_Cincinnati_Mills_Mall_(9762475926).jpg",
+   "problem_categories": []
+  }
+ },
+ {
+  "file": "File:Icahn Enterprises Logo.gif",
+  "status": "meta only",
+  "meta": {
+   "title": "File:Icahn Enterprises Logo.gif",
+   "license": "Public domain",
+   "license_url": "",
+   "usage_terms": "Public domain",
+   "artist": "Icahn Enterprises",
+   "credit": "This file was extracted from:http://www.ielp.com/",
+   "description": "Icahn Enterprises logo",
+   "date": "2013-07-06 17:18:37",
+   "restrictions": "trademarked",
+   "width": 490,
+   "height": 45,
+   "size": 5146,
+   "mime": "image/gif",
+   "page": "https://commons.wikimedia.org/wiki/File:Icahn_Enterprises_Logo.gif",
+   "problem_categories": []
+  }
+ },
+ {
+  "file": "File:Los Angeles Port Police- Bring in Shaq (2023).webm",
+  "status": "meta only",
+  "meta": {
+   "title": "File:Los Angeles Port Police- Bring in Shaq (2023).webm",
+   "license": "Public domain",
+   "license_url": "",
+   "usage_terms": "Public domain",
+   "artist": "Port of Los Angeles",
+   "credit": "YouTube: Los Angeles Port Police: Bring in Shaq (2023) \u2013 View/save archived versions on archive.org",
+   "description": "From the Los Angeles Port Police: Big thanks to Shaq for his continued support for law enforcement and spending time with his old police department. It was great to see him back in our uniform! Apply today: https://portofla.org/joinportpd Follow @laportpolice on Instagram for more! . . . The Port of Los Angeles is America\u2019s Port\u00ae\u2014the nation\u2019s #1 container port and the global model for sustainability, security, and social responsibility. Learn more at https://www.portoflosangeles.org. Follow the ",
+   "date": "2023-09-15",
+   "restrictions": "",
+   "width": 1920,
+   "height": 1080,
+   "size": 16230006,
+   "mime": "video/webm",
+   "page": "https://commons.wikimedia.org/wiki/File:Los_Angeles_Port_Police-_Bring_in_Shaq_(2023).webm",
+   "problem_categories": []
+  }
+ }
+]
