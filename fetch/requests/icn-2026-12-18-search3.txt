@@ -1,0 +1,9 @@
+search: Manhattan filetype:video filesize:<95000 filew:>1200
+search: Central Park New York filetype:video filesize:<95000 filew:>1200
+search: New York City skyline filetype:video filesize:<95000 filew:>1200
+search: Park Avenue filetype:video filesize:<95000 filew:>1200
+search: New York City drone filetype:video filesize:<95000 filew:>1200
+search: New York street taxi filetype:video filesize:<95000 filew:>1200
+search: Park Avenue Manhattan tulips OR winter OR night filetype:bitmap filew:>3000
+search: auction gavel OR auctioneer filetype:video filesize:<95000 filew:>1200
+search: Kourtney Kardashian filew:>1200 filetype:bitmap
