@@ -1,0 +1,6 @@
+search: Central Park New York filetype:video filesize:<95000
+search: New York skyline filetype:video filesize:<95000
+search: taxi New York filetype:video filesize:<95000
+search: Empire State Building filetype:video filesize:<95000
+search: Park Avenue Manhattan filew:>3000
+search: Central Park South skyline filew:>4000
