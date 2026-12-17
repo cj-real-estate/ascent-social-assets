@@ -1,0 +1,142 @@
+[
+ {
+  "file": "File:Time-lapse_above_10th_Avenue,_New_York.ogv",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Time-lapse_above_10th_Avenue%2C_New_York.ogv",
+  "path": "fetch/files/icn-2026-12-18-media2/Time-lapse_above_10th_Avenue__New_York.ogv",
+  "status": "ok",
+  "bytes": 15219277,
+  "meta": {
+   "title": "File:Time-lapse above 10th Avenue, New York.ogv",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "usage_terms": "Creative Commons Attribution-Share Alike 2.0",
+   "artist": "Vincent Lim Show Chen from Brooklyn, NY, U.S.",
+   "credit": "Time-lapse above 10th Avenue, New York",
+   "description": "Time-lapse above 10th Avenue, New York .mw-parser-output .messagebox{margin:4px 0;width:auto;border-collapse:collapse;border:2px solid var(--border-color-progressive,#6485d1);background-color:var(--background-color-neutral-subtle,#fbfcff);color:var(--color-base,#202122);box-sizing:border-box;border-inline-start-width:8px}.mw-parser-output .messagebox.mbox-small{font-size:88%;line-height:1.25em}.mw-parser-output .mbox-warning,.mw-parser-output .mbox-speedy{border:2px solid var(--border-color-erro",
+   "date": "2013-05-01 16:57",
+   "restrictions": "",
+   "width": 1280,
+   "height": 720,
+   "size": 15219277,
+   "mime": "application/ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Time-lapse_above_10th_Avenue,_New_York.ogv",
+   "problem_categories": []
+  }
+ },
+ {
+  "file": "File:NYC_congestion_pricing_-_cars_cross_after_midnight.webm",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/NYC_congestion_pricing_-_cars_cross_after_midnight.webm",
+  "path": "fetch/files/icn-2026-12-18-media2/NYC_congestion_pricing_-_cars_cross_after_midnight.webm",
+  "status": "ok",
+  "bytes": 9177862,
+  "meta": {
+   "title": "File:NYC congestion pricing - cars cross after midnight.webm",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "usage_terms": "Creative Commons Attribution-Share Alike 4.0",
+   "artist": "Legoktm",
+   "credit": "Own work",
+   "description": "Cars head south after crossing 60th St, paying the congestion pricing toll that just went into affect at midnight",
+   "date": "2025-01-05",
+   "restrictions": "",
+   "width": 1920,
+   "height": 1080,
+   "size": 9177862,
+   "mime": "video/webm",
+   "page": "https://commons.wikimedia.org/wiki/File:NYC_congestion_pricing_-_cars_cross_after_midnight.webm",
+   "problem_categories": []
+  }
+ },
+ {
+  "file": "File:NYC_congestion_pricing_-_cars_cross_after_midnight_2.webm",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NYC_congestion_pricing_-_cars_cross_after_midnight_2.webm",
+  "path": "fetch/files/icn-2026-12-18-media2/NYC_congestion_pricing_-_cars_cross_after_midnight_2.webm",
+  "status": "ok",
+  "bytes": 12679753,
+  "meta": {
+   "title": "File:NYC congestion pricing - cars cross after midnight 2.webm",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "usage_terms": "Creative Commons Attribution-Share Alike 4.0",
+   "artist": "Legoktm",
+   "credit": "Own work",
+   "description": "Cars head south after crossing 60th St, paying the congestion pricing toll that just went into affect at midnight",
+   "date": "2025-01-05",
+   "restrictions": "",
+   "width": 1920,
+   "height": 1080,
+   "size": 12679753,
+   "mime": "video/webm",
+   "page": "https://commons.wikimedia.org/wiki/File:NYC_congestion_pricing_-_cars_cross_after_midnight_2.webm",
+   "problem_categories": []
+  }
+ },
+ {
+  "search": "Central Park New York filetype:video filesize:<95000 filew:>1200",
+  "status": {
+   "code": "cirrussearch-too-busy-error",
+   "info": "Search is currently too busy. Please try again later.",
+   "docref": "See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes."
+  },
+  "candidates": []
+ },
+ {
+  "search": "New York skyline filetype:video filesize:<95000 filew:>1200",
+  "status": {
+   "code": "cirrussearch-too-busy-error",
+   "info": "Search is currently too busy. Please try again later.",
+   "docref": "See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes."
+  },
+  "candidates": []
+ },
+ {
+  "search": "New York taxi filetype:video filesize:<95000 filew:>1200",
+  "status": {
+   "code": "cirrussearch-too-busy-error",
+   "info": "Search is currently too busy. Please try again later.",
+   "docref": "See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes."
+  },
+  "candidates": []
+ },
+ {
+  "search": "Empire State Building filetype:video filesize:<95000 filew:>1200",
+  "status": {
+   "code": "cirrussearch-too-busy-error",
+   "info": "Search is currently too busy. Please try again later.",
+   "docref": "See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes."
+  },
+  "candidates": []
+ },
+ {
+  "search": "Park Avenue Manhattan view tulips filew:>3000",
+  "status": {
+   "code": "cirrussearch-too-busy-error",
+   "info": "Search is currently too busy. Please try again later.",
+   "docref": "See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes."
+  },
+  "candidates": []
+ },
+ {
+  "search": "Park Avenue median Upper East Side apartment buildings filew:>3000",
+  "status": "ok",
+  "candidates": []
+ },
+ {
+  "search": "skyline Central Park South from Central Park 2024 filew:>4000",
+  "status": {
+   "code": "cirrussearch-too-busy-error",
+   "info": "Search is currently too busy. Please try again later.",
+   "docref": "See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes."
+  },
+  "candidates": []
+ },
+ {
+  "search": "moving truck OR elevator OR doorman filetype:video New York filesize:<95000",
+  "status": {
+   "code": "cirrussearch-too-busy-error",
+   "info": "Search is currently too busy. Please try again later.",
+   "docref": "See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes."
+  },
+  "candidates": []
+ }
+]
