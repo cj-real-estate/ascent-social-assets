@@ -1,0 +1,50 @@
+[
+ {
+  "file": "File:PALM_BEACH_FLORIDA_AERIAL_2011.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/PALM_BEACH_FLORIDA_AERIAL_2011.jpg",
+  "path": "fetch/files/2026-12-18-media2/PALM_BEACH_FLORIDA_AERIAL_2011.jpg",
+  "status": "ok",
+  "bytes": 3173328,
+  "meta": {
+   "title": "File:PALM BEACH FLORIDA AERIAL 2011.jpg",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "usage_terms": "Creative Commons Attribution-Share Alike 3.0",
+   "artist": "Michael Kagdis",
+   "credit": "Proper Media Group",
+   "description": "Aerial photograph of the Town of Palm Beach",
+   "date": "2015-08-07 04:20:38",
+   "restrictions": "",
+   "width": 3872,
+   "height": 2178,
+   "size": 3173328,
+   "mime": "image/jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:PALM_BEACH_FLORIDA_AERIAL_2011.jpg",
+   "problem_categories": []
+  }
+ },
+ {
+  "file": "File:Town_of_Palm_Beach_-_lake_bikeway.JPG",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Town_of_Palm_Beach_-_lake_bikeway.JPG",
+  "path": "fetch/files/2026-12-18-media2/Town_of_Palm_Beach_-_lake_bikeway.JPG",
+  "status": "ok",
+  "bytes": 1880909,
+  "meta": {
+   "title": "File:Town of Palm Beach - lake bikeway.JPG",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "usage_terms": "Creative Commons Attribution-Share Alike 3.0",
+   "artist": "CZmarlin \u2014 Christopher Ziemnowicz, releases all rights but a photo credit would be appreciated if this image is used anywhere other than Wikipedia. Please leave a note at Wikipedia here. Thank you!",
+   "credit": "Own work",
+   "description": "View of part of the lake bikeway along the Lake Worth lagoon (Intracoastal Waterway) in the Town of Palm Beach, Florida, taken slightly north of Flagler Memorial bridge.",
+   "date": "2008-05-10",
+   "restrictions": "",
+   "width": 2592,
+   "height": 1944,
+   "size": 1880909,
+   "mime": "image/jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Town_of_Palm_Beach_-_lake_bikeway.JPG",
+   "problem_categories": []
+  }
+ }
+]
