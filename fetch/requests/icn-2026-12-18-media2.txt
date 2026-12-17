@@ -1,0 +1,11 @@
+File:Time-lapse above 10th Avenue, New York.ogv
+File:NYC congestion pricing - cars cross after midnight.webm
+File:NYC congestion pricing - cars cross after midnight 2.webm
+search: Central Park New York filetype:video filesize:<95000 filew:>1200
+search: New York skyline filetype:video filesize:<95000 filew:>1200
+search: New York taxi filetype:video filesize:<95000 filew:>1200
+search: Empire State Building filetype:video filesize:<95000 filew:>1200
+search: Park Avenue Manhattan view tulips filew:>3000
+search: Park Avenue median Upper East Side apartment buildings filew:>3000
+search: skyline Central Park South from Central Park 2024 filew:>4000
+search: moving truck OR elevator OR doorman filetype:video New York filesize:<95000
