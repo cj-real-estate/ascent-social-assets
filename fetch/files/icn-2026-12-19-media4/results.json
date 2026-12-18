@@ -1,0 +1,74 @@
+[
+ {
+  "file": "File:Michael_Dell_(52548152888).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Michael_Dell_%2852548152888%29.jpg",
+  "path": "fetch/files/icn-2026-12-19-media4/Michael_Dell__52548152888_.jpg",
+  "status": "ok",
+  "bytes": 433863,
+  "meta": {
+   "title": "File:Michael Dell (52548152888).jpg",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "usage_terms": "Creative Commons Attribution 2.0",
+   "artist": "Village Global",
+   "credit": "https://www.flickr.com/photos/villageglobal/52548152888/",
+   "description": "The Grove 2021",
+   "date": "2021",
+   "restrictions": "",
+   "width": 1875,
+   "height": 1250,
+   "size": 433863,
+   "mime": "image/jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Michael_Dell_(52548152888).jpg",
+   "problem_categories": []
+  }
+ },
+ {
+  "file": "File:SXSW_(201_of_601)_(15199148470).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/SXSW_%28201_of_601%29_%2815199148470%29.jpg",
+  "path": "fetch/files/icn-2026-12-19-media4/SXSW__201_of_601___15199148470_.jpg",
+  "status": "ok",
+  "bytes": 7030593,
+  "meta": {
+   "title": "File:SXSW (201 of 601) (15199148470).jpg",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "usage_terms": "Creative Commons Attribution 2.0",
+   "artist": "Anna Hanks from Austin, Texas, USA",
+   "credit": "https://www.flickr.com/photos/annaustin/15199148470/",
+   "description": "SXSW (201 of 601).jpg",
+   "date": "2014-03-07 16:34",
+   "restrictions": "",
+   "width": 3082,
+   "height": 4623,
+   "size": 7030593,
+   "mime": "image/jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:SXSW_(201_of_601)_(15199148470).jpg",
+   "problem_categories": []
+  }
+ },
+ {
+  "file": "File:SXSW_(174_of_601)_(15199228948).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/SXSW_%28174_of_601%29_%2815199228948%29.jpg",
+  "path": "fetch/files/icn-2026-12-19-media4/SXSW__174_of_601___15199228948_.jpg",
+  "status": "ok",
+  "bytes": 3583632,
+  "meta": {
+   "title": "File:SXSW (174 of 601) (15199228948).jpg",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "usage_terms": "Creative Commons Attribution 2.0",
+   "artist": "Anna Hanks from Austin, Texas, USA",
+   "credit": "https://www.flickr.com/photos/annaustin/15199228948/",
+   "description": "SXSW (174 of 601).jpg",
+   "date": "2014-03-07 16:31",
+   "restrictions": "",
+   "width": 2760,
+   "height": 2208,
+   "size": 3583632,
+   "mime": "image/jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:SXSW_(174_of_601)_(15199228948).jpg",
+   "problem_categories": []
+  }
+ }
+]
