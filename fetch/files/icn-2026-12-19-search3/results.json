@@ -1,0 +1,395 @@
+[
+ {
+  "search": "Daniel Kretinsky",
+  "status": {
+   "code": "cirrussearch-too-busy-error",
+   "info": "Search is currently too busy. Please try again later.",
+   "docref": "See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes."
+  },
+  "candidates": []
+ },
+ {
+  "search": "K\u0159et\u00ednsk\u00fd Daniel",
+  "status": {
+   "code": "cirrussearch-too-busy-error",
+   "info": "Search is currently too busy. Please try again later.",
+   "docref": "See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes."
+  },
+  "candidates": []
+ },
+ {
+  "search": "Wall Street filetype:video filesize:<95000",
+  "status": {
+   "code": "cirrussearch-too-busy-error",
+   "info": "Search is currently too busy. Please try again later.",
+   "docref": "See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes."
+  },
+  "candidates": []
+ },
+ {
+  "search": "New York Stock Exchange filetype:video filesize:<95000",
+  "status": {
+   "code": "cirrussearch-too-busy-error",
+   "info": "Search is currently too busy. Please try again later.",
+   "docref": "See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes."
+  },
+  "candidates": []
+ },
+ {
+  "search": "Manhattan skyline filetype:video filesize:<95000",
+  "status": {
+   "code": "cirrussearch-too-busy-error",
+   "info": "Search is currently too busy. Please try again later.",
+   "docref": "See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes."
+  },
+  "candidates": []
+ },
+ {
+  "search": "factory production line filetype:video filesize:<95000",
+  "status": {
+   "code": "cirrussearch-too-busy-error",
+   "info": "Search is currently too busy. Please try again later.",
+   "docref": "See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes."
+  },
+  "candidates": []
+ },
+ {
+  "search": "factory workers",
+  "status": {
+   "code": "cirrussearch-too-busy-error",
+   "info": "Search is currently too busy. Please try again later.",
+   "docref": "See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes."
+  },
+  "candidates": []
+ },
+ {
+  "search": "steel plant",
+  "status": {
+   "code": "cirrussearch-too-busy-error",
+   "info": "Search is currently too busy. Please try again later.",
+   "docref": "See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes."
+  },
+  "candidates": []
+ },
+ {
+  "search": "London Stadium Stratford",
+  "status": {
+   "code": "cirrussearch-too-busy-error",
+   "info": "Search is currently too busy. Please try again later.",
+   "docref": "See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes."
+  },
+  "candidates": []
+ },
+ {
+  "search": "Greg Abel 2023",
+  "status": "ok",
+  "candidates": [
+   {
+    "title": "File:New MPs - 54th Parliament of New Zealand.jpg",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "usage_terms": "Creative Commons Attribution 4.0",
+    "artist": "Office of the Clerk of the House of Representatives of New Zealand",
+    "credit": "https://www.parliament.nz/en/get-involved/features/record-number-of-maori-mps-elected-to-new-zealand-parliament/",
+    "description": "New MPs - 54th Parliament of New Zealand",
+    "date": "2023-12-15",
+    "restrictions": "",
+    "width": 12000,
+    "height": 8000,
+    "size": 6640766,
+    "mime": "image/jpeg",
+    "page": "https://commons.wikimedia.org/wiki/File:New_MPs_-_54th_Parliament_of_New_Zealand.jpg",
+    "problem_categories": []
+   },
+   {
+    "title": "File:NZ House of Representatives Parliamentary Debates (HANSARD), Tuesday, 5 December 2023.pdf",
+    "license": "Public domain",
+    "license_url": "",
+    "usage_terms": "Public domain",
+    "artist": "NZ House of Representatives",
+    "credit": "https://www.parliament.nz/resource/en-NZ/HansD_20231205_20231205/227150a21b35ef299ffd2c16c3227a88d799daf6",
+    "description": "NZ House of Representatives Parliamentary Debates (HANSARD), Tuesday, 5 December 2023",
+    "date": "2023-12-05",
+    "restrictions": "",
+    "width": 1239,
+    "height": 1754,
+    "size": 852787,
+    "mime": "application/pdf",
+    "page": "https://commons.wikimedia.org/wiki/File:NZ_House_of_Representatives_Parliamentary_Debates_(HANSARD),_Tuesday,_5_December_2023.pdf",
+    "problem_categories": []
+   },
+   {
+    "title": "File:Assignment- 48-DPA-11-14-08 SOI K Gov Klam) Secretary Dirk Kempthorne in Los Angeles, California, joining California Governor Arnold Schwarzenegger, (California Secretary for Resour - DPLA - 9b329ae1486df61b4f9db5b838f94b4b.JPG",
+    "license": "Public domain",
+    "license_url": "",
+    "usage_terms": "Public domain",
+    "artist": "Department of the Interior. National Business Center. Administrative Operations Directorate. Division of Employee and Public Services. Creative Communications Branch. Photographic Services. 2000",
+    "credit": "This file was contributed to Wikimedia Commons by National Archives at College Park - Still Pictures as part of a cooperation project. The donation was facilitated by the Digital Public Library of America, via its partner Digital Public Library of America. Record in source catalog DPLA identifier: 9b329ae1486df61b4f9db5b838f94b4b National Archives Identifier: 7940596",
+    "description": "Complete assignment is listed as: Subject: Secretary Dirk Kempthorne in Los Angeles, California, joining California Governor Arnold Schwarzenegger, [California Secretary for Resources Mike Chrisman, Oregon Governor Ted Kulongoski, and PacifiCorps Chairman and Chief Executive Officer Greg Abel at] signing ceremony for the Klamath Basin Hydropower Agreement in Principle, [under which the Department of the Interior, the states of California and Oregon, and PacifiCorp established a framework for add",
+    "date": "13 November 2008",
+    "restrictions": "",
+    "width": 4288,
+    "height": 2848,
+    "size": 4937004,
+    "mime": "image/jpeg",
+    "page": "https://commons.wikimedia.org/wiki/File:Assignment-_48-DPA-11-14-08_SOI_K_Gov_Klam)_Secretary_Dirk_Kempthorne_in_Los_Angeles,_California,_joining_California_Governor_Arnold_Schwarzenegger,_(California_Secretary_for_Resour_-_DPLA_-_9b329ae1486df61b4f9db5b838f94b4b.JPG",
+    "problem_categories": []
+   },
+   {
+    "title": "File:Assignment- 48-DPA-11-14-08 SOI K Gov Klam) Secretary Dirk Kempthorne in Los Angeles, California, joining California Governor Arnold Schwarzenegger, (California Secretary for Resour - DPLA - 571ee427e3e59c3c15a6599eebc29a99.JPG",
+    "license": "Public domain",
+    "license_url": "",
+    "usage_terms": "Public domain",
+    "artist": "Department of the Interior. National Business Center. Administrative Operations Directorate. Division of Employee and Public Services. Creative Communications Branch. Photographic Services. 2000",
+    "credit": "This file was contributed to Wikimedia Commons by National Archives at College Park - Still Pictures as part of a cooperation project. The donation was facilitated by the Digital Public Library of America, via its partner Digital Public Library of America. Record in source catalog DPLA identifier: 571ee427e3e59c3c15a6599eebc29a99 National Archives Identifier: 7940454",
+    "description": "Complete assignment is listed as: Subject: Secretary Dirk Kempthorne in Los Angeles, California, joining California Governor Arnold Schwarzenegger, [California Secretary for Resources Mike Chrisman, Oregon Governor Ted Kulongoski, and PacifiCorps Chairman and Chief Executive Officer Greg Abel at] signing ceremony for the Klamath Basin Hydropower Agreement in Principle, [under which the Department of the Interior, the states of California and Oregon, and PacifiCorp established a framework for add",
+    "date": "13 November 2008",
+    "restrictions": "",
+    "width": 4288,
+    "height": 2848,
+    "size": 4843399,
+    "mime": "image/jpeg",
+    "page": "https://commons.wikimedia.org/wiki/File:Assignment-_48-DPA-11-14-08_SOI_K_Gov_Klam)_Secretary_Dirk_Kempthorne_in_Los_Angeles,_California,_joining_California_Governor_Arnold_Schwarzenegger,_(California_Secretary_for_Resour_-_DPLA_-_571ee427e3e59c3c15a6599eebc29a99.JPG",
+    "problem_categories": []
+   },
+   {
+    "title": "File:Assignment- 48-DPA-11-14-08 SOI K Gov Klam) Secretary Dirk Kempthorne in Los Angeles, California, joining California Governor Arnold Schwarzenegger, (California Secretary for Resour - DPLA - 00e4d16043eedc12d614cad5bce7ece6.JPG",
+    "license": "Public domain",
+    "license_url": "",
+    "usage_terms": "Public domain",
+    "artist": "Department of the Interior. National Business Center. Administrative Operations Directorate. Division of Employee and Public Services. Creative Communications Branch. Photographic Services. 2000",
+    "credit": "This file was contributed to Wikimedia Commons by National Archives at College Park - Still Pictures as part of a cooperation project. The donation was facilitated by the Digital Public Library of America, via its partner Digital Public Library of America. Record in source catalog DPLA identifier: 00e4d16043eedc12d614cad5bce7ece6 National Archives Identifier: 7940574",
+    "description": "Complete assignment is listed as: Subject: Secretary Dirk Kempthorne in Los Angeles, California, joining California Governor Arnold Schwarzenegger, [California Secretary for Resources Mike Chrisman, Oregon Governor Ted Kulongoski, and PacifiCorps Chairman and Chief Executive Officer Greg Abel at] signing ceremony for the Klamath Basin Hydropower Agreement in Principle, [under which the Department of the Interior, the states of California and Oregon, and PacifiCorp established a framework for add",
+    "date": "13 November 2008",
+    "restrictions": "",
+    "width": 4288,
+    "height": 2848,
+    "size": 4802182,
+    "mime": "image/jpeg",
+    "page": "https://commons.wikimedia.org/wiki/File:Assignment-_48-DPA-11-14-08_SOI_K_Gov_Klam)_Secretary_Dirk_Kempthorne_in_Los_Angeles,_California,_joining_California_Governor_Arnold_Schwarzenegger,_(California_Secretary_for_Resour_-_DPLA_-_00e4d16043eedc12d614cad5bce7ece6.JPG",
+    "problem_categories": []
+   },
+   {
+    "title": "File:Assignment- 48-DPA-11-14-08 SOI K Gov Klam) Secretary Dirk Kempthorne in Los Angeles, California, joining California Governor Arnold Schwarzenegger, (California Secretary for Resour - DPLA - 9e9def4394057cfde4afd8ad13b664a8.JPG",
+    "license": "Public domain",
+    "license_url": "",
+    "usage_terms": "Public domain",
+    "artist": "Department of the Interior. National Business Center. Administrative Operations Directorate. Division of Employee and Public Services. Creative Communications Branch. Photographic Services. 2000",
+    "credit": "This file was contributed to Wikimedia Commons by National Archives at College Park - Still Pictures as part of a cooperation project. The donation was facilitated by the Digital Public Library of America, via its partner Digital Public Library of America. Record in source catalog DPLA identifier: 9e9def4394057cfde4afd8ad13b664a8 National Archives Identifier: 7940641",
+    "description": "Complete assignment is listed as: Subject: Secretary Dirk Kempthorne in Los Angeles, California, joining California Governor Arnold Schwarzenegger, [California Secretary for Resources Mike Chrisman, Oregon Governor Ted Kulongoski, and PacifiCorps Chairman and Chief Executive Officer Greg Abel at] signing ceremony for the Klamath Basin Hydropower Agreement in Principle, [under which the Department of the Interior, the states of California and Oregon, and PacifiCorp established a framework for add",
+    "date": "13 November 2008",
+    "restrictions": "",
+    "width": 4288,
+    "height": 2848,
+    "size": 4787023,
+    "mime": "image/jpeg",
+    "page": "https://commons.wikimedia.org/wiki/File:Assignment-_48-DPA-11-14-08_SOI_K_Gov_Klam)_Secretary_Dirk_Kempthorne_in_Los_Angeles,_California,_joining_California_Governor_Arnold_Schwarzenegger,_(California_Secretary_for_Resour_-_DPLA_-_9e9def4394057cfde4afd8ad13b664a8.JPG",
+    "problem_categories": []
+   },
+   {
+    "title": "File:Assignment- 48-DPA-11-14-08 SOI K Gov Klam) Secretary Dirk Kempthorne in Los Angeles, California, joining California Governor Arnold Schwarzenegger, (California Secretary for Resour - DPLA - 7ae972c9bd7e279b1a65ae9ffe9211db.JPG",
+    "license": "Public domain",
+    "license_url": "",
+    "usage_terms": "Public domain",
+    "artist": "Department of the Interior. National Business Center. Administrative Operations Directorate. Division of Employee and Public Services. Creative Communications Branch. Photographic Services. 2000",
+    "credit": "This file was contributed to Wikimedia Commons by National Archives at College Park - Still Pictures as part of a cooperation project. The donation was facilitated by the Digital Public Library of America, via its partner Digital Public Library of America. Record in source catalog DPLA identifier: 7ae972c9bd7e279b1a65ae9ffe9211db National Archives Identifier: 7940558",
+    "description": "Complete assignment is listed as: Subject: Secretary Dirk Kempthorne in Los Angeles, California, joining California Governor Arnold Schwarzenegger, [California Secretary for Resources Mike Chrisman, Oregon Governor Ted Kulongoski, and PacifiCorps Chairman and Chief Executive Officer Greg Abel at] signing ceremony for the Klamath Basin Hydropower Agreement in Principle, [under which the Department of the Interior, the states of California and Oregon, and PacifiCorp established a framework for add",
+    "date": "13 November 2008",
+    "restrictions": "",
+    "width": 4288,
+    "height": 2848,
+    "size": 4567544,
+    "mime": "image/jpeg",
+    "page": "https://commons.wikimedia.org/wiki/File:Assignment-_48-DPA-11-14-08_SOI_K_Gov_Klam)_Secretary_Dirk_Kempthorne_in_Los_Angeles,_California,_joining_California_Governor_Arnold_Schwarzenegger,_(California_Secretary_for_Resour_-_DPLA_-_7ae972c9bd7e279b1a65ae9ffe9211db.JPG",
+    "problem_categories": []
+   },
+   {
+    "title": "File:Assignment- 48-DPA-11-14-08 SOI K Gov Klam) Secretary Dirk Kempthorne in Los Angeles, California, joining California Governor Arnold Schwarzenegger, (California Secretary for Resour - DPLA - 360ea8b654656b85c520278082c3b555.JPG",
+    "license": "Public domain",
+    "license_url": "",
+    "usage_terms": "Public domain",
+    "artist": "Department of the Interior. National Business Center. Administrative Operations Directorate. Division of Employee and Public Services. Creative Communications Branch. Photographic Services. 2000",
+    "credit": "This file was contributed to Wikimedia Commons by National Archives at College Park - Still Pictures as part of a cooperation project. The donation was facilitated by the Digital Public Library of America, via its partner Digital Public Library of America. Record in source catalog DPLA identifier: 360ea8b654656b85c520278082c3b555 National Archives Identifier: 7940608",
+    "description": "Complete assignment is listed as: Subject: Secretary Dirk Kempthorne in Los Angeles, California, joining California Governor Arnold Schwarzenegger, [California Secretary for Resources Mike Chrisman, Oregon Governor Ted Kulongoski, and PacifiCorps Chairman and Chief Executive Officer Greg Abel at] signing ceremony for the Klamath Basin Hydropower Agreement in Principle, [under which the Department of the Interior, the states of California and Oregon, and PacifiCorp established a framework for add",
+    "date": "13 November 2008",
+    "restrictions": "",
+    "width": 4288,
+    "height": 2848,
+    "size": 4324953,
+    "mime": "image/jpeg",
+    "page": "https://commons.wikimedia.org/wiki/File:Assignment-_48-DPA-11-14-08_SOI_K_Gov_Klam)_Secretary_Dirk_Kempthorne_in_Los_Angeles,_California,_joining_California_Governor_Arnold_Schwarzenegger,_(California_Secretary_for_Resour_-_DPLA_-_360ea8b654656b85c520278082c3b555.JPG",
+    "problem_categories": []
+   },
+   {
+    "title": "File:Hana-Rawhiti Maipi-Clarke.jpg",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "usage_terms": "Creative Commons Attribution 4.0",
+    "artist": "Office of the Clerk of the House of Representatives of New Zealand",
+    "credit": "https://www.parliament.nz/en/get-involved/features/record-number-of-maori-mps-elected-to-new-zealand-parliament/",
+    "description": "New MPs - 54th Parliament of New Zealand",
+    "date": "2023-12-15",
+    "restrictions": "",
+    "width": 1294,
+    "height": 2453,
+    "size": 123770,
+    "mime": "image/jpeg",
+    "page": "https://commons.wikimedia.org/wiki/File:Hana-Rawhiti_Maipi-Clarke.jpg",
+    "problem_categories": []
+   },
+   {
+    "title": "File:Jamie Arbuckle.jpg",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "usage_terms": "Creative Commons Attribution 4.0",
+    "artist": "Office of the Clerk of the House of Representatives of New Zealand",
+    "credit": "https://www.parliament.nz/en/get-involved/features/record-number-of-maori-mps-elected-to-new-zealand-parliament/",
+    "description": "New MPs - 54th Parliament of New Zealand",
+    "date": "2023-12-15",
+    "restrictions": "",
+    "width": 398,
+    "height": 531,
+    "size": 21574,
+    "mime": "image/jpeg",
+    "page": "https://commons.wikimedia.org/wiki/File:Jamie_Arbuckle.jpg",
+    "problem_categories": []
+   },
+   {
+    "title": "File:Tanya Unkovich.jpg",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "usage_terms": "Creative Commons Attribution 4.0",
+    "artist": "Office of the Clerk of the House of Representatives of New Zealand",
+    "credit": "https://www.parliament.nz/en/get-involved/features/record-number-of-maori-mps-elected-to-new-zealand-parliament/",
+    "description": "New MPs - 54th Parliament of New Zealand",
+    "date": "2023-12-15",
+    "restrictions": "",
+    "width": 369,
+    "height": 492,
+    "size": 17470,
+    "mime": "image/jpeg",
+    "page": "https://commons.wikimedia.org/wiki/File:Tanya_Unkovich.jpg",
+    "problem_categories": []
+   },
+   {
+    "title": "File:ESA 2024 - 32nd Annual European Symposium on Algorithms (LIPIcs 308).pdf",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "usage_terms": "Creative Commons Attribution 4.0",
+    "artist": "Authors of the individual papers, listed in the table of contents",
+    "credit": "doi:10.4230/LIPIcs.ESA.2024; PDF: https://drops.dagstuhl.de/storage/00lipics/lipics-vol308-esa2024/LIPIcs.ESA.2024/LIPIcs.ESA.2024.pdf",
+    "description": "Complete proceedings of the 32nd Annual European Symposium on Algorithms (ESA 2024), volume 308 of the LIPIcs series.",
+    "date": "2026-12-13 03:05:10",
+    "restrictions": "",
+    "width": 1239,
+    "height": 1752,
+    "size": 35726010,
+    "mime": "application/pdf",
+    "page": "https://commons.wikimedia.org/wiki/File:ESA_2024_-_32nd_Annual_European_Symposium_on_Algorithms_(LIPIcs_308).pdf",
+    "problem_categories": []
+   },
+   {
+    "title": "File:Catalog of Copyright Entries 1976 Music Index Jan-June 3D Ser Vol 30 Pt 5 Sec 1 (IA catalogofcopyrig33051library).pdf",
+    "license": "Public domain",
+    "license_url": "",
+    "usage_terms": "Public domain",
+    "artist": "U.S. Govt. Print. Off.",
+    "credit": "Gallery: Internet Archive identifier: catalogofcopyrig33051library File: https://archive.org/download/catalogofcopyrig33051library/catalogofcopyrig33051library.pdf",
+    "description": ":Title: Catalog of Copyright Entries 1976 Music Index Jan-June 3D Ser Vol 30 Pt 5 Sec 1 Description: The Catalogs of Copyright Entries (CCEs) are published compilations of copyright registration records cataloged from July 1891 through December 1977. These entries alone may not reflect the complete Copyright Office record pertaining to a particular work. Contact the U.S. Copyright Office for information about any additional records that may exist. Although limited word searching of this volume i",
+    "date": "1976",
+    "restrictions": "",
+    "width": 841,
+    "height": 1208,
+    "size": 92591590,
+    "mime": "application/pdf",
+    "page": "https://commons.wikimedia.org/wiki/File:Catalog_of_Copyright_Entries_1976_Music_Index_Jan-June_3D_Ser_Vol_30_Pt_5_Sec_1_(IA_catalogofcopyrig33051library).pdf",
+    "problem_categories": []
+   },
+   {
+    "title": "File:Correspondence, 1842-1847. (IA Mss8.43).pdf",
+    "license": "Public domain",
+    "license_url": "",
+    "usage_terms": "Public domain",
+    "artist": "Hathaway family",
+    "credit": "Internet Archive identifier: Mss8.43 https://archive.org/download/Mss8%2E43/Mss8.43.pdf IA digitizing sponsor: Boston Public Library",
+    "description": "Correspondence, 1842-1847. Mss 8 - Box 6, Series E, Volume 3 Subjects: International trade --Whaling --Whale-oil --Silk industry --Tea trade --Shipping --Ships --Opium trade --Merchant seamen --Freight and freightage --Shipbuilding --Manila hemp industry --Merchant ships --Merchants --Commission merchants Massachusetts. --Commercial agents --Business, industries, and trades \u2013-Commerce, China --Transportation Ships --Hathaway, Humphrey, 1765-1821 --Hathaway, Thomas Scuyler, 1796-1878 --Hathaway, ",
+    "date": "2026-12-09 20:43:58",
+    "restrictions": "",
+    "width": 1460,
+    "height": 1925,
+    "size": 112441563,
+    "mime": "application/pdf",
+    "page": "https://commons.wikimedia.org/wiki/File:Correspondence,_1842-1847._(IA_Mss8.43).pdf",
+    "problem_categories": []
+   },
+   {
+    "title": "File:Almanach de Gotha (IA almanachdegotha00unse 82).pdf",
+    "license": "Public domain",
+    "license_url": "",
+    "usage_terms": "Public domain",
+    "artist": "",
+    "credit": "Internet Archive identifier: almanachdegotha00unse_82 https://archive.org/download/almanachdegotha00unse_82/almanachdegotha00unse_82.pdf IA contributor: Allen County Public Library Genealogy Center IA digitizing sponsor: Internet Archive",
+    "description": "Description based on: 1818 \"Annuaire g\u00e9n\u00e9alogique, diplomatique et statistique.\" CLICK ON WEB ADDRESS TO REACH SELECTED VOLUMES Subject index: Vol. 3-99 (1766-1862), in v. 100 16 Subjects: Genealogy; Kings and rulers; Nobility; Diplomatic and consular service; genealogy",
+    "date": "2026-07-02 05:29:27",
+    "restrictions": "",
+    "width": 562,
+    "height": 775,
+    "size": 261558532,
+    "mime": "application/pdf",
+    "page": "https://commons.wikimedia.org/wiki/File:Almanach_de_Gotha_(IA_almanachdegotha00unse_82).pdf",
+    "problem_categories": []
+   },
+   {
+    "title": "File:Catalog of Copyright Entries 1975 Music Index July-Dec 3D Ser Vol 29 Pt 5 Sec 1 (IA catalogofcopyrig32951libr).pdf",
+    "license": "Public domain",
+    "license_url": "",
+    "usage_terms": "Public domain",
+    "artist": "U.S. Govt. Print. Off.",
+    "credit": "Internet Archive identifier: catalogofcopyrig32951libr File: https://archive.org/download/catalogofcopyrig32951libr/catalogofcopyrig32951libr.pdf",
+    "description": ":Title: Catalog of Copyright Entries 1975 Music Index July-Dec 3D Ser Vol 29 Pt 5 Sec 1 Description: The Catalogs of Copyright Entries (CCEs) are published compilations of copyright registration records cataloged from July 1891 through December 1977. These entries alone may not reflect the complete Copyright Office record pertaining to a particular work. Contact the U.S. Copyright Office for information about any additional records that may exist. Although limited word searching of this volume i",
+    "date": "1975",
+    "restrictions": "",
+    "width": 1310,
+    "height": 1950,
+    "size": 107062622,
+    "mime": "application/pdf",
+    "page": "https://commons.wikimedia.org/wiki/File:Catalog_of_Copyright_Entries_1975_Music_Index_July-Dec_3D_Ser_Vol_29_Pt_5_Sec_1_(IA_catalogofcopyrig32951libr).pdf",
+    "problem_categories": []
+   },
+   {
+    "title": "File:Danica Zagrebe\u010dka - Ignac Kristijanovi\u0107 (1840.).pdf",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "usage_terms": "Creative Commons Zero, Public Domain Dedication",
+    "artist": "Ignac Kristijanovi\u0107",
+    "credit": "http://digital.onb.ac.at/OnbViewer/viewer.faces?doc=ABO_%2BZ183088702",
+    "description": "Kristijanovi\u0107ev kajkavski kalendar u kojem se donose prakti\u010dni tekstovi o poljoprivrednim poslovima i vo\u0111enju seoskoga gospodarstva, prilozi iz humane i veterinarske medicine, recepti vezani uz pu\u010dku medicinu i ljekarni\u0161tvo, popisi crkvenih i dr\u017eavnih dostojanstvenika, kra\u0107e pou\u010dne pri\u010de, basne, \u017eivotopisi svetaca, \u0161aljivi i zabavni prilozi te datumi i mjesta odr\u017eavanja sajmova, \u0161to su tipi\u010dni tekstovi koji se u europskoj kalendarskoj prozi javljaju jo\u0161 od 16. st.",
+    "date": "1840",
+    "restrictions": "",
+    "width": 620,
+    "height": 975,
+    "size": 38517783,
+    "mime": "application/pdf",
+    "page": "https://commons.wikimedia.org/wiki/File:Danica_Zagrebe%C4%8Dka_-_Ignac_Kristijanovi%C4%87_(1840.).pdf",
+    "problem_categories": []
+   },
+   {
+    "title": "File:ESA 2025 - 33rd Annual European Symposium on Algorithms (LIPIcs 351).pdf",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "usage_terms": "Creative Commons Attribution 4.0",
+    "artist": "Authors of the individual papers, listed in the table of contents",
+    "credit": "doi:10.4230/LIPIcs.ESA.2025; PDF: https://drops.dagstuhl.de/storage/00lipics/lipics-vol351-esa2025/LIPIcs.ESA.2025/LIPIcs.ESA.2025.pdf",
+    "description": "Complete proceedings of the 33rd Annual European Symposium on Algorithms (ESA 2025), volume 351 of the LIPIcs series.",
+    "date": "2026-12-13 03:07:13",
+    "restrictions": "",
+    "width": 1239,
+    "height": 1752,
+    "size": 83183740,
+    "mime": "application/pdf",
+    "page": "https://commons.wikimedia.org/wiki/File:ESA_2025_-_33rd_Annual_European_Symposium_on_Algorithms_(LIPIcs_351).pdf",
+    "problem_categories": []
+   }
+  ]
+ }
+]
