@@ -1,0 +1,14 @@
+search: Chanos
+search: Peter Thiel 2024
+search: Peter Thiel
+search: Křetínský
+search: Greg Abel Berkshire Hathaway
+search: London Stadium filetype:video
+search: Los Angeles aerial filetype:video filesize:<95000
+search: Omaha filetype:video filesize:<95000
+search: factory filetype:video filesize:<95000
+search: welding filetype:video filesize:<95000
+search: money banknotes filetype:video filesize:<95000
+search: football stadium crowd filetype:video filesize:<95000
+search: Bel Air Los Angeles
+search: industrial factory interior machines
