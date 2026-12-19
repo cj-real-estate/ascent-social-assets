@@ -1,0 +1,98 @@
+[
+ {
+  "file": "File:Battery_Park_City_New_York_January_2018_002.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Battery_Park_City_New_York_January_2018_002.jpg",
+  "path": "fetch/files/icn-2026-12-20-media2/Battery_Park_City_New_York_January_2018_002.jpg",
+  "status": "ok",
+  "bytes": 6286193,
+  "meta": {
+   "title": "File:Battery Park City New York January 2018 002.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "usage_terms": "Creative Commons Attribution-Share Alike 4.0",
+   "artist": "King of Hearts",
+   "credit": "Own work",
+   "description": "Battery Park City skyline over a frozen Hudson River, New York City.",
+   "date": "2018-01-07 15:25",
+   "restrictions": "",
+   "width": 5500,
+   "height": 3300,
+   "size": 6286193,
+   "mime": "image/jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Battery_Park_City_New_York_January_2018_002.jpg",
+   "problem_categories": []
+  }
+ },
+ {
+  "file": "File:Battery_Park_City.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Battery_Park_City.jpg",
+  "path": "fetch/files/icn-2026-12-20-media2/Battery_Park_City.jpg",
+  "status": "ok",
+  "bytes": 2847241,
+  "meta": {
+   "title": "File:Battery Park City.jpg",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "usage_terms": "Creative Commons Attribution-Share Alike 3.0",
+   "artist": "Battery_Park_City_8952.JPG: Gryffindor Battery_Park_City_8953.JPG: Gryffindor Battery_Park_City_8954.JPG: Gryffindor derivative work: \u2192AzaToth",
+   "credit": "Battery_Park_City_8952.JPG Battery_Park_City_8953.JPG Battery_Park_City_8954.JPG",
+   "description": "South Cove at Battery Park City.",
+   "date": "Taken on 20 July 2010, 21:08 (UTC)",
+   "restrictions": "",
+   "width": 5163,
+   "height": 3071,
+   "size": 2847241,
+   "mime": "image/jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Battery_Park_City.jpg",
+   "problem_categories": []
+  }
+ },
+ {
+  "file": "File:View_from_the_Space_Needle_6_2016-08-29.webm",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/View_from_the_Space_Needle_6_2016-08-29.webm",
+  "path": "fetch/files/icn-2026-12-20-media2/View_from_the_Space_Needle_6_2016-08-29.webm",
+  "status": "ok",
+  "bytes": 69597506,
+  "meta": {
+   "title": "File:View from the Space Needle 6 2016-08-29.webm",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "usage_terms": "Creative Commons Attribution-Share Alike 4.0",
+   "artist": "FASTILY",
+   "credit": "Own work",
+   "description": "View from the Space Needle",
+   "date": "2016-08-29 07:11:38",
+   "restrictions": "",
+   "width": 1080,
+   "height": 1920,
+   "size": 69597506,
+   "mime": "video/webm",
+   "page": "https://commons.wikimedia.org/wiki/File:View_from_the_Space_Needle_6_2016-08-29.webm",
+   "problem_categories": []
+  }
+ },
+ {
+  "file": "File:View_from_the_Space_Needle_2_2016-08-29.webm",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/View_from_the_Space_Needle_2_2016-08-29.webm",
+  "path": "fetch/files/icn-2026-12-20-media2/View_from_the_Space_Needle_2_2016-08-29.webm",
+  "status": "ok",
+  "bytes": 46644933,
+  "meta": {
+   "title": "File:View from the Space Needle 2 2016-08-29.webm",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "usage_terms": "Creative Commons Attribution-Share Alike 4.0",
+   "artist": "FASTILY",
+   "credit": "Own work",
+   "description": "View from the Space Needle",
+   "date": "2016-08-29 07:00:12",
+   "restrictions": "",
+   "width": 1920,
+   "height": 1080,
+   "size": 46644933,
+   "mime": "video/webm",
+   "page": "https://commons.wikimedia.org/wiki/File:View_from_the_Space_Needle_2_2016-08-29.webm",
+   "problem_categories": []
+  }
+ }
+]
