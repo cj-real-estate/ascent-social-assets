@@ -1,9 +1,5 @@
 File:Jerry Jones U.S. Army Soldiers take part in the USAA Salute to Service Boot Camp (8).jpg
 File:Arlington June 2020 4 (AT&T Stadium).jpg
-File:Printing the Paper.webm
-File:Demonstration of printing press.webm
-File:Toronto Skyline.webm
-File:Toronto Skyline2.webm
 search: Jeff Bezos
 search: Bezos 2024
 search: New Glenn launch video
@@ -11,7 +7,6 @@ search: Blue Origin New Glenn
 search: fuel storage tanks video
 search: oil terminal drone video
 search: pipeline video
-search: Exolum
 search: University of Illinois Urbana-Champaign
 search: Altgeld Hall Urbana
 search: Illini Union
