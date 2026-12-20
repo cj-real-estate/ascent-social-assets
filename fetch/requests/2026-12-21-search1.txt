@@ -1,0 +1,14 @@
+search: Chris Pratt 2023 filetype:bitmap
+search: Chris Pratt 2024 filetype:bitmap
+search: incategory:"Chris Pratt" filetype:bitmap
+search: Halle Berry 2023 filetype:bitmap
+search: Halle Berry 2024 filetype:bitmap
+search: incategory:"Halle Berry" filetype:bitmap
+search: "100 Summer Street" Boston
+search: Boston skyline drone filetype:video
+search: Atlanta drone filetype:video
+search: Atlanta aerial filetype:video
+search: garden apartment complex aerial filetype:bitmap
+search: apartment complex Kennesaw OR Marietta Georgia filetype:bitmap
+search: background music upbeat filetype:audio
+search: Pacific Palisades aerial filetype:bitmap
