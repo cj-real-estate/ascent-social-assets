@@ -1,0 +1,15 @@
+search: Lawyer Milloy filetype:bitmap
+search: incategory:"Lawyer Milloy"
+search: "Brookfield Place" New York filetype:bitmap
+search: incategory:"Brookfield Place (New York City)" filetype:bitmap
+search: "Ninth Avenue" Hell's Kitchen 2018 filetype:bitmap
+search: "515 Ninth Avenue" OR "Cassa Hotel" OR "Cassa Times Square"
+search: Hell's Kitchen Manhattan filetype:video
+search: Gilbert Arizona filetype:bitmap
+search: Gilbert Arizona filetype:video
+search: Phoenix Arizona aerial filetype:video
+search: Arizona drone desert homes filetype:video
+search: Morrisania Bronx Third Avenue filetype:bitmap
+search: Bronx filetype:video
+search: Bronx drone filetype:video
+search: background music instrumental filetype:audio
