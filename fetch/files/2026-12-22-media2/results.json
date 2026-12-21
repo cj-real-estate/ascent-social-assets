@@ -1,0 +1,95 @@
+[
+ {
+  "file": "File:Google_Timelapse-_Phoenix,_Arizona.webm",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Google_Timelapse-_Phoenix%2C_Arizona.webm",
+  "path": "fetch/files/2026-12-22-media2/Google_Timelapse-_Phoenix__Arizona.webm",
+  "status": "ok",
+  "bytes": 28083658,
+  "meta": {
+   "title": "File:Google Timelapse- Phoenix, Arizona.webm",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "usage_terms": "Creative Commons Attribution 3.0",
+   "artist": "Google Earth",
+   "credit": "YouTube: Google Timelapse: Phoenix, Arizona \u2013 View/save archived versions on archive.org",
+   "description": "Timelapse is a global, zoomable video that lets you see how the Earth has changed over the past 32 years. Explore the world through time at https://earthengine.google.com/timelapse. Image credit: Landsat / Copernicus",
+   "date": "2016-11-29",
+   "restrictions": "",
+   "width": 3840,
+   "height": 2160,
+   "size": 28083658,
+   "mime": "video/webm",
+   "page": "https://commons.wikimedia.org/wiki/File:Google_Timelapse-_Phoenix,_Arizona.webm",
+   "problem_categories": []
+  }
+ },
+ {
+  "file": "File:McKinley_Square_HDR_2022_jeh.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/McKinley_Square_HDR_2022_jeh.jpg",
+  "path": "fetch/files/2026-12-22-media2/McKinley_Square_HDR_2022_jeh.jpg",
+  "status": "ok",
+  "bytes": 1546047,
+  "meta": {
+   "title": "File:McKinley Square HDR 2022 jeh.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "usage_terms": "Creative Commons Attribution-Share Alike 4.0",
+   "artist": "Jim.henderson",
+   "credit": "Own work",
+   "description": "McKinley Square (park in the United States of America)",
+   "date": "7 March 2022 (according to Exif data)",
+   "restrictions": "",
+   "width": 2304,
+   "height": 1728,
+   "size": 1546047,
+   "mime": "image/jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:McKinley_Square_HDR_2022_jeh.jpg",
+   "problem_categories": []
+  }
+ },
+ {
+  "file": "File:Morrisania_Air_NYCHA_jeh.JPG",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Morrisania_Air_NYCHA_jeh.JPG",
+  "path": "fetch/files/2026-12-22-media2/Morrisania_Air_NYCHA_jeh.JPG",
+  "status": "ok",
+  "bytes": 767649,
+  "meta": {
+   "title": "File:Morrisania Air NYCHA jeh.JPG",
+   "license": "Public domain",
+   "license_url": "",
+   "usage_terms": "Public domain",
+   "artist": "Jim.henderson",
+   "credit": "Own work",
+   "description": "Looking west across Park Avenue at lower floors of Morrisania Air Rights III housing of NYCHA on a cloudy afternoon. See also File:Morrisaniaairrights.JPG. ZIP 10451.",
+   "date": "Taken on 28 December 2008",
+   "restrictions": "",
+   "width": 2984,
+   "height": 2304,
+   "size": 767649,
+   "mime": "image/jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Morrisania_Air_NYCHA_jeh.JPG",
+   "problem_categories": []
+  }
+ },
+ {
+  "file": "File:Aerial views of Hells Kitchen and East Midtown Manhattan in New York City, USA at night.webm",
+  "status": "meta only",
+  "meta": {
+   "title": "File:Aerial views of Hells Kitchen and East Midtown Manhattan in New York City, USA at night.webm",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "usage_terms": "Creative Commons Attribution 3.0",
+   "artist": "the Dronalist",
+   "credit": "YouTube: East Midtown Hell's Kitchen Night \u2013 View/save archived versions on archive.org",
+   "description": "Aerial views of Hell's Kitchen, East Midtown Manhattan. Featuring: One Worldwide Plaza, Intrepid Sea, Air, and Space Museum, The Orion, One Vanderbilt, Empire State Building, Bank of America Building, Chrysler Building, 111 w 57th, Central Park Tower, Times Square.",
+   "date": "2021-03-27",
+   "restrictions": "",
+   "width": 3840,
+   "height": 2158,
+   "size": 783917068,
+   "mime": "video/webm",
+   "page": "https://commons.wikimedia.org/wiki/File:Aerial_views_of_Hells_Kitchen_and_East_Midtown_Manhattan_in_New_York_City,_USA_at_night.webm",
+   "problem_categories": []
+  }
+ }
+]
