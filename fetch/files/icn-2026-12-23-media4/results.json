@@ -1,0 +1,98 @@
+[
+ {
+  "file": "File:Southwest_corner_of_Central_Park,_looking_east,_NYC.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Southwest_corner_of_Central_Park%2C_looking_east%2C_NYC.jpg",
+  "path": "fetch/files/icn-2026-12-23-media4/Southwest_corner_of_Central_Park__looking_east__NYC.jpg",
+  "status": "ok",
+  "bytes": 4735716,
+  "meta": {
+   "title": "File:Southwest corner of Central Park, looking east, NYC.jpg",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "usage_terms": "Creative Commons Attribution-Share Alike 2.0",
+   "artist": "Ed Yourdon from New York City, USA",
+   "credit": "Central Park foliage photo-walk, Nov 2009 - 10 Uploaded by Ekabhishek",
+   "description": "This was a 3-image, handheld HDR shot -- taken from an area near the southwest corner of Central Park, looking east towards Fifth Avenue. Note: this photo was published in a Dec 13, 2009 blog titled \"How to Get the Perfect Composition in your Digital Photography.\" On Nov 6, 2009 a group of roughly 150 members of the NYC Digital Photography Meetup Group (which comprises some 2,556 members, according to its website) assembled at the southeast corner of New York's Central Park for a \"meetup\" that c",
+   "date": "Taken on 7 November 2009, 13:37",
+   "restrictions": "",
+   "width": 4226,
+   "height": 2798,
+   "size": 4735716,
+   "mime": "image/jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Southwest_corner_of_Central_Park,_looking_east,_NYC.jpg",
+   "problem_categories": []
+  }
+ },
+ {
+  "file": "File:Central_Park_South_from_Rambles,_NYC.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Central_Park_South_from_Rambles%2C_NYC.jpg",
+  "path": "fetch/files/icn-2026-12-23-media4/Central_Park_South_from_Rambles__NYC.jpg",
+  "status": "ok",
+  "bytes": 2676256,
+  "meta": {
+   "title": "File:Central Park South from Rambles, NYC.jpg",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "usage_terms": "Creative Commons Attribution-Share Alike 2.0",
+   "artist": "Ed Yourdon from New York City, USA",
+   "credit": "Central Park foliage photo-walk, Nov 2009 - 50 Uploaded by Ekabhishek",
+   "description": "This view is from the \"Rambles,\" a wooded area of Central Park at the north end of the Boat Pond. The view is looking south, toward the skyline along 59th Street, officially known as \"Central Park South\" The blue plastic sheeting you see at the far edge of the water must be associated with some kind of repair/renovation project. I had not noticed it before, and didn't have time to walk over to that area and explore it. Hopefully it will be gone by next spring... On Nov 6, 2009 a group of roughly",
+   "date": "2009-11-07 15:31",
+   "restrictions": "",
+   "width": 3195,
+   "height": 2309,
+   "size": 2676256,
+   "mime": "image/jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Central_Park_South_from_Rambles,_NYC.jpg",
+   "problem_categories": []
+  }
+ },
+ {
+  "file": "File:SpaceX_Starship_ignition_during_IFT-5.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/SpaceX_Starship_ignition_during_IFT-5.jpg",
+  "path": "fetch/files/icn-2026-12-23-media4/SpaceX_Starship_ignition_during_IFT-5.jpg",
+  "status": "ok",
+  "bytes": 812476,
+  "meta": {
+   "title": "File:SpaceX Starship ignition during IFT-5.jpg",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "usage_terms": "Creative Commons Attribution 2.0",
+   "artist": "Steve Jurvetson",
+   "credit": "Flickr",
+   "description": "SpaceX Starship ignition during its launch on IFT-5.",
+   "date": "2024-10-13",
+   "restrictions": "",
+   "width": 2308,
+   "height": 2470,
+   "size": 812476,
+   "mime": "image/jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:SpaceX_Starship_ignition_during_IFT-5.jpg",
+   "problem_categories": []
+  }
+ },
+ {
+  "file": "File:SpaceX's_Starbase_-_2023-09-13_(53343662904).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/SpaceX%27s_Starbase_-_2023-09-13_%2853343662904%29.jpg",
+  "path": "fetch/files/icn-2026-12-23-media4/SpaceX_s_Starbase_-_2023-09-13__53343662904_.jpg",
+  "status": "ok",
+  "bytes": 45911585,
+  "meta": {
+   "title": "File:SpaceX's Starbase - 2023-09-13 (53343662904).jpg",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "usage_terms": "Creative Commons Attribution 2.0",
+   "artist": "SpaceFrom.Space",
+   "credit": "SpaceX's Starbase - 2023-09-13",
+   "description": "A 50cm/pixel high resolution satellite image showing SpaceX's Starbase facilities at Boca Chica, Texas. A fully stacked Starship rocket can be seen on the launch pad. See more images at: www.spacefromspace.com/main-gallery",
+   "date": "Taken on 13 September 2023",
+   "restrictions": "",
+   "width": 9103,
+   "height": 8880,
+   "size": 45911585,
+   "mime": "image/jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:SpaceX%27s_Starbase_-_2023-09-13_(53343662904).jpg",
+   "problem_categories": []
+  }
+ }
+]
