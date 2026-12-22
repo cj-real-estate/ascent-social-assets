@@ -1,0 +1,74 @@
+[
+ {
+  "file": "File:H\u00f4pital_Laennec,_Rue_de_S\u00e8vres,_Paris.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/H%C3%B4pital_Laennec%2C_Rue_de_S%C3%A8vres%2C_Paris.jpg",
+  "path": "fetch/files/icn-2026-12-23-media2/H_pital_Laennec__Rue_de_S_vres__Paris.jpg",
+  "status": "ok",
+  "bytes": 3018347,
+  "meta": {
+   "title": "File:H\u00f4pital Laennec, Rue de S\u00e8vres, Paris.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "usage_terms": "Creative Commons Attribution-Share Alike 4.0",
+   "artist": "Donnie28",
+   "credit": "Own work",
+   "description": "Hospital Laennec in the 7th arrondissement of Paris, Kering headquarters.",
+   "date": "2018-10-16",
+   "restrictions": "",
+   "width": 4931,
+   "height": 2773,
+   "size": 3018347,
+   "mime": "image/jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:H%C3%B4pital_Laennec,_Rue_de_S%C3%A8vres,_Paris.jpg",
+   "problem_categories": []
+  }
+ },
+ {
+  "file": "File:Valentino_logo.svg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Valentino_logo.svg/1200px-Valentino_logo.svg",
+  "path": "fetch/files/icn-2026-12-23-media2/Valentino_logo.svg",
+  "status": "http 400",
+  "bytes": 0,
+  "meta": {
+   "title": "File:Valentino logo.svg",
+   "license": "Public domain",
+   "license_url": "",
+   "usage_terms": "Public domain",
+   "artist": "Valentino S.p.A.",
+   "credit": "www.valentino.com",
+   "description": "Valentino logo",
+   "date": "2018-03-10",
+   "restrictions": "trademarked",
+   "width": 26173,
+   "height": 12883,
+   "size": 10334,
+   "mime": "image/svg+xml",
+   "page": "https://commons.wikimedia.org/wiki/File:Valentino_logo.svg",
+   "problem_categories": []
+  }
+ },
+ {
+  "file": "File:Kering-logo.svg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Kering-logo.svg/1200px-Kering-logo.svg",
+  "path": "fetch/files/icn-2026-12-23-media2/Kering-logo.svg",
+  "status": "http 400",
+  "bytes": 0,
+  "meta": {
+   "title": "File:Kering-logo.svg",
+   "license": "Public domain",
+   "license_url": "",
+   "usage_terms": "Public domain",
+   "artist": "http://www.kering.com",
+   "credit": "http://www.kering.com/sites/default/files/17-06-2013_kering_1302197_ra2012_gb.pdf",
+   "description": "Logo von Kering (Unternehmen)",
+   "date": "2022-07-30 21:23:11",
+   "restrictions": "trademarked",
+   "width": 544,
+   "height": 184,
+   "size": 5080,
+   "mime": "image/svg+xml",
+   "page": "https://commons.wikimedia.org/wiki/File:Kering-logo.svg",
+   "problem_categories": []
+  }
+ }
+]
