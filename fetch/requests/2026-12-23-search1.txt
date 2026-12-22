@@ -1,0 +1,14 @@
+search: John Paulson hedge fund
+search: Princeton Club of New York building
+search: David Dobrik
+search: Glen Campbell
+search: Terminal Warehouse Chelsea Manhattan
+search: Starrett-Lehigh Terminal Warehouse 11th Avenue
+search: Kenmore Washington apartments
+search: Kenmore Washington downtown
+search: Kenmore Washington Lake Washington aerial
+search: Hollywood Hills aerial
+search: West Chelsea Manhattan filetype:video
+search: High Line New York filetype:video
+search: Hudson River Manhattan skyline drone filetype:video
+search: Hudson Yards filetype:video
