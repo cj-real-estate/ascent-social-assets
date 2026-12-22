@@ -1,0 +1,24 @@
+meta: File:KERING-JPEG.jpg
+meta: File:Hôpital Laennec de Paris ext 1.JPG
+meta: File:Hôpital Laennec, Rue de Sèvres, Paris.jpg
+meta: File:Kering-logo.svg
+meta: File:François-Henri Pinault.jpg
+meta: File:François-Henri Pinault 2019.jpg
+meta: File:François-Henri Pinault (cropped).jpg
+meta: File:Francois-Henri Pinault.jpg
+meta: File:François-Henri Pinault 2015.jpg
+meta: File:François-Henri Pinault Cannes 2016.jpg
+meta: File:Steve Wynn.jpg
+meta: File:Steve Wynn 2014.jpg
+meta: File:Steve Wynn (cropped).jpg
+meta: File:Steve Wynn 2016.jpg
+meta: File:Stephen Wynn.jpg
+meta: File:Quentin Matsys - Portrait of an Old Man.jpg
+meta: File:Quentin Massys - An Old Man.jpg
+meta: File:Quinten Massijs - Portrait of an Old Man.jpg
+meta: File:Christie's London.jpg
+meta: File:Christie's, King Street.jpg
+search: Pinault
+search: Steve Wynn
+search: Quinten Massijs
+search: Central Park South
