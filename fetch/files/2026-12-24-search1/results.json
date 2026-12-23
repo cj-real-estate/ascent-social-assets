@@ -1,0 +1,479 @@
+[
+ {
+  "search": "Grant Cardone",
+  "status": {
+   "code": "cirrussearch-too-busy-error",
+   "info": "Search is currently too busy. Please try again later.",
+   "docref": "See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes."
+  },
+  "candidates": []
+ },
+ {
+  "search": "\"Brian Wilson\" Beach Boys 2015 concert portrait",
+  "status": {
+   "code": "cirrussearch-too-busy-error",
+   "info": "Search is currently too busy. Please try again later.",
+   "docref": "See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes."
+  },
+  "candidates": []
+ },
+ {
+  "search": "Doug Parker American Airlines",
+  "status": {
+   "code": "cirrussearch-too-busy-error",
+   "info": "Search is currently too busy. Please try again later.",
+   "docref": "See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes."
+  },
+  "candidates": []
+ },
+ {
+  "search": "William Douglas Parker US Airways CEO",
+  "status": {
+   "code": "cirrussearch-too-busy-error",
+   "info": "Search is currently too busy. Please try again later.",
+   "docref": "See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes."
+  },
+  "candidates": []
+ },
+ {
+  "search": "Dana Point Headlands beach aerial",
+  "status": {
+   "code": "cirrussearch-too-busy-error",
+   "info": "Search is currently too busy. Please try again later.",
+   "docref": "See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes."
+  },
+  "candidates": []
+ },
+ {
+  "search": "Dana Point California video filetype:video",
+  "status": {
+   "code": "cirrussearch-too-busy-error",
+   "info": "Search is currently too busy. Please try again later.",
+   "docref": "See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes."
+  },
+  "candidates": []
+ },
+ {
+  "search": "Dana Point Strand beach homes",
+  "status": {
+   "code": "cirrussearch-too-busy-error",
+   "info": "Search is currently too busy. Please try again later.",
+   "docref": "See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes."
+  },
+  "candidates": []
+ },
+ {
+  "search": "Kendall Florida aerial",
+  "status": {
+   "code": "cirrussearch-too-busy-error",
+   "info": "Search is currently too busy. Please try again later.",
+   "docref": "See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes."
+  },
+  "candidates": []
+ },
+ {
+  "search": "Kendall Miami-Dade apartments",
+  "status": {
+   "code": "cirrussearch-too-busy-error",
+   "info": "Search is currently too busy. Please try again later.",
+   "docref": "See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes."
+  },
+  "candidates": []
+ },
+ {
+  "search": "Miami suburbs aerial filetype:video",
+  "status": {
+   "code": "cirrussearch-too-busy-error",
+   "info": "Search is currently too busy. Please try again later.",
+   "docref": "See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes."
+  },
+  "candidates": []
+ },
+ {
+  "search": "Highland Park Texas homes",
+  "status": {
+   "code": "cirrussearch-too-busy-error",
+   "info": "Search is currently too busy. Please try again later.",
+   "docref": "See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes."
+  },
+  "candidates": []
+ },
+ {
+  "search": "Mulholland Drive Los Angeles view hills",
+  "status": "ok",
+  "candidates": [
+   {
+    "title": "File:Los Angeles Mulholland Panoramic.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "usage_terms": "Creative Commons Attribution-Share Alike 3.0",
+    "artist": "",
+    "credit": "",
+    "description": "",
+    "date": "2005-05-15 01:45:27",
+    "restrictions": "",
+    "width": 3879,
+    "height": 1532,
+    "size": 2658814,
+    "mime": "image/jpeg",
+    "page": "https://commons.wikimedia.org/wiki/File:Los_Angeles_Mulholland_Panoramic.jpg",
+    "problem_categories": []
+   },
+   {
+    "title": "File:LA viewed from Mulholland Drive - panoramio.jpg",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "usage_terms": "Creative Commons Attribution 3.0",
+    "artist": "Con Tassios",
+    "credit": "https://web.archive.org/web/20161021171654/http://www.panoramio.com/photo/58855057",
+    "description": "LA viewed from Mulholland Drive",
+    "date": "Taken on 16 April 2010",
+    "restrictions": "",
+    "width": 3648,
+    "height": 2736,
+    "size": 3849717,
+    "mime": "image/jpeg",
+    "page": "https://commons.wikimedia.org/wiki/File:LA_viewed_from_Mulholland_Drive_-_panoramio.jpg",
+    "problem_categories": []
+   },
+   {
+    "title": "File:Los Angeles Basin (29423126605).jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "usage_terms": "Creative Commons Attribution 2.0",
+    "artist": "Anthony Kernich from Adelaide, Australia",
+    "credit": "Los Angeles Basin",
+    "description": "View of the Los Angeles downtown area and Hollywood, taken from Hollywood Bowl Lookout, Mulholland Drive.",
+    "date": "2016-05-18 11:57",
+    "restrictions": "",
+    "width": 4502,
+    "height": 3001,
+    "size": 7869748,
+    "mime": "image/jpeg",
+    "page": "https://commons.wikimedia.org/wiki/File:Los_Angeles_Basin_(29423126605).jpg",
+    "problem_categories": []
+   },
+   {
+    "title": "File:Park La Brea and Baldwin Hills (5463681273).jpg",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "usage_terms": "Creative Commons Attribution-Share Alike 2.0",
+    "artist": "InSapphoWeTrust from Los Angeles, California, USA",
+    "credit": "Park La Brea and Baldwin Hills",
+    "description": "An extremely crisp, smog-free day in Los Angeles after two consecutive nights of heavy rain. Looking south from Mulholland Drive. Just beyond the hills are the Miracle Mile, a portion of Wilshire Boulevard developed for car-based shoppers in the 1930s. Clustering around Miracle Mile are the apartment buildings that make up Park La Brea; it was built in the 1960s, and its sister property is San Francisco's Park Merced with identical buildings. Further in the distance, the Baldwin Hills, known for",
+    "date": "2011-02-20 15:04",
+    "restrictions": "",
+    "width": 1000,
+    "height": 664,
+    "size": 184980,
+    "mime": "image/jpeg",
+    "page": "https://commons.wikimedia.org/wiki/File:Park_La_Brea_and_Baldwin_Hills_(5463681273).jpg",
+    "problem_categories": []
+   },
+   {
+    "title": "File:Hollywood Cove Evolution 1986-1992 by Michael E. Arth.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "usage_terms": "Creative Commons Attribution-Share Alike 4.0",
+    "artist": "Michael E. Arth",
+    "credit": "Own work",
+    "description": "This lot is part of the old Hollywoodland subdivision, which is why the Hollywood sign originally said, \"Hollywoodland.\" The undeveloped property was located on a disconnected stretch of the legendary Mulholland Highway, 400' from a paved road. The original owner of the lot was sculptor Richard W. Bock who lived in Chicago and was a neighbor, good friend, and collaborator with famed architect Frank Lloyd Wright. Bock's daughter, Dorathi Bock Pierre, had arranged for the purchase of the lot in 19",
+    "date": "2019",
+    "restrictions": "trademarked",
+    "width": 2175,
+    "height": 2250,
+    "size": 4765618,
+    "mime": "image/jpeg",
+    "page": "https://commons.wikimedia.org/wiki/File:Hollywood_Cove_Evolution_1986-1992_by_Michael_E._Arth.jpg",
+    "problem_categories": []
+   },
+   {
+    "title": "File:Lake Hollywood Reservoir by clinton steeds.jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "usage_terms": "Creative Commons Attribution 2.0",
+    "artist": "Clinton Steeds from Los Angeles, USA",
+    "credit": "Lake Hollywood Reservoir",
+    "description": "A view of Hollywood Reservoir and the back side of the Mulholland Dam \u2014 viewed from Canyon Lake Drive, Los Angeles, California. In the Hollywood Hills (eastern Santa Monica Mountains). Credits This image differs from the original digital photograph in that it has been cropped and the color balance, saturation, and contrast have been modestly adjusted.",
+    "date": "2008-07-10 17:39",
+    "restrictions": "",
+    "width": 2302,
+    "height": 1001,
+    "size": 1096113,
+    "mime": "image/jpeg",
+    "page": "https://commons.wikimedia.org/wiki/File:Lake_Hollywood_Reservoir_by_clinton_steeds.jpg",
+    "problem_categories": []
+   },
+   {
+    "title": "File:Universal City and Burbank (5464282760).jpg",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "usage_terms": "Creative Commons Attribution-Share Alike 2.0",
+    "artist": "InSapphoWeTrust from Los Angeles, California, USA",
+    "credit": "Universal City and Burbank",
+    "description": "An extremely crisp, smog-free day in Los Angeles after two consecutive nights of heavy rain. From Mulholland Drive, I was able to capture this lovely, clear view of Universal City, Universal Studios, Burbank, Burbank Airport, Verdugo Hills, and the snow-capped San Gabriel Mountains. Also this photo is a milestone - it is my 1,000th upload to Flickr. Six days later, the weather would get freakier, and it would snow even in Universal City and Burbank! That would be the first snow in urban parts of",
+    "date": "2011-02-20 15:17",
+    "restrictions": "",
+    "width": 1000,
+    "height": 664,
+    "size": 291487,
+    "mime": "image/jpeg",
+    "page": "https://commons.wikimedia.org/wiki/File:Universal_City_and_Burbank_(5464282760).jpg",
+    "problem_categories": []
+   },
+   {
+    "title": "File:Malibu Creek Ecosystem Restoration Study, Los Angeles and Ventura Counties, appendix F, cost engineering - USACE-p16021coll7-3666.pdf",
+    "license": "Public domain",
+    "license_url": "",
+    "usage_terms": "Public domain",
+    "artist": "United States. Army. Corps of Engineers. Los Angeles District; California. Department of Parks and Recreation",
+    "credit": "https://usace.contentdm.oclc.org/digital/collection/p16021coll7/id/3666",
+    "description": "",
+    "date": "2024-10-09 12:10:58",
+    "restrictions": "",
+    "width": 1275,
+    "height": 1650,
+    "size": 1007526,
+    "mime": "application/pdf",
+    "page": "https://commons.wikimedia.org/wiki/File:Malibu_Creek_Ecosystem_Restoration_Study,_Los_Angeles_and_Ventura_Counties,_appendix_F,_cost_engineering_-_USACE-p16021coll7-3666.pdf",
+    "problem_categories": []
+   },
+   {
+    "title": "File:Stone Canyon Reservoir.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "usage_terms": "Creative Commons Attribution-Share Alike 4.0",
+    "artist": "DocFreeman24",
+    "credit": "Own work",
+    "description": "Stone Canyon Reservoir in Los Angeles County, California, United States as of April 2021 as seen from the Stone Canyon Overlook on Mulholland Drive.",
+    "date": "2021-04-27",
+    "restrictions": "",
+    "width": 4032,
+    "height": 3024,
+    "size": 2244211,
+    "mime": "image/jpeg",
+    "page": "https://commons.wikimedia.org/wiki/File:Stone_Canyon_Reservoir.jpg",
+    "problem_categories": []
+   },
+   {
+    "title": "File:Liberator - 1913-07-11 (IA cl 000178).pdf",
+    "license": "Public domain",
+    "license_url": "",
+    "usage_terms": "Public domain",
+    "artist": "Edmonds, Jefferson Lewis",
+    "credit": "Internet Archive identifier: cl_000178 https://archive.org/download/cl_000178/cl_000178_access.pdf",
+    "description": "Description: The Liberator is a rare early twentieth-century Los Angeles news periodical that chronicled issues and events in Los Angeles's African American community. In the words of its publisher: the Liberator is an independent Afro-American journal, devoted to the interest of society and the race in particular. It will put forth its best efforts to encourage independent thought and action among Afro-Americans, believing, as we do that every man ought to do his own thinking, and, thinking, sh",
+    "date": "2021-01-06 12:37:55",
+    "restrictions": "",
+    "width": 1368,
+    "height": 1689,
+    "size": 1234178,
+    "mime": "application/pdf",
+    "page": "https://commons.wikimedia.org/wiki/File:Liberator_-_1913-07-11_(IA_cl_000178).pdf",
+    "problem_categories": []
+   },
+   {
+    "title": "File:Liberator - 1906-03 (IA cl 000046).pdf",
+    "license": "Public domain",
+    "license_url": "",
+    "usage_terms": "Public domain",
+    "artist": "Edmonds, Jefferson Lewis",
+    "credit": "Internet Archive identifier: cl_000046 https://archive.org/download/cl_000046/cl_000046_access.pdf",
+    "description": "Description: The Liberator is a rare early twentieth-century Los Angeles news periodical that chronicled issues and events in Los Angeles's African American community. In the words of its publisher: the Liberator is an independent Afro-American journal, devoted to the interest of society and the race in particular. It will put forth its best efforts to encourage independent thought and action among Afro-Americans, believing, as we do that every man ought to do his own thinking, and, thinking, sh",
+    "date": "2021-01-06 11:59:39",
+    "restrictions": "",
+    "width": 1354,
+    "height": 1672,
+    "size": 1935816,
+    "mime": "application/pdf",
+    "page": "https://commons.wikimedia.org/wiki/File:Liberator_-_1906-03_(IA_cl_000046).pdf",
+    "problem_categories": []
+   },
+   {
+    "title": "File:Vagrant verses (IA vagrantverses00gilb).pdf",
+    "license": "Public domain",
+    "license_url": "",
+    "usage_terms": "Public domain",
+    "artist": "Gilbert, Rosa M. (Rosa Mulholland), 1841-1921",
+    "credit": "Internet Archive identifier: vagrantverses00gilb https://archive.org/download/vagrantverses00gilb/vagrantverses00gilb.pdf",
+    "description": "Subjects:",
+    "date": "2020-11-27 03:49:47",
+    "restrictions": "",
+    "width": 666,
+    "height": 1010,
+    "size": 6218107,
+    "mime": "application/pdf",
+    "page": "https://commons.wikimedia.org/wiki/File:Vagrant_verses_(IA_vagrantverses00gilb).pdf",
+    "problem_categories": []
+   },
+   {
+    "title": "File:1994 Northridge earthquake- performance of structures, lifelines and fire protection systems (IA 1994northridgeea5396todd).pdf",
+    "license": "Public domain",
+    "license_url": "",
+    "usage_terms": "Public domain",
+    "artist": "Todd, Diana Carino, Nicholas Chung, Riley M. Lew, H. S. Taylor, Andrew W. Walton, William D.",
+    "credit": "Internet Archive identifier: 1994northridgeea5396todd https://archive.org/download/1994northridgeea5396todd/1994northridgeea5396todd.pdf",
+    "description": "Subjects:",
+    "date": "2020-07-12 08:32:22",
+    "restrictions": "",
+    "width": 1327,
+    "height": 1697,
+    "size": 26870050,
+    "mime": "application/pdf",
+    "page": "https://commons.wikimedia.org/wiki/File:1994_Northridge_earthquake-_performance_of_structures,_lifelines_and_fire_protection_systems_(IA_1994northridgeea5396todd).pdf",
+    "problem_categories": []
+   },
+   {
+    "title": "File:1994 Northridge earthquake (IA 1994northridgeea862todd).pdf",
+    "license": "Public domain",
+    "license_url": "",
+    "usage_terms": "Public domain",
+    "artist": "Todd, Diana Carino, Nicholas Chung, Riley M. Lew, H.S. Taylor, Andrew W. Walton, William D. Cooper, James D. Nimis, Roland.",
+    "credit": "Internet Archive identifier: 1994northridgeea862todd https://archive.org/download/1994northridgeea862todd/1994northridgeea862todd.pdf",
+    "description": "Subjects:",
+    "date": "2020-07-12 08:33:04",
+    "restrictions": "",
+    "width": 1243,
+    "height": 1625,
+    "size": 14516558,
+    "mime": "application/pdf",
+    "page": "https://commons.wikimedia.org/wiki/File:1994_Northridge_earthquake_(IA_1994northridgeea862todd).pdf",
+    "problem_categories": []
+   },
+   {
+    "title": "File:Southern campus (IA southerncampus1945univ).pdf",
+    "license": "Public domain",
+    "license_url": "",
+    "usage_terms": "Public domain",
+    "artist": "University of California (1868-1952). Southern Branch University of California (1868-1952). Southern Branch. Associated Students Associated Students of UCLA",
+    "credit": "Internet Archive identifier: southerncampus1945univ https://archive.org/download/southerncampus1945univ/southerncampus1945univ.pdf",
+    "description": "Vols. for -1927 published by the Associated Students of the University of California, Southern Branch; 1928-82 by the Associated Students of the University of California at Los Angeles Vol. for 1963 issued without vol. numbering but constitutes v. 44 Subjects: University of California (1868-1952). Southern Branch; University of California, Los Angeles",
+    "date": "2020-11-21 22:55:22",
+    "restrictions": "",
+    "width": 1289,
+    "height": 1793,
+    "size": 31711071,
+    "mime": "application/pdf",
+    "page": "https://commons.wikimedia.org/wiki/File:Southern_campus_(IA_southerncampus1945univ).pdf",
+    "problem_categories": []
+   },
+   {
+    "title": "File:Sierra Madre News 1925-05-01 (IA csie 000968).pdf",
+    "license": "Public domain",
+    "license_url": "",
+    "usage_terms": "Public domain",
+    "artist": "",
+    "credit": "Internet Archive identifier: csie_000968 https://archive.org/download/csie_000968/csie_000968_access.pdf",
+    "description": "Note: Blurred, faded, or ripped text inherent to original newspaper / microfilm. The Sierra Madre News is the longest, continuous running newspaper in the City of Sierra Madre. It was published from October 1906 to June 1999. The newspaper was published by R. T. Cowles and yearly subscriptions cost $1.50. Successive editors include: C.W. Hill, George Morgridge, L.R. Goshorn. Clifford C. Ward, Peter Ward, Edgar W. Jenkinson, William F. Thomas, Ed E. Herwig, R. Robert Evans, Jannene G. Reed, and M",
+    "date": "2021-01-07 05:56:13",
+    "restrictions": "",
+    "width": 2439,
+    "height": 3441,
+    "size": 37379666,
+    "mime": "application/pdf",
+    "page": "https://commons.wikimedia.org/wiki/File:Sierra_Madre_News_1925-05-01_(IA_csie_000968).pdf",
+    "problem_categories": []
+   },
+   {
+    "title": "File:Engineering news-record (IA engineeringnewsr74newy).pdf",
+    "license": "Public domain",
+    "license_url": "",
+    "usage_terms": "Public domain",
+    "artist": "",
+    "credit": "Internet Archive identifier: engineeringnewsr74newy https://archive.org/download/engineeringnewsr74newy/engineeringnewsr74newy.pdf IA contributor: Gerstein - University of Toronto IA digitizing sponsor: University of Toronto",
+    "description": "Absorbed Engineering record, Apr. 5, 1917; the Constructor, July 4, 1918; the Sanitary engineer, Jan. 7, 1926 Title varies: Apr. 1874, Engineer and surveyor; May-Dec. 1874, Engineer, architect and surveyor; 1875-May 13, 1882, Engineering news; May 20, 1882-Feb. 4, 1888, Engineering news and American contract journal; Feb. 11, 1888-Aug. 21, 1902, Engineering news and American railway journal; Aug. 28, 1902-Mar. 29, 1917, Engineering news; a journal of civil engineering and construction (sub-title",
+    "date": "2026-10-16 01:52:54",
+    "restrictions": "",
+    "width": 929,
+    "height": 1327,
+    "size": 211337569,
+    "mime": "application/pdf",
+    "page": "https://commons.wikimedia.org/wiki/File:Engineering_news-record_(IA_engineeringnewsr74newy).pdf",
+    "problem_categories": []
+   },
+   {
+    "title": "File:Sierra Madre News 1925-07-17 (IA csie 000979).pdf",
+    "license": "Public domain",
+    "license_url": "",
+    "usage_terms": "Public domain",
+    "artist": "",
+    "credit": "Internet Archive identifier: csie_000979 https://archive.org/download/csie_000979/csie_000979_access.pdf",
+    "description": "Note: Blurred, faded, or ripped text inherent to original newspaper / microfilm. The Sierra Madre News is the longest, continuous running newspaper in the City of Sierra Madre. It was published from October 1906 to June 1999. The newspaper was published by R. T. Cowles and yearly subscriptions cost $1.50. Successive editors include: C.W. Hill, George Morgridge, L.R. Goshorn. Clifford C. Ward, Peter Ward, Edgar W. Jenkinson, William F. Thomas, Ed E. Herwig, R. Robert Evans, Jannene G. Reed, and M",
+    "date": "2021-01-07 06:06:52",
+    "restrictions": "",
+    "width": 2445,
+    "height": 3450,
+    "size": 35264949,
+    "mime": "application/pdf",
+    "page": "https://commons.wikimedia.org/wiki/File:Sierra_Madre_News_1925-07-17_(IA_csie_000979).pdf",
+    "problem_categories": []
+   },
+   {
+    "title": "File:Sierra Madre News 1924-12-26 (IA csie 000951).pdf",
+    "license": "Public domain",
+    "license_url": "",
+    "usage_terms": "Public domain",
+    "artist": "",
+    "credit": "Internet Archive identifier: csie_000951 https://archive.org/download/csie_000951/csie_000951_access.pdf",
+    "description": "Note: Blurred, faded, or ripped text inherent to original newspaper / microfilm. The Sierra Madre News is the longest, continuous running newspaper in the City of Sierra Madre. It was published from October 1906 to June 1999. The newspaper was published by R. T. Cowles and yearly subscriptions cost $1.50. Successive editors include: C.W. Hill, George Morgridge, L.R. Goshorn. Clifford C. Ward, Peter Ward, Edgar W. Jenkinson, William F. Thomas, Ed E. Herwig, R. Robert Evans, Jannene G. Reed, and M",
+    "date": "2021-01-07 05:37:14",
+    "restrictions": "",
+    "width": 2377,
+    "height": 3422,
+    "size": 26809120,
+    "mime": "application/pdf",
+    "page": "https://commons.wikimedia.org/wiki/File:Sierra_Madre_News_1924-12-26_(IA_csie_000951).pdf",
+    "problem_categories": []
+   },
+   {
+    "title": "File:Sierra Madre News 1922-09-08 (IA csie 000834).pdf",
+    "license": "Public domain",
+    "license_url": "",
+    "usage_terms": "Public domain",
+    "artist": "",
+    "credit": "Internet Archive identifier: csie_000834 https://archive.org/download/csie_000834/csie_000834_access.pdf",
+    "description": "Note: Blurred, faded, or ripped text inherent to original newspaper / microfilm. The Sierra Madre News is the longest, continuous running newspaper in the City of Sierra Madre. It was published from October 1906 to June 1999. The newspaper was published by R. T. Cowles and yearly subscriptions cost $1.50. Successive editors include: C.W. Hill, George Morgridge, L.R. Goshorn. Clifford C. Ward, Peter Ward, Edgar W. Jenkinson, William F. Thomas, Ed E. Herwig, R. Robert Evans, Jannene G. Reed, and M",
+    "date": "2021-01-07 03:47:27",
+    "restrictions": "",
+    "width": 2435,
+    "height": 3460,
+    "size": 25407519,
+    "mime": "application/pdf",
+    "page": "https://commons.wikimedia.org/wiki/File:Sierra_Madre_News_1922-09-08_(IA_csie_000834).pdf",
+    "problem_categories": []
+   }
+  ]
+ },
+ {
+  "search": "courthouse Los Angeles First Street federal",
+  "status": {
+   "code": "cirrussearch-too-busy-error",
+   "info": "Search is currently too busy. Please try again later.",
+   "docref": "See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes."
+  },
+  "candidates": []
+ },
+ {
+  "search": "Orange County California coast drone filetype:video",
+  "status": "ok",
+  "candidates": []
+ },
+ {
+  "search": "Laguna Beach waves filetype:video",
+  "status": {
+   "code": "cirrussearch-too-busy-error",
+   "info": "Search is currently too busy. Please try again later.",
+   "docref": "See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes."
+  },
+  "candidates": []
+ },
+ {
+  "search": "Audionautix Jason Shaw upbeat filetype:audio",
+  "status": {
+   "code": "cirrussearch-too-busy-error",
+   "info": "Search is currently too busy. Please try again later.",
+   "docref": "See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes."
+  },
+  "candidates": []
+ }
+]
