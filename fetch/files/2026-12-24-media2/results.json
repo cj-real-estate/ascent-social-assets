@@ -1,0 +1,50 @@
+[
+ {
+  "file": "File:Dana_Point_aerial_video_by_Don_Ramey_Logan.webm",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Dana_Point_aerial_video_by_Don_Ramey_Logan.webm",
+  "path": "fetch/files/2026-12-24-media2/Dana_Point_aerial_video_by_Don_Ramey_Logan.webm",
+  "status": "ok",
+  "bytes": 37216956,
+  "meta": {
+   "title": "File:Dana Point aerial video by Don Ramey Logan.webm",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "usage_terms": "Creative Commons Attribution-Share Alike 4.0",
+   "artist": "Don Ramey Logan",
+   "credit": "Own work",
+   "description": "Dana Point aerial video by Don Ramey Logan",
+   "date": "2016-11-08",
+   "restrictions": "",
+   "width": 3840,
+   "height": 2160,
+   "size": 37216956,
+   "mime": "video/webm",
+   "page": "https://commons.wikimedia.org/wiki/File:Dana_Point_aerial_video_by_Don_Ramey_Logan.webm",
+   "problem_categories": []
+  }
+ },
+ {
+  "file": "File:Dana_Point_Beach,_CA.webm",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Dana_Point_Beach%2C_CA.webm",
+  "path": "fetch/files/2026-12-24-media2/Dana_Point_Beach__CA.webm",
+  "status": "ok",
+  "bytes": 882817,
+  "meta": {
+   "title": "File:Dana Point Beach, CA.webm",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "usage_terms": "Creative Commons Attribution-Share Alike 3.0",
+   "artist": "Llljoyce",
+   "credit": "Own work",
+   "description": "This is the Dana Point Beach in California, I recorded this video during a trip to California on December, 2013",
+   "date": "2014-02-07 18:08:13",
+   "restrictions": "",
+   "width": 480,
+   "height": 480,
+   "size": 882817,
+   "mime": "video/webm",
+   "page": "https://commons.wikimedia.org/wiki/File:Dana_Point_Beach,_CA.webm",
+   "problem_categories": []
+  }
+ }
+]
