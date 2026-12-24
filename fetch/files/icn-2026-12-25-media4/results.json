@@ -1,0 +1,77 @@
+[
+ {
+  "file": "File:Aerial_photo_of_San_Francisco's_Mission_Bay,_ballpark,_and_Caltrain_area.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Aerial_photo_of_San_Francisco%27s_Mission_Bay%2C_ballpark%2C_and_Caltrain_area.jpg",
+  "path": "fetch/files/icn-2026-12-25-media4/Aerial_photo_of_San_Francisco_s_Mission_Bay__ballpark__and_Caltrain_area.jpg",
+  "status": "ok",
+  "bytes": 10644510,
+  "meta": {
+   "title": "File:Aerial photo of San Francisco's Mission Bay, ballpark, and Caltrain area.jpg",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "usage_terms": "Creative Commons Zero, Public Domain Dedication",
+   "artist": "Firstcultural",
+   "credit": "Own work",
+   "description": "the Bay is to the left",
+   "date": "2024-02-10 10:40:32",
+   "restrictions": "",
+   "width": 4608,
+   "height": 3456,
+   "size": 10644510,
+   "mime": "image/jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Aerial_photo_of_San_Francisco%27s_Mission_Bay,_ballpark,_and_Caltrain_area.jpg",
+   "problem_categories": []
+  }
+ },
+ {
+  "file": "File:A_view_of_the_San_Francisco_Skyline_from_Mission_Bay_at_Sunset.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/A_view_of_the_San_Francisco_Skyline_from_Mission_Bay_at_Sunset.jpg/1920px-A_view_of_the_San_Francisco_Skyline_from_Mission_Bay_at_Sunset.jpg",
+  "path": "fetch/files/icn-2026-12-25-media4/A_view_of_the_San_Francisco_Skyline_from_Mission_Bay_at_Sunset.jpg",
+  "status": "ok",
+  "bytes": 614122,
+  "meta": {
+   "title": "File:A view of the San Francisco Skyline from Mission Bay at Sunset.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "usage_terms": "Creative Commons Attribution-Share Alike 4.0",
+   "artist": "Insightwm",
+   "credit": "Own work",
+   "description": "A view of the San Francisco Skyline from Mission Bay at Sunset near Oracle Park",
+   "date": "Taken on 23 March 2024, 19:48:35",
+   "restrictions": "",
+   "width": 4608,
+   "height": 3072,
+   "size": 8362504,
+   "mime": "image/jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:A_view_of_the_San_Francisco_Skyline_from_Mission_Bay_at_Sunset.jpg",
+   "problem_categories": []
+  }
+ },
+ {
+  "search": "Chase Center",
+  "status": {
+   "code": "cirrussearch-too-busy-error",
+   "info": "Search is currently too busy. Please try again later.",
+   "docref": "See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes."
+  },
+  "candidates": []
+ },
+ {
+  "search": "New York snow video webm",
+  "status": {
+   "code": "cirrussearch-too-busy-error",
+   "info": "Search is currently too busy. Please try again later.",
+   "docref": "See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes."
+  },
+  "candidates": []
+ },
+ {
+  "search": "Manhattan aerial drone webm",
+  "status": {
+   "code": "cirrussearch-too-busy-error",
+   "info": "Search is currently too busy. Please try again later.",
+   "docref": "See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes."
+  },
+  "candidates": []
+ }
+]
