@@ -1,0 +1,101 @@
+[
+ {
+  "file": "File:A_view_of_the_San_Francisco_Skyline_from_Mission_Bay_at_Sunset.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/A_view_of_the_San_Francisco_Skyline_from_Mission_Bay_at_Sunset.jpg/3000px-A_view_of_the_San_Francisco_Skyline_from_Mission_Bay_at_Sunset.jpg",
+  "path": "fetch/files/icn-2026-12-25-media3/A_view_of_the_San_Francisco_Skyline_from_Mission_Bay_at_Sunset.jpg",
+  "status": "http 400",
+  "bytes": 0,
+  "meta": {
+   "title": "File:A view of the San Francisco Skyline from Mission Bay at Sunset.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "usage_terms": "Creative Commons Attribution-Share Alike 4.0",
+   "artist": "Insightwm",
+   "credit": "Own work",
+   "description": "A view of the San Francisco Skyline from Mission Bay at Sunset near Oracle Park",
+   "date": "Taken on 23 March 2024, 19:48:35",
+   "restrictions": "",
+   "width": 4608,
+   "height": 3072,
+   "size": 8362504,
+   "mime": "image/jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:A_view_of_the_San_Francisco_Skyline_from_Mission_Bay_at_Sunset.jpg",
+   "problem_categories": []
+  }
+ },
+ {
+  "file": "File:Aerial_photo_of_San_Francisco's_Mission_Bay,_ballpark,_and_Caltrain_area.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Aerial_photo_of_San_Francisco%27s_Mission_Bay%2C_ballpark%2C_and_Caltrain_area.jpg/3000px-Aerial_photo_of_San_Francisco%27s_Mission_Bay%2C_ballpark%2C_and_Caltrain_area.jpg",
+  "path": "fetch/files/icn-2026-12-25-media3/Aerial_photo_of_San_Francisco_s_Mission_Bay__ballpark__and_Caltrain_area.jpg",
+  "status": "http 400",
+  "bytes": 0,
+  "meta": {
+   "title": "File:Aerial photo of San Francisco's Mission Bay, ballpark, and Caltrain area.jpg",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "usage_terms": "Creative Commons Zero, Public Domain Dedication",
+   "artist": "Firstcultural",
+   "credit": "Own work",
+   "description": "the Bay is to the left",
+   "date": "2024-02-10 10:40:32",
+   "restrictions": "",
+   "width": 4608,
+   "height": 3456,
+   "size": 10644510,
+   "mime": "image/jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Aerial_photo_of_San_Francisco%27s_Mission_Bay,_ballpark,_and_Caltrain_area.jpg",
+   "problem_categories": []
+  }
+ },
+ {
+  "file": "File:Dowdy_Insurance_Bristow_OK_2026-09-15_13-51-29_1.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Dowdy_Insurance_Bristow_OK_2026-09-15_13-51-29_1.jpg/2560px-Dowdy_Insurance_Bristow_OK_2026-09-15_13-51-29_1.jpg",
+  "path": "fetch/files/icn-2026-12-25-media3/Dowdy_Insurance_Bristow_OK_2026-09-15_13-51-29_1.jpg",
+  "status": "http 400",
+  "bytes": 0,
+  "meta": {
+   "title": "File:Dowdy Insurance Bristow OK 2026-09-15 13-51-29 1.jpg",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "usage_terms": "Creative Commons Attribution 4.0",
+   "artist": "G. Edward Johnson",
+   "credit": "Own work This photo was taken with Nikon Z 9",
+   "description": "The one-story brick and stone Dowdy Insurance with handicap ramp and an overhanging front porch. 125 West 6th Avenue, Bristow, Oklahoma 74010.",
+   "date": "Taken on 15 September 2026, 13:51:29",
+   "restrictions": "",
+   "width": 8256,
+   "height": 5504,
+   "size": 26447117,
+   "mime": "image/jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dowdy_Insurance_Bristow_OK_2026-09-15_13-51-29_1.jpg",
+   "problem_categories": []
+  }
+ },
+ {
+  "search": "Chase Center arena",
+  "status": {
+   "code": "cirrussearch-too-busy-error",
+   "info": "Search is currently too busy. Please try again later.",
+   "docref": "See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes."
+  },
+  "candidates": []
+ },
+ {
+  "search": "Park Avenue Manhattan video",
+  "status": {
+   "code": "cirrussearch-too-busy-error",
+   "info": "Search is currently too busy. Please try again later.",
+   "docref": "See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes."
+  },
+  "candidates": []
+ },
+ {
+  "search": "Central Park winter video",
+  "status": {
+   "code": "cirrussearch-too-busy-error",
+   "info": "Search is currently too busy. Please try again later.",
+   "docref": "See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes."
+  },
+  "candidates": []
+ }
+]
