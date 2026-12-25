@@ -1,0 +1,20 @@
+search: Stephen Curry 2024 filetype:bitmap
+search: Stephen Curry 2025 Warriors filetype:bitmap
+search: Stephen Curry Olympics Paris filetype:bitmap
+search: Woodward Lothrop building Washington filetype:bitmap
+search: Woodies building F Street Washington filetype:bitmap
+search: Miami Beach waterfront mansions aerial filetype:bitmap
+search: North Bay Road Miami Beach Biscayne Bay houses filetype:bitmap
+search: West Village Manhattan aerial filetype:bitmap
+search: West Village Washington Street Manhattan townhouse filetype:bitmap
+search: Meatpacking District aerial Manhattan filetype:bitmap
+search: Portland Maine aerial filetype:bitmap
+search: apartment buildings New Hampshire Manchester aerial filetype:bitmap
+search: New York City drone filetype:video
+search: Manhattan aerial skyline filetype:video
+search: West Village New York filetype:video
+search: Washington DC downtown street filetype:video
+search: Washington DC aerial drone filetype:video
+search: Metro Center Washington filetype:video
+search: Kevin MacLeod funk filetype:audio
+search: Jason Shaw audionautix upbeat filetype:audio
