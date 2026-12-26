@@ -1,0 +1,74 @@
+[
+ {
+  "file": "File:Central_Park_Skyscrapers,_December_2018.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Central_Park_Skyscrapers%2C_December_2018.jpg",
+  "path": "fetch/files/2026-12-27-media2/Central_Park_Skyscrapers__December_2018.jpg",
+  "status": "ok",
+  "bytes": 4571672,
+  "meta": {
+   "title": "File:Central Park Skyscrapers, December 2018.jpg",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "usage_terms": "Creative Commons Attribution 4.0",
+   "artist": "Fletcher",
+   "credit": "Own work",
+   "description": "The southwest corner of Central Park, showing prominently 220 Central Park South under construction, the Time Warner Center at Columbus Circle, 1 Central Park West, and 15 Central Park West.",
+   "date": "Taken on 22 December 2018, 16:08:58",
+   "restrictions": "",
+   "width": 5932,
+   "height": 3960,
+   "size": 4571672,
+   "mime": "image/jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Central_Park_Skyscrapers,_December_2018.jpg",
+   "problem_categories": []
+  }
+ },
+ {
+  "file": "File:Billionaire's_Row,_view_from_Broadway.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Billionaire%27s_Row%2C_view_from_Broadway.jpg",
+  "path": "fetch/files/2026-12-27-media2/Billionaire_s_Row__view_from_Broadway.jpg",
+  "status": "ok",
+  "bytes": 1597892,
+  "meta": {
+   "title": "File:Billionaire's Row, view from Broadway.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "usage_terms": "Creative Commons Attribution-Share Alike 4.0",
+   "artist": "Nomaximum",
+   "credit": "Own work",
+   "description": "Row, Ney York City, view from Broadway, August 2023",
+   "date": "2023-08-13",
+   "restrictions": "",
+   "width": 2071,
+   "height": 3564,
+   "size": 1597892,
+   "mime": "image/jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Billionaire%27s_Row,_view_from_Broadway.jpg",
+   "problem_categories": []
+  }
+ },
+ {
+  "file": "File:Columbus_Circle_area_Feb_2022_61.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Columbus_Circle_area_Feb_2022_61.jpg",
+  "path": "fetch/files/2026-12-27-media2/Columbus_Circle_area_Feb_2022_61.jpg",
+  "status": "ok",
+  "bytes": 6563867,
+  "meta": {
+   "title": "File:Columbus Circle area Feb 2022 61.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "usage_terms": "Creative Commons Attribution-Share Alike 4.0",
+   "artist": "Epicgenius",
+   "credit": "Own work",
+   "description": "220 Central Park South in Manhattan, New York, seen in February 2022. 200 (left) and 222 (right) Central Park South are also visible.",
+   "date": "2022-02-08 11:18:15",
+   "restrictions": "",
+   "width": 5184,
+   "height": 3456,
+   "size": 6563867,
+   "mime": "image/jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Columbus_Circle_area_Feb_2022_61.jpg",
+   "problem_categories": []
+  }
+ }
+]
