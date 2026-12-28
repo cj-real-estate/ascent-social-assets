@@ -1,0 +1,122 @@
+[
+ {
+  "file": "File:Jane_M._Byrne_Interchange_Traffic.webm",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Jane_M._Byrne_Interchange_Traffic.webm",
+  "path": "fetch/files/icn-2026-12-29-media3/Jane_M._Byrne_Interchange_Traffic.webm",
+  "status": "ok",
+  "bytes": 68914193,
+  "meta": {
+   "title": "File:Jane M. Byrne Interchange Traffic.webm",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "usage_terms": "Creative Commons Attribution-Share Alike 4.0",
+   "artist": "Sea Cow",
+   "credit": "Own work",
+   "description": "Traffic on Jane M. Byrne Interchange in Chicago, IL.",
+   "date": "2022-04-01",
+   "restrictions": "",
+   "width": 1920,
+   "height": 1080,
+   "size": 68914193,
+   "mime": "video/webm",
+   "page": "https://commons.wikimedia.org/wiki/File:Jane_M._Byrne_Interchange_Traffic.webm",
+   "problem_categories": []
+  }
+ },
+ {
+  "file": "File:Lake_Shore_Drive_Traffic.webm",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Lake_Shore_Drive_Traffic.webm",
+  "path": "fetch/files/icn-2026-12-29-media3/Lake_Shore_Drive_Traffic.webm",
+  "status": "ok",
+  "bytes": 34421783,
+  "meta": {
+   "title": "File:Lake Shore Drive Traffic.webm",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "usage_terms": "Creative Commons Attribution-Share Alike 4.0",
+   "artist": "Sea Cow",
+   "credit": "Own work",
+   "description": "Lake Shore Drive by Lincoln Park, in Chicago, IL.",
+   "date": "2022-04-01",
+   "restrictions": "",
+   "width": 1920,
+   "height": 1080,
+   "size": 34421783,
+   "mime": "video/webm",
+   "page": "https://commons.wikimedia.org/wiki/File:Lake_Shore_Drive_Traffic.webm",
+   "problem_categories": []
+  }
+ },
+ {
+  "file": "File:BSU_Basketball_Getting_Ready_For_Conference_Play.webm",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/BSU_Basketball_Getting_Ready_For_Conference_Play.webm",
+  "path": "fetch/files/icn-2026-12-29-media3/BSU_Basketball_Getting_Ready_For_Conference_Play.webm",
+  "status": "ok",
+  "bytes": 68356533,
+  "meta": {
+   "title": "File:BSU Basketball Getting Ready For Conference Play.webm",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "usage_terms": "Creative Commons Attribution 3.0",
+   "artist": "Lakeland PBS",
+   "credit": "YouTube: BSU Basketball Getting Ready For Conference Play \u2013 View/save archived versions on archive.org",
+   "description": "BSU Basketball Getting Ready For Conference Play",
+   "date": "2018-11-30",
+   "restrictions": "",
+   "width": 1920,
+   "height": 1080,
+   "size": 68356533,
+   "mime": "video/webm",
+   "page": "https://commons.wikimedia.org/wiki/File:BSU_Basketball_Getting_Ready_For_Conference_Play.webm",
+   "problem_categories": []
+  }
+ },
+ {
+  "file": "File:Night_view_of_Chicago.webm",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Night_view_of_Chicago.webm",
+  "path": "fetch/files/icn-2026-12-29-media3/Night_view_of_Chicago.webm",
+  "status": "ok",
+  "bytes": 6148552,
+  "meta": {
+   "title": "File:Night view of Chicago.webm",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "usage_terms": "Creative Commons Attribution 2.0",
+   "artist": "Julian Boed",
+   "credit": "https://www.flickr.com/photos/121308049@N03/27855207176/",
+   "description": "Night video of Chicago, Illinois, USA. In this video, the original material has been repeated four times with a fade effect applied between them.",
+   "date": "2016-06-25",
+   "restrictions": "",
+   "width": 1920,
+   "height": 1080,
+   "size": 6148552,
+   "mime": "video/webm",
+   "page": "https://commons.wikimedia.org/wiki/File:Night_view_of_Chicago.webm",
+   "problem_categories": []
+  }
+ },
+ {
+  "file": "File:Becky_Quick_and_Jamie_Dimon_(24493759992)_(cropped).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Becky_Quick_and_Jamie_Dimon_%2824493759992%29_%28cropped%29.jpg",
+  "path": "fetch/files/icn-2026-12-29-media3/Becky_Quick_and_Jamie_Dimon__24493759992___cropped_.jpg",
+  "status": "ok",
+  "bytes": 1459956,
+  "meta": {
+   "title": "File:Becky Quick and Jamie Dimon (24493759992) (cropped).jpg",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "usage_terms": "Creative Commons Attribution 2.0",
+   "artist": "Financial Times",
+   "credit": "Becky Quick and Jamie Dimon",
+   "description": "FT CNBC Nightcap 2016, World Economic Forum, Davos.",
+   "date": "2016-01-22 01:14",
+   "restrictions": "",
+   "width": 1362,
+   "height": 1806,
+   "size": 1459956,
+   "mime": "image/jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Becky_Quick_and_Jamie_Dimon_(24493759992)_(cropped).jpg",
+   "problem_categories": []
+  }
+ }
+]
