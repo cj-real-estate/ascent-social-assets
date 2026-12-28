@@ -1,0 +1,50 @@
+[
+ {
+  "file": "File:Austin_Texas_skyline,_December_2023_-_Night.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Austin_Texas_skyline%2C_December_2023_-_Night.jpg",
+  "path": "fetch/files/icn-2026-12-29-media4/Austin_Texas_skyline__December_2023_-_Night.jpg",
+  "status": "ok",
+  "bytes": 2082340,
+  "meta": {
+   "title": "File:Austin Texas skyline, December 2023 - Night.jpg",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "usage_terms": "Creative Commons Attribution-Share Alike 2.0",
+   "artist": "Steve",
+   "credit": "https://www.flickr.com/photos/mrlaugh/53384958798/",
+   "description": "Austin Texas skyline, December 2023",
+   "date": "2023-12-04 18:48:50",
+   "restrictions": "",
+   "width": 3006,
+   "height": 1478,
+   "size": 2082340,
+   "mime": "image/jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Austin_Texas_skyline,_December_2023_-_Night.jpg",
+   "problem_categories": []
+  }
+ },
+ {
+  "file": "File:Mini_shopping_cart_placed_on_a_table_next_to_a_laptop_in_a_modern_office_setting.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Mini_shopping_cart_placed_on_a_table_next_to_a_laptop_in_a_modern_office_setting.jpg/1920px-Mini_shopping_cart_placed_on_a_table_next_to_a_laptop_in_a_modern_office_setting.jpg",
+  "path": "fetch/files/icn-2026-12-29-media4/Mini_shopping_cart_placed_on_a_table_next_to_a_laptop_in_a_modern_office_setting.jpg",
+  "status": "ok",
+  "bytes": 228419,
+  "meta": {
+   "title": "File:Mini shopping cart placed on a table next to a laptop in a modern office setting.jpg",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "usage_terms": "Creative Commons Attribution 2.0",
+   "artist": "Shixart1985",
+   "credit": "Own work",
+   "description": "A miniature shopping cart sits prominently on a desk next to a sleek laptop, suggesting the theme of online shopping or e-commerce in a contemporary workspace.",
+   "date": "2022-06-22 15:58:25",
+   "restrictions": "",
+   "width": 6016,
+   "height": 4016,
+   "size": 10951214,
+   "mime": "image/jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mini_shopping_cart_placed_on_a_table_next_to_a_laptop_in_a_modern_office_setting.jpg",
+   "problem_categories": []
+  }
+ }
+]
