@@ -1,0 +1,74 @@
+[
+ {
+  "file": "File:Lake_Eola_and_Orlando_Skyline_seen_in_2024.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Lake_Eola_and_Orlando_Skyline_seen_in_2024.jpg",
+  "path": "fetch/files/2026-12-29-media2/Lake_Eola_and_Orlando_Skyline_seen_in_2024.jpg",
+  "status": "ok",
+  "bytes": 15323810,
+  "meta": {
+   "title": "File:Lake Eola and Orlando Skyline seen in 2024.jpg",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "usage_terms": "Creative Commons Attribution 4.0",
+   "artist": "JER3L1337",
+   "credit": "Own work",
+   "description": "Lake Eola's fountain and Amphitheater seen in the foreground with the Orlando Skyline seen in The background.",
+   "date": "2024-10-12 14:24:06",
+   "restrictions": "",
+   "width": 6000,
+   "height": 4000,
+   "size": 15323810,
+   "mime": "image/jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lake_Eola_and_Orlando_Skyline_seen_in_2024.jpg",
+   "problem_categories": []
+  }
+ },
+ {
+  "file": "File:Skyscrapers_seen_from_Pier_84_area_20260930.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Skyscrapers_seen_from_Pier_84_area_20260930.jpg",
+  "path": "fetch/files/2026-12-29-media2/Skyscrapers_seen_from_Pier_84_area_20260930.jpg",
+  "status": "ok",
+  "bytes": 3308807,
+  "meta": {
+   "title": "File:Skyscrapers seen from Pier 84 area 20260930.jpg",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "usage_terms": "Creative Commons Attribution 4.0",
+   "artist": "VynedJ",
+   "credit": "Own work",
+   "description": "The consulate-general of China and skyscrapers (including the Hudson Yards area) seen from the Pier 84 area in Manhattan, NYC.",
+   "date": "2026-09-30 18:51:05",
+   "restrictions": "",
+   "width": 4018,
+   "height": 3014,
+   "size": 3308807,
+   "mime": "image/jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Skyscrapers_seen_from_Pier_84_area_20260930.jpg",
+   "problem_categories": []
+  }
+ },
+ {
+  "file": "File:Drone_view_of_Oldsmar_in_Florida.webm",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Drone_view_of_Oldsmar_in_Florida.webm",
+  "path": "fetch/files/2026-12-29-media2/Drone_view_of_Oldsmar_in_Florida.webm",
+  "status": "ok",
+  "bytes": 97552395,
+  "meta": {
+   "title": "File:Drone view of Oldsmar in Florida.webm",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "usage_terms": "Creative Commons Zero, Public Domain Dedication",
+   "artist": "Bake More Pies",
+   "credit": "Vimeo: Oldsmar Park (view archived source)",
+   "description": "Beautiful morning at Oldsmar Park in Oldsmar, Florida, USA. In this video, the audio has been removed from the original material.",
+   "date": "2015-11-17",
+   "restrictions": "",
+   "width": 1920,
+   "height": 1080,
+   "size": 97552395,
+   "mime": "video/webm",
+   "page": "https://commons.wikimedia.org/wiki/File:Drone_view_of_Oldsmar_in_Florida.webm",
+   "problem_categories": []
+  }
+ }
+]
