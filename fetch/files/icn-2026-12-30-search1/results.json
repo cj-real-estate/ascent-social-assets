@@ -1,0 +1,465 @@
+[
+ {
+  "search": "John Overdeck",
+  "status": {
+   "code": "cirrussearch-too-busy-error",
+   "info": "Search is currently too busy. Please try again later.",
+   "docref": "See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes."
+  },
+  "candidates": []
+ },
+ {
+  "search": "David Siegel Two Sigma",
+  "status": {
+   "code": "cirrussearch-too-busy-error",
+   "info": "Search is currently too busy. Please try again later.",
+   "docref": "See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes."
+  },
+  "candidates": []
+ },
+ {
+  "search": "Two Sigma",
+  "status": "ok",
+  "candidates": [
+   {
+    "title": "File:Two Sigma logo.svg",
+    "license": "Public domain",
+    "license_url": "",
+    "usage_terms": "Public domain",
+    "artist": "SeekVectorLogo.com",
+    "credit": "https://seekvectorlogo.com/two-sigma-vector-logo-svg",
+    "description": "Two Sigma Investments logo.",
+    "date": "2018-12-16",
+    "restrictions": "trademarked",
+    "width": 600,
+    "height": 108,
+    "size": 1666,
+    "mime": "image/svg+xml",
+    "page": "https://commons.wikimedia.org/wiki/File:Two_Sigma_logo.svg",
+    "problem_categories": []
+   },
+   {
+    "title": "File:Watts St 6th Av td (2018-11-07) 03 - 100 6th Avenue.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "usage_terms": "Creative Commons Attribution-Share Alike 4.0",
+    "artist": "Tdorante10",
+    "credit": "Own work",
+    "description": "Looking up at 100 Avenue of the Americas (Green Sixth Avenue Building), at the southeast corner of 6th Avenue and Watts Street in SoHo / Hudson Square, Manhattan.",
+    "date": "Taken on 7 November 2018, 12:03:26",
+    "restrictions": "",
+    "width": 3648,
+    "height": 5472,
+    "size": 6095769,
+    "mime": "image/jpeg",
+    "page": "https://commons.wikimedia.org/wiki/File:Watts_St_6th_Av_td_(2018-11-07)_03_-_100_6th_Avenue.jpg",
+    "problem_categories": []
+   },
+   {
+    "title": "File:Two trawlers in S\u00e8te.jpg",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "usage_terms": "Creative Commons Attribution 4.0",
+    "artist": "Christian Ferrer",
+    "credit": "Own work",
+    "description": "Two trawlers in front of one of the marinas in the harbour of S\u00e8te - H\u00e9rault, France",
+    "date": "Taken on 22 July 2018, 06:44:15",
+    "restrictions": "",
+    "width": 7320,
+    "height": 4579,
+    "size": 25543651,
+    "mime": "image/jpeg",
+    "page": "https://commons.wikimedia.org/wiki/File:Two_trawlers_in_S%C3%A8te.jpg",
+    "problem_categories": []
+   },
+   {
+    "title": "File:Photo of sigma bond between two carbon atoms.png",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "usage_terms": "Creative Commons Attribution-Share Alike 4.0",
+    "artist": "Samsiq",
+    "credit": "Own work",
+    "description": "Electron cloud density \u03c1(x,y) of \u03c3 bond between two carbon atoms in crystalline graphite visualized with 10 pm resolution. The core electrons form two pink spheres and the strong \u03c3 bond sp\u00b2 orbital hybri] forms an infinity symbol of green and yellow color.",
+    "date": "2021-07-19",
+    "restrictions": "",
+    "width": 776,
+    "height": 496,
+    "size": 174621,
+    "mime": "image/png",
+    "page": "https://commons.wikimedia.org/wiki/File:Photo_of_sigma_bond_between_two_carbon_atoms.png",
+    "problem_categories": []
+   },
+   {
+    "title": "File:Sigma 24-70UC Sigma 90-2.8 macro.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "usage_terms": "Creative Commons Attribution-Share Alike 3.0",
+    "artist": "Retired electrician",
+    "credit": "Own work",
+    "description": "Sigma 24-70 / F3.5-5.6 UC (ca.1996) + Sigma 90/2.8 macro (both with Minolta MD mount, both fully open)",
+    "date": "2013-11-15",
+    "restrictions": "",
+    "width": 2000,
+    "height": 1333,
+    "size": 336905,
+    "mime": "image/jpeg",
+    "page": "https://commons.wikimedia.org/wiki/File:Sigma_24-70UC_Sigma_90-2.8_macro.jpg",
+    "problem_categories": []
+   },
+   {
+    "title": "File:Two sigma.svg",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "usage_terms": "Creative Commons Zero, Public Domain Dedication",
+    "artist": "Blacktower273",
+    "credit": "Own work",
+    "description": "Two Sigma logo",
+    "date": "2025-11-01",
+    "restrictions": "",
+    "width": 800,
+    "height": 800,
+    "size": 1277,
+    "mime": "image/svg+xml",
+    "page": "https://commons.wikimedia.org/wiki/File:Two_sigma.svg",
+    "problem_categories": []
+   },
+   {
+    "title": "File:Two-lined gum treehopper03.jpg",
+    "license": "GFDL 1.2",
+    "license_url": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+    "usage_terms": "GNU Free Documentation License 1.2",
+    "artist": "User:Fir0002, flagstaffotos.com.au",
+    "credit": "This file is published under the following Creative Commons license:Attribution NonCommercial Unported 3.0",
+    "description": "Two-lined Gum Treehopper, Eurymeloides bicincta, approx 10mm in length. Taken in Swifts Creek, Victoria",
+    "date": "2007-03",
+    "restrictions": "",
+    "width": 1600,
+    "height": 1067,
+    "size": 628266,
+    "mime": "image/jpeg",
+    "page": "https://commons.wikimedia.org/wiki/File:Two-lined_gum_treehopper03.jpg",
+    "problem_categories": []
+   },
+   {
+    "title": "File:Sigma SD1 05.jpg",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "usage_terms": "Creative Commons Attribution-Share Alike 2.0",
+    "artist": "halfrain",
+    "credit": "Cams",
+    "description": "Two Sigma SD1 cameras with Sigma 50mm F1.4 EX DG HSM and Sigma 85mm F1.4 EX DG HSM lenses.",
+    "date": "2011-10-22 17:28",
+    "restrictions": "",
+    "width": 2640,
+    "height": 1760,
+    "size": 3141963,
+    "mime": "image/jpeg",
+    "page": "https://commons.wikimedia.org/wiki/File:Sigma_SD1_05.jpg",
+    "problem_categories": []
+   },
+   {
+    "title": "File:Gram y equal 0 EQUATION at sigma two fifth.png",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "usage_terms": "Creative Commons Attribution-Share Alike 4.0",
+    "artist": "Tingjoh",
+    "credit": "Own work",
+    "description": "Figure 14. Gram[y=0] points-Dirichlet Sigma-Power Law as equation for \u03c3 = 2/5 at n = 1.",
+    "date": "2020-01-15",
+    "restrictions": "",
+    "width": 1116,
+    "height": 583,
+    "size": 17223,
+    "mime": "image/png",
+    "page": "https://commons.wikimedia.org/wiki/File:Gram_y_equal_0_EQUATION_at_sigma_two_fifth.png",
+    "problem_categories": []
+   },
+   {
+    "title": "File:Gram x equal 0 EQUATION at sigma two fifth.png",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "usage_terms": "Creative Commons Attribution-Share Alike 4.0",
+    "artist": "Tingjoh",
+    "credit": "Own work",
+    "description": "Figure 16. Gram[x=0] points-Dirichlet Sigma-Power Law as equation for \u03c3 = 2/5 at n = 1.",
+    "date": "2020-01-15",
+    "restrictions": "",
+    "width": 1116,
+    "height": 583,
+    "size": 15698,
+    "mime": "image/png",
+    "page": "https://commons.wikimedia.org/wiki/File:Gram_x_equal_0_EQUATION_at_sigma_two_fifth.png",
+    "problem_categories": []
+   },
+   {
+    "title": "File:1978 Colt Sigma (Mitsubishi Galant Colt Sigma GLX) (11857879504).jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "usage_terms": "Creative Commons Attribution 2.0",
+    "artist": "Charlie from United Kingdom",
+    "credit": "1978 Colt Sigma (Mistubishi Galant Colt Sigma GLX)",
+    "description": "Possibly my best ever UK find is this delight. I was walking up to the junction when I heard this coughing and spluttering old engine and I thought \"hang on a minute, that sounds like an interesting car\". And lo and behold, this came around the corner with an elderly gentleman at the wheel. He then proceeded to thrash it out into the main road here, very slowly! Talk about being in the right place at the right time, 30 seconds either side and I would've missed it! Well, it was a rather nice 1978",
+    "date": "2014-01-03 12:43",
+    "restrictions": "",
+    "width": 3228,
+    "height": 2152,
+    "size": 1187696,
+    "mime": "image/jpeg",
+    "page": "https://commons.wikimedia.org/wiki/File:1978_Colt_Sigma_(Mitsubishi_Galant_Colt_Sigma_GLX)_(11857879504).jpg",
+    "problem_categories": []
+   },
+   {
+    "title": "File:Gram x equal 0 INEQUATION at sigma two fifth.png",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "usage_terms": "Creative Commons Attribution-Share Alike 4.0",
+    "artist": "Tingjoh",
+    "credit": "Own work",
+    "description": "Figure 17. Gram[x=0] points-Dirichlet Sigma-Power Law as inequation for \u03c3 = 2/5 at n = 1.",
+    "date": "2020-01-15",
+    "restrictions": "",
+    "width": 1116,
+    "height": 583,
+    "size": 23367,
+    "mime": "image/png",
+    "page": "https://commons.wikimedia.org/wiki/File:Gram_x_equal_0_INEQUATION_at_sigma_two_fifth.png",
+    "problem_categories": []
+   },
+   {
+    "title": "File:Gram y equal 0 INEQUATION at sigma two fifth.png",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "usage_terms": "Creative Commons Attribution-Share Alike 4.0",
+    "artist": "Tingjoh",
+    "credit": "Own work",
+    "description": "Figure 15. Gram[y=0] points-Dirichlet Sigma-Power Law as inequation for \u03c3 = 2/5 at n = 1.",
+    "date": "2020-01-15",
+    "restrictions": "",
+    "width": 1116,
+    "height": 583,
+    "size": 22405,
+    "mime": "image/png",
+    "page": "https://commons.wikimedia.org/wiki/File:Gram_y_equal_0_INEQUATION_at_sigma_two_fifth.png",
+    "problem_categories": []
+   },
+   {
+    "title": "File:\"Sweetheart of Sigma Chi\", 1919, by Edward Mason Eggleston.jpg",
+    "license": "Public domain",
+    "license_url": "",
+    "usage_terms": "Public domain",
+    "artist": "Edward Mason Eggleston",
+    "credit": "Heritage https://fineart.ha.com/itm/edward-eggleston-american-1883-1941-the-sweetheart-of-sigma-chi-1919-original-illustration-oil-on-on-canvas-39-1/a/677-58166.s?ic4=GalleryView-Thumbnail-071515#",
+    "description": "\"Dixie\" or the \"Sweetheart of Sigma Chi\", 1919 by Edward Mason Eggleston, from original oil painting. Printed for a 1920s calendar by Brown &amp; Bigelow, using Tintogravure. This image uploaded at half the resolution of the image taken by Heritage Auctions of the original painting.",
+    "date": "1919",
+    "restrictions": "",
+    "width": 1106,
+    "height": 1464,
+    "size": 597659,
+    "mime": "image/jpeg",
+    "page": "https://commons.wikimedia.org/wiki/File:%22Sweetheart_of_Sigma_Chi%22,_1919,_by_Edward_Mason_Eggleston.jpg",
+    "problem_categories": []
+   },
+   {
+    "title": "File:1978 Colt Sigma (Mitsubishi Galant Colt Sigma GLX) (11857895464).jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "usage_terms": "Creative Commons Attribution 2.0",
+    "artist": "Charlie from United Kingdom",
+    "credit": "1978 Colt Sigma (Mistubishi Galant Colt Sigma GLX)",
+    "description": "Possibly my best ever UK find is this delight. I was walking up to the junction when I heard this coughing and spluttering old engine and I thought \"hang on a minute, that sounds like an interesting car\". And lo and behold, this came around the corner with an elderly gentleman at the wheel. He then proceeded to thrash it out into the main road here, very slowly! Talk about being in the right place at the right time, 30 seconds either side and I would've missed it! Well, it was a rather nice 1978",
+    "date": "2014-01-03 12:42",
+    "restrictions": "",
+    "width": 3468,
+    "height": 2312,
+    "size": 1805099,
+    "mime": "image/jpeg",
+    "page": "https://commons.wikimedia.org/wiki/File:1978_Colt_Sigma_(Mitsubishi_Galant_Colt_Sigma_GLX)_(11857895464).jpg",
+    "problem_categories": []
+   },
+   {
+    "title": "File:Nikon 105mm F2.8 VR and Sigma 180mm F2.8 OS.jpg",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "usage_terms": "Creative Commons Attribution-Share Alike 2.0",
+    "artist": "Janne",
+    "credit": "https://www.flickr.com/photos/jannefoo/14560778589/",
+    "description": "Nikon AF-S VR Micro-Nikkor 105mm f/2.8G IF-ED and Sigma 180mm F2.8 EX DG APO Macro OS HSM lenses.",
+    "date": "2014-07-26",
+    "restrictions": "",
+    "width": 4856,
+    "height": 6798,
+    "size": 7460824,
+    "mime": "image/jpeg",
+    "page": "https://commons.wikimedia.org/wiki/File:Nikon_105mm_F2.8_VR_and_Sigma_180mm_F2.8_OS.jpg",
+    "problem_categories": []
+   },
+   {
+    "title": "File:Sigma uc lc 2.svg",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "usage_terms": "Creative Commons Zero, Public Domain Dedication",
+    "artist": "Miguel C. Ventura",
+    "credit": "Own work",
+    "description": "Letra sigma may\u00fascula y min\u00fascula (inicial, intermedia y final).",
+    "date": "2015-06-15",
+    "restrictions": "",
+    "width": 768,
+    "height": 512,
+    "size": 2267,
+    "mime": "image/svg+xml",
+    "page": "https://commons.wikimedia.org/wiki/File:Sigma_uc_lc_2.svg",
+    "problem_categories": []
+   },
+   {
+    "title": "File:SIX SIGMA - SIGNIFICANCE AND IMPORTANCE.pdf",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "usage_terms": "Creative Commons Attribution-Share Alike 3.0",
+    "artist": "J Sethuraman",
+    "credit": "To teach the students on 'six sigma' in the college where I work. It was a talk mostly mathematical. Previously published: no",
+    "description": "Six sigma accuracy stems from a mathematical concept in probability theory. Six sigma accuracy in quality assurance in products and service can be achieved with dedication and commitment in work. The network of Dubbawalas is a shining example of realization of this accuracy. Dubbas (cans containing noon-meals for the clients from their homes) are delivered at destinations with stunning accuracy. Articles on this service are available in many magazines.",
+    "date": "2012-11-16",
+    "restrictions": "",
+    "width": 1275,
+    "height": 1650,
+    "size": 370603,
+    "mime": "application/pdf",
+    "page": "https://commons.wikimedia.org/wiki/File:SIX_SIGMA_-_SIGNIFICANCE_AND_IMPORTANCE.pdf",
+    "problem_categories": []
+   },
+   {
+    "title": "File:Sigma n 5040 1.png",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "usage_terms": "Creative Commons Attribution-Share Alike 3.0",
+    "artist": "No machine-readable author provided. Alexandar.R.~commonswiki assumed (based on copyright claims).",
+    "credit": "No machine-readable source provided. Own work assumed (based on copyright claims).",
+    "description": "Divisor function: \u03c3(n)=\u2211d|nd",
+    "date": "9 March 2007 (original upload date)",
+    "restrictions": "",
+    "width": 660,
+    "height": 660,
+    "size": 39760,
+    "mime": "image/png",
+    "page": "https://commons.wikimedia.org/wiki/File:Sigma_n_5040_1.png",
+    "problem_categories": []
+   },
+   {
+    "title": "File:Vertical sigma coordinate types.svg",
+    "license": "GPL",
+    "license_url": "http://www.gnu.org/licenses/gpl.html",
+    "usage_terms": "GNU General Public License",
+    "artist": "OD Nature",
+    "credit": "http://odnature.naturalsciences.be/downloads/coherens/documentation/chapter4.pdf#nameddest=Coordinate_systems",
+    "description": "Distribution of vertical levels along a transect from Denmark to Norway using two types of vertical sigma coordinates: uniform (left), non-uniform (right).",
+    "date": "2015-03-16",
+    "restrictions": "",
+    "width": 1280,
+    "height": 720,
+    "size": 274236,
+    "mime": "image/svg+xml",
+    "page": "https://commons.wikimedia.org/wiki/File:Vertical_sigma_coordinate_types.svg",
+    "problem_categories": []
+   }
+  ]
+ },
+ {
+  "search": "Henry Sy Jr",
+  "status": {
+   "code": "cirrussearch-too-busy-error",
+   "info": "Search is currently too busy. Please try again later.",
+   "docref": "See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes."
+  },
+  "candidates": []
+ },
+ {
+  "search": "Nicola Miner",
+  "status": {
+   "code": "cirrussearch-too-busy-error",
+   "info": "Search is currently too busy. Please try again later.",
+   "docref": "See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes."
+  },
+  "candidates": []
+ },
+ {
+  "search": "vinyl siding house construction",
+  "status": {
+   "code": "cirrussearch-too-busy-error",
+   "info": "Search is currently too busy. Please try again later.",
+   "docref": "See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes."
+  },
+  "candidates": []
+ },
+ {
+  "search": "house construction framing video",
+  "status": {
+   "code": "cirrussearch-too-busy-error",
+   "info": "Search is currently too busy. Please try again later.",
+   "docref": "See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes."
+  },
+  "candidates": []
+ },
+ {
+  "search": "Clayton Dubilier Rice",
+  "status": {
+   "code": "cirrussearch-too-busy-error",
+   "info": "Search is currently too busy. Please try again later.",
+   "docref": "See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes."
+  },
+  "candidates": []
+ },
+ {
+  "search": "Pacific Heights San Francisco mansion",
+  "status": {
+   "code": "cirrussearch-too-busy-error",
+   "info": "Search is currently too busy. Please try again later.",
+   "docref": "See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes."
+  },
+  "candidates": []
+ },
+ {
+  "search": "San Francisco skyline video",
+  "status": {
+   "code": "cirrussearch-too-busy-error",
+   "info": "Search is currently too busy. Please try again later.",
+   "docref": "See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes."
+  },
+  "candidates": []
+ },
+ {
+  "search": "Wall Street New York video",
+  "status": {
+   "code": "cirrussearch-too-busy-error",
+   "info": "Search is currently too busy. Please try again later.",
+   "docref": "See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes."
+  },
+  "candidates": []
+ },
+ {
+  "search": "SoHo Manhattan aerial video",
+  "status": {
+   "code": "cirrussearch-too-busy-error",
+   "info": "Search is currently too busy. Please try again later.",
+   "docref": "See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes."
+  },
+  "candidates": []
+ },
+ {
+  "search": "Kevin MacLeod music ogg",
+  "status": {
+   "code": "cirrussearch-too-busy-error",
+   "info": "Search is currently too busy. Please try again later.",
+   "docref": "See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes."
+  },
+  "candidates": []
+ },
+ {
+  "search": "Manila skyline",
+  "status": {
+   "code": "cirrussearch-too-busy-error",
+   "info": "Search is currently too busy. Please try again later.",
+   "docref": "See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes."
+  },
+  "candidates": []
+ }
+]
