@@ -1,0 +1,10 @@
+search: city skyline drone filetype:video
+search: downtown night drone filetype:video
+search: skyscraper aerial filetype:video
+search: banknotes counting filetype:video
+search: London City skyline filetype:video
+search: Frankfurt skyline filetype:video
+search: Toronto skyline filetype:video
+search: Singapore skyline filetype:video
+search: Dubai skyline filetype:video
+search: Hong Kong skyline filetype:video
