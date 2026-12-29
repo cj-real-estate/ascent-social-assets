@@ -1,0 +1,5 @@
+search: Richmond Virginia filetype:video
+search: James River Virginia filetype:video
+search: Virginia drone filetype:video
+search: New York City skyline filetype:video
+search: Manhattan bridge traffic filetype:video
