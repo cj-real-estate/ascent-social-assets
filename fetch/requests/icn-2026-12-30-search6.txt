@@ -1,0 +1,5 @@
+search: Lower Manhattan filetype:video
+search: Financial District New York filetype:video
+search: skyscrapers timelapse filetype:video
+search: Wall Street bull filetype:video
+search: office towers filetype:video
