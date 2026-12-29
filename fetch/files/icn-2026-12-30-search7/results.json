@@ -1,0 +1,123 @@
+[
+ {
+  "search": "city skyline drone filetype:video",
+  "status": {
+   "code": "cirrussearch-too-busy-error",
+   "info": "Search is currently too busy. Please try again later.",
+   "docref": "See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes."
+  },
+  "candidates": []
+ },
+ {
+  "search": "downtown night drone filetype:video",
+  "status": {
+   "code": "cirrussearch-too-busy-error",
+   "info": "Search is currently too busy. Please try again later.",
+   "docref": "See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes."
+  },
+  "candidates": []
+ },
+ {
+  "search": "skyscraper aerial filetype:video",
+  "status": {
+   "code": "cirrussearch-too-busy-error",
+   "info": "Search is currently too busy. Please try again later.",
+   "docref": "See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes."
+  },
+  "candidates": []
+ },
+ {
+  "search": "banknotes counting filetype:video",
+  "status": {
+   "code": "cirrussearch-too-busy-error",
+   "info": "Search is currently too busy. Please try again later.",
+   "docref": "See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes."
+  },
+  "candidates": []
+ },
+ {
+  "search": "London City skyline filetype:video",
+  "status": "ok",
+  "candidates": [
+   {
+    "title": "File:ASMR London\u2019s Riverside & Docklands Bus Ride.webm",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "usage_terms": "Creative Commons Attribution 3.0",
+    "artist": "London Bus Rider",
+    "credit": "YouTube: \ud83c\udfa7 ASMR London\u2019s Riverside &amp; Docklands Bus Ride \u2013 View/save archived versions on archive.org",
+    "description": "Embark on a captivating cross-city journey from Bellingham\u2019s suburban calm to Ilford\u2019s bustling high streets, riding three distinct buses through historic Greenwich, futuristic Docklands, and the industrial charm of East London. Perfect for explorers who love waterfront views, urban regeneration, and hidden London gems! \ud83d\udccd Route Breakdown (Dramatic Skies Edition) \ud83d\ude8f 1st Leg: Bus 47 \u2013 Bellingham to Lewisham (Suburban Warm-Up) Via: Catford, Lewisham Town Centre Highlights: Catford\u2019s quirky shopping ",
+    "date": "2025-07-23",
+    "restrictions": "",
+    "width": 1920,
+    "height": 1080,
+    "size": 3519375243,
+    "mime": "video/webm",
+    "page": "https://commons.wikimedia.org/wiki/File:ASMR_London%E2%80%99s_Riverside_%26_Docklands_Bus_Ride.webm",
+    "problem_categories": []
+   },
+   {
+    "title": "File:J.L. Hudson's Thanksgiving Day Parade and Vacation Footage (c. 1924).webm",
+    "license": "Public domain",
+    "license_url": "",
+    "usage_terms": "Public domain",
+    "artist": "J.L. Hudson",
+    "credit": "YouTube: J.L. Hudson's Thanksgiving Day Parade and Vacation Footage (c. 1924) \u2013 View/save archived versions on archive.org",
+    "description": "http://detroithistorical.pastperfectonline.com/archive/0285B654-67DD-4B0E-AEF5-173118564818 Silent, black and white 16mm film containing footage of what the donor believes to be the first J.L. Hudson's Thanksgiving Day Parade in 1924, as well as footage of a family, and trips to Washington D.C., New York City, and Ontario. The reel begins with the Thanksgiving Day parade footage shot near Second Avenue and Vernor Highway. The parade includes a Felix the Cat float; clowns; a horse-drawn Mother Go",
+    "date": "1924",
+    "restrictions": "",
+    "width": 1920,
+    "height": 1080,
+    "size": 206574296,
+    "mime": "video/webm",
+    "page": "https://commons.wikimedia.org/wiki/File:J.L._Hudson%27s_Thanksgiving_Day_Parade_and_Vacation_Footage_(c._1924).webm",
+    "problem_categories": []
+   }
+  ]
+ },
+ {
+  "search": "Frankfurt skyline filetype:video",
+  "status": {
+   "code": "cirrussearch-too-busy-error",
+   "info": "Search is currently too busy. Please try again later.",
+   "docref": "See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes."
+  },
+  "candidates": []
+ },
+ {
+  "search": "Toronto skyline filetype:video",
+  "status": {
+   "code": "cirrussearch-too-busy-error",
+   "info": "Search is currently too busy. Please try again later.",
+   "docref": "See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes."
+  },
+  "candidates": []
+ },
+ {
+  "search": "Singapore skyline filetype:video",
+  "status": {
+   "code": "cirrussearch-too-busy-error",
+   "info": "Search is currently too busy. Please try again later.",
+   "docref": "See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes."
+  },
+  "candidates": []
+ },
+ {
+  "search": "Dubai skyline filetype:video",
+  "status": {
+   "code": "cirrussearch-too-busy-error",
+   "info": "Search is currently too busy. Please try again later.",
+   "docref": "See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes."
+  },
+  "candidates": []
+ },
+ {
+  "search": "Hong Kong skyline filetype:video",
+  "status": {
+   "code": "cirrussearch-too-busy-error",
+   "info": "Search is currently too busy. Please try again later.",
+   "docref": "See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes."
+  },
+  "candidates": []
+ }
+]
