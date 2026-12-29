@@ -1,0 +1,41 @@
+[
+ {
+  "file": "File:Aerial views of Downtown Manhattan, New York City, USA at night including Battery Park, Freedom Tower, Wall Street, The Oculus, West Side Highway and Hudson River.webm",
+  "status": "meta only",
+  "meta": {
+   "title": "File:Aerial views of Downtown Manhattan, New York City, USA at night including Battery Park, Freedom Tower, Wall Street, The Oculus, West Side Highway and Hudson River.webm",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "usage_terms": "Creative Commons Attribution 3.0",
+   "artist": "the Dronalist",
+   "credit": "YouTube: Downtown Manhattan Night Drone \u2013 View/save archived versions on archive.org",
+   "description": "Aerial views of Downtown Manhattan, New York City, USA at night including Battery Park, Freedom Tower, Wall Street, The Oculus, West Side Highway and Hudson River.",
+   "date": "2021-05-26",
+   "restrictions": "",
+   "width": 3840,
+   "height": 2158,
+   "size": 1084188498,
+   "mime": "video/webm",
+   "page": "https://commons.wikimedia.org/wiki/File:Aerial_views_of_Downtown_Manhattan,_New_York_City,_USA_at_night_including_Battery_Park,_Freedom_Tower,_Wall_Street,_The_Oculus,_West_Side_Highway_and_Hudson_River.webm",
+   "problem_categories": []
+  }
+ },
+ {
+  "search": "Manhattan filetype:video",
+  "status": {
+   "code": "cirrussearch-too-busy-error",
+   "info": "Search is currently too busy. Please try again later.",
+   "docref": "See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes."
+  },
+  "candidates": []
+ },
+ {
+  "search": "New York filetype:video",
+  "status": {
+   "code": "cirrussearch-too-busy-error",
+   "info": "Search is currently too busy. Please try again later.",
+   "docref": "See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes."
+  },
+  "candidates": []
+ }
+]
