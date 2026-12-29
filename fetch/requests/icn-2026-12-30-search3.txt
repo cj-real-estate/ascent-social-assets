@@ -1,0 +1,12 @@
+search: intitle:Overdeck
+search: intitle:"David Siegel"
+search: intitle:"Henry Sy"
+search: intitle:"Seidman-Becker"
+search: intitle:Klarman
+search: San Francisco filetype:video
+search: Manhattan aerial filetype:video
+search: New York Stock Exchange filetype:video
+search: construction house filetype:video
+search: intitle:"Pacific Heights" filetype:bitmap
+search: intitle:"Golden Gate" filetype:video
+search: intitle:"Wall Street" filetype:video
