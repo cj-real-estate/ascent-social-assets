@@ -1,0 +1,103 @@
+[
+ {
+  "file": "File:David Siegel 41136790514 (cropped).jpg",
+  "status": "meta only",
+  "meta": {
+   "title": "File:David Siegel 41136790514 (cropped).jpg",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "usage_terms": "Creative Commons Attribution 2.0",
+   "artist": "Collision Conf",
+   "credit": "https://www.flickr.com/photos/collisionconf/41136790514/",
+   "description": "2 May 2018; David Siegel, CEO, Investopedia on the Growth Summit stage during day two of Collision 2018 at Ernest N. Morial Convention Center in New Orleans. Photo by Seb Daly/Collision via Sportsfile",
+   "date": "2018-05-02 19:40:29",
+   "restrictions": "",
+   "width": 2367,
+   "height": 3280,
+   "size": 614196,
+   "mime": "image/jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:David_Siegel_41136790514_(cropped).jpg",
+   "problem_categories": []
+  }
+ },
+ {
+  "file": "File:David Siegel 40047047970.jpg",
+  "status": "meta only",
+  "meta": {
+   "title": "File:David Siegel 40047047970.jpg",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "usage_terms": "Creative Commons Attribution 2.0",
+   "artist": "Collision Conf",
+   "credit": "https://www.flickr.com/photos/collisionconf/40047047970/",
+   "description": "2 May 2018; David Siegel, CEO, Investopedia on the Growth Summit stage during day two of Collision 2018 at Ernest N. Morial Convention Center in New Orleans. Photo by Seb Daly/Collision via Sportsfile",
+   "date": "2018-05-02 19:38:57",
+   "restrictions": "",
+   "width": 4928,
+   "height": 3280,
+   "size": 1416119,
+   "mime": "image/jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:David_Siegel_40047047970.jpg",
+   "problem_categories": []
+  }
+ },
+ {
+  "search": "trading floor filetype:video",
+  "status": {
+   "code": "cirrussearch-too-busy-error",
+   "info": "Search is currently too busy. Please try again later.",
+   "docref": "See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes."
+  },
+  "candidates": []
+ },
+ {
+  "search": "stock market ticker filetype:video",
+  "status": "ok",
+  "candidates": []
+ },
+ {
+  "search": "skyline timelapse night filetype:video",
+  "status": {
+   "code": "cirrussearch-too-busy-error",
+   "info": "Search is currently too busy. Please try again later.",
+   "docref": "See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes."
+  },
+  "candidates": []
+ },
+ {
+  "search": "handshake business filetype:video",
+  "status": {
+   "code": "cirrussearch-too-busy-error",
+   "info": "Search is currently too busy. Please try again later.",
+   "docref": "See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes."
+  },
+  "candidates": []
+ },
+ {
+  "search": "New York City skyline filetype:video",
+  "status": {
+   "code": "cirrussearch-too-busy-error",
+   "info": "Search is currently too busy. Please try again later.",
+   "docref": "See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes."
+  },
+  "candidates": []
+ },
+ {
+  "search": "San Francisco filetype:video",
+  "status": {
+   "code": "cirrussearch-too-busy-error",
+   "info": "Search is currently too busy. Please try again later.",
+   "docref": "See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes."
+  },
+  "candidates": []
+ },
+ {
+  "search": "suburb houses aerial filetype:video",
+  "status": {
+   "code": "cirrussearch-too-busy-error",
+   "info": "Search is currently too busy. Please try again later.",
+   "docref": "See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes."
+  },
+  "candidates": []
+ }
+]
