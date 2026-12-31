@@ -1,0 +1,122 @@
+[
+ {
+  "file": "File:Steve_Jurvetson_2025.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Steve_Jurvetson_2025.jpg",
+  "path": "fetch/files/icn-2027-01-01-media1/Steve_Jurvetson_2025.jpg",
+  "status": "ok",
+  "bytes": 1070647,
+  "meta": {
+   "title": "File:Steve Jurvetson 2025.jpg",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "usage_terms": "Creative Commons Attribution 4.0",
+   "artist": "Steve Jurvetson",
+   "credit": "https://www.flickr.com/photos/jurvetson/54851842846/",
+   "description": "Steve Jurvetson in 2025",
+   "date": "2025-09-09 16:25:57",
+   "restrictions": "",
+   "width": 1600,
+   "height": 1857,
+   "size": 1070647,
+   "mime": "image/jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Steve_Jurvetson_2025.jpg",
+   "problem_categories": []
+  }
+ },
+ {
+  "file": "File:Steve_Jurvetson_Headshot.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Steve_Jurvetson_Headshot.jpg",
+  "path": "fetch/files/icn-2027-01-01-media1/Steve_Jurvetson_Headshot.jpg",
+  "status": "ok",
+  "bytes": 7881350,
+  "meta": {
+   "title": "File:Steve Jurvetson Headshot.jpg",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "usage_terms": "Creative Commons Attribution 2.0",
+   "artist": "Steve Jurvetson",
+   "credit": "https://www.flickr.com/photos/jurvetson/14711700622/",
+   "description": "Headshot of Steve Jurvetson",
+   "date": "2014-03-06",
+   "restrictions": "",
+   "width": 3456,
+   "height": 5184,
+   "size": 7881350,
+   "mime": "image/jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Steve_Jurvetson_Headshot.jpg",
+   "problem_categories": []
+  }
+ },
+ {
+  "file": "File:Reservoir_Media_logo.svg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Reservoir_Media_logo.svg/1200px-Reservoir_Media_logo.svg",
+  "path": "fetch/files/icn-2027-01-01-media1/Reservoir_Media_logo.svg",
+  "status": "http 400",
+  "bytes": 0,
+  "meta": {
+   "title": "File:Reservoir Media logo.svg",
+   "license": "Public domain",
+   "license_url": "",
+   "usage_terms": "Public domain",
+   "artist": "Reservoir Media",
+   "credit": "Extracted from https://www.reservoir-media.com/",
+   "description": "The logo of Reservoir Media \u2013 indie label",
+   "date": "Unknown date",
+   "restrictions": "trademarked",
+   "width": 493,
+   "height": 277,
+   "size": 5567,
+   "mime": "image/svg+xml",
+   "page": "https://commons.wikimedia.org/wiki/File:Reservoir_Media_logo.svg",
+   "problem_categories": []
+  }
+ },
+ {
+  "file": "File:Gold_bullion_bars.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Gold_bullion_bars.jpg",
+  "path": "fetch/files/icn-2027-01-01-media1/Gold_bullion_bars.jpg",
+  "status": "ok",
+  "bytes": 1898057,
+  "meta": {
+   "title": "File:Gold bullion bars.jpg",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "usage_terms": "Creative Commons Zero, Public Domain Dedication",
+   "artist": "Stevebidmead",
+   "credit": "Gold Ingots",
+   "description": "A pile of stacked gold bars",
+   "date": "2018-06-17",
+   "restrictions": "",
+   "width": 5120,
+   "height": 3840,
+   "size": 1898057,
+   "mime": "image/jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gold_bullion_bars.jpg",
+   "problem_categories": []
+  }
+ },
+ {
+  "file": "File:Lingote_de_oro_-_Feldioara.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Lingote_de_oro_-_Feldioara.jpg",
+  "path": "fetch/files/icn-2027-01-01-media1/Lingote_de_oro_-_Feldioara.jpg",
+  "status": "ok",
+  "bytes": 4790250,
+  "meta": {
+   "title": "File:Lingote de oro - Feldioara.jpg",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "usage_terms": "Creative Commons Zero, Public Domain Dedication",
+   "artist": "Laci3",
+   "credit": "Own work",
+   "description": "Gold ingot found in Feldioara (Bra\u0219ov department, Romania), last quarter of the 4th century - early 5th century AD, Bucharest, National Museum of Romanian History (Inv. P. 23169). Photograph taken at the National Archaeological Museum of Madrid during the exhibition Archaeological Treasures of Romania (PDF catalog, p. 706).",
+   "date": "2022-02-25 15:13:32",
+   "restrictions": "",
+   "width": 5184,
+   "height": 3888,
+   "size": 4790250,
+   "mime": "image/jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lingote_de_oro_-_Feldioara.jpg",
+   "problem_categories": []
+  }
+ }
+]
