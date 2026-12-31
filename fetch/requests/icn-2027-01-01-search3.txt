@@ -1,0 +1,14 @@
+search: Prem Watsa
+search: intitle:Watsa
+search: Under Armour headquarters
+search: intitle:"Under Armour"
+search: RCAStudioB Console
+search: intitle:"recording studio"
+search: intitle:vinyl records
+search: intitle:"gold bars"
+search: intitle:Manhattan filetype:video
+search: intitle:"New York" timelapse filetype:video
+search: intitle:"Wall Street" filetype:video
+search: intitle:gold filetype:video
+search: intitle:London filetype:video
+meta: File:Reservoir music logo.jpg
