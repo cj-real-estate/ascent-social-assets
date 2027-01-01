@@ -1,0 +1,12 @@
+search: incategory:Masayoshi_Son
+search: Masayoshi Son
+search: SoftBank
+search: incategory:Prajogo_Pangestu
+search: incategory:David_Duffield
+search: basketball filetype:video
+search: stock ticker filetype:video
+search: Los Angeles filetype:video
+search: data center filetype:video
+search: Tokyo skyline filetype:video
+search: Jakarta filetype:video
+search: dairy filetype:video
