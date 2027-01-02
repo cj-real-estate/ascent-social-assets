@@ -1,0 +1,95 @@
+[
+ {
+  "file": "File:Miami_Beach_-_The_Balfour_01.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Miami_Beach_-_The_Balfour_01.jpg",
+  "path": "fetch/files/2027-01-03-media2/Miami_Beach_-_The_Balfour_01.jpg",
+  "status": "ok",
+  "bytes": 16038280,
+  "meta": {
+   "title": "File:Miami Beach - The Balfour 01.jpg",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "usage_terms": "Creative Commons Attribution 4.0",
+   "artist": "P. Hughes",
+   "credit": "Own work",
+   "description": "Former Lord Balfour Hotel, now Balfour Miami Beach, Miami Beach, Florida",
+   "date": "2026-12-02",
+   "restrictions": "",
+   "width": 4760,
+   "height": 3898,
+   "size": 16038280,
+   "mime": "image/jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Miami_Beach_-_The_Balfour_01.jpg",
+   "problem_categories": []
+  }
+ },
+ {
+  "file": "File:Orlando_-_Downtown_-_View_Towards_Orange_County_History_Museum_&_Regions_Bank_Building.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Orlando_-_Downtown_-_View_Towards_Orange_County_History_Museum_%26_Regions_Bank_Building.jpg",
+  "path": "fetch/files/2027-01-03-media2/Orlando_-_Downtown_-_View_Towards_Orange_County_History_Museum___Regions_Bank_Building.jpg",
+  "status": "ok",
+  "bytes": 2172151,
+  "meta": {
+   "title": "File:Orlando - Downtown - View Towards Orange County History Museum & Regions Bank Building.jpg",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "usage_terms": "Creative Commons Attribution 2.0",
+   "artist": "Jared",
+   "credit": "https://www.flickr.com/photos/jared422/13889252602/",
+   "description": "Skyline of Orlando",
+   "date": "2014-03-08 16:26:00",
+   "restrictions": "",
+   "width": 2910,
+   "height": 2135,
+   "size": 2172151,
+   "mime": "image/jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Orlando_-_Downtown_-_View_Towards_Orange_County_History_Museum_%26_Regions_Bank_Building.jpg",
+   "problem_categories": []
+  }
+ },
+ {
+  "file": "File:Oakland,_California_(June_28,_2019)_-_old_Tribune_Tower_and_new_construction.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Oakland%2C_California_%28June_28%2C_2019%29_-_old_Tribune_Tower_and_new_construction.jpg",
+  "path": "fetch/files/2027-01-03-media2/Oakland__California__June_28__2019__-_old_Tribune_Tower_and_new_construction.jpg",
+  "status": "ok",
+  "bytes": 1682745,
+  "meta": {
+   "title": "File:Oakland, California (June 28, 2019) - old Tribune Tower and new construction.jpg",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "usage_terms": "Creative Commons Attribution 2.0",
+   "artist": "Sharon Hahn Darlin",
+   "credit": "https://www.flickr.com/photos/sharonhahndarlin/52649565974/",
+   "description": "old Tribune Tower and new construction",
+   "date": "2019-06-29 00:00:30",
+   "restrictions": "",
+   "width": 2249,
+   "height": 2669,
+   "size": 1682745,
+   "mime": "image/jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Oakland,_California_(June_28,_2019)_-_old_Tribune_Tower_and_new_construction.jpg",
+   "problem_categories": []
+  }
+ },
+ {
+  "file": "File:Drone over beach 1.webm",
+  "status": "meta only",
+  "meta": {
+   "title": "File:Drone over beach 1.webm",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "usage_terms": "Creative Commons Attribution-Share Alike 4.0",
+   "artist": "ThePlatypusofDoom",
+   "credit": "Own work",
+   "description": "Drone over beach, Dane Street Beach, Beverly Ma.",
+   "date": "2017-01-04",
+   "restrictions": "",
+   "width": 1280,
+   "height": 720,
+   "size": 5422619,
+   "mime": "video/webm",
+   "page": "https://commons.wikimedia.org/wiki/File:Drone_over_beach_1.webm",
+   "problem_categories": []
+  }
+ }
+]
